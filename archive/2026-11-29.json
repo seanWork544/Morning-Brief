@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T06:15:17+00:00",
+  "headline": "Russell snatches Qatar pole from a fuming, freshly crowned Antonelli, Nvidia's China chip-smuggling saga deepens, and hackers hit both the US Air Force cloud and the UK's DWP.",
+  "upcoming": [
+    {
+      "when": "Sun 29 Nov",
+      "what": "F1 Qatar GP (penultimate round), 16:00 Irish; Cygnus NG-25 to the ISS on Falcon 9, ~15:47 Irish (backup Mon)"
+    },
+    {
+      "when": "Thu 3 Dec",
+      "what": "Warhammer 40,000: Dawn of War IV (PC); Jensen Huang before the US Senate Banking Committee"
+    },
+    {
+      "when": "Sat 5 Dec",
+      "what": "UFC Riyadh: Adesanya vs Magomedov, Ian Machado Garry vs Amosov, Luke Riley vs Gabriel Santos; ADCC Latin America Championship"
+    },
+    {
+      "when": "Sun 6 Dec",
+      "what": "F1 Abu Dhabi GP season finale, 13:00 Irish (qualifying Sat 14:00)"
+    },
+    {
+      "when": "10-12 Dec",
+      "what": "IBJJF No-Gi Worlds, Las Vegas; The Game Awards (expected Thu 10 Dec); Silksong 'Sea of Sorrow' expansion Fri 11 Dec; UFC 335 Oliveira vs Lopes Sat 12 Dec"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Russell takes Qatar pole as Antonelli fumes over Mercedes' run order",
+          "summary": "George Russell beat new world champion Kimi Antonelli by 0.128s, with Norris, Piastri, Hadjar and Verstappen next; Antonelli, quickest in every practice, was unhappy at being sent out first for the final Q3 run. Race is 16:00 Irish today, and Pirelli's 27-lap tyre limit makes it at least a two-stop.",
+          "source": "The Star (Reuters)",
+          "url": "https://www.thestar.com.my/sport/motorsport/2026/11/29/motor-racing-russell-takes-qatar-pole-ahead-of-antonelli"
+        },
+        {
+          "headline": "Ferrari's worst qualifying of the year: Leclerc 7th, Hamilton 9th",
+          "summary": "Vasseur admitted it was Ferrari's weakest pace all season, with Hamilton over 1.4s off pole and only ahead of the Audis among the front-runners. Ferrari still need around 10 points today to lock up second in the constructors'.",
+          "source": "The Race",
+          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/"
+        }
+      ]
+    },
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Smuggled Nvidia Blackwell racks turn up in Shanghai",
+          "summary": "Documents show restricted Blackwell hardware installed at a Chinese data centre, with one GB300 rack even used as loan collateral, days before Jensen Huang testifies to Congress on export-rule breaches.",
+          "source": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang/articleshow/136221540.cms"
+        },
+        {
+          "headline": "Hackers breach the US Air Force's Cloud One platform",
+          "summary": "Attackers got into the Air Force's flagship cloud during an upgrade, putting personnel and operational data at risk and pausing migration work while Cyber Command assesses the damage.",
+          "source": "Reuters",
+          "url": "https://reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27"
+        },
+        {
+          "headline": "UK's DWP knocked offline by a 'serious' cyber incident",
+          "summary": "The Department for Work and Pensions took services down on Friday; ministers say no personal data was taken so far, with the NCSC investigating.",
+          "source": "Reuters",
+          "url": "https://reuters.com/legal/litigation/uk-pensions-department-hit-by-cyber-incident-2026-11-27"
+        },
+        {
+          "headline": "OpenAI countersues Apple over hardware trade secrets",
+          "summary": "OpenAI alleges Apple lifted hardware details and leaned on shared suppliers, escalating their legal fight; a trial is pencilled in for July 2027.",
+          "source": "Financial Times",
+          "url": "https://ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Cygnus NG-25 cargo launch to the ISS is today",
+          "summary": "Falcon 9 is set to loft Northrop Grumman's Cygnus at about 15:47 Irish time with roughly 5 tonnes of supplies, including NASA's first space crop-production chamber; cloud was the main weather concern, with Monday as backup.",
+          "source": "Northrop Grumman",
+          "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor",
+          "summary": "Forecasts point to cloud building through the afternoon with light rain by evening and heavier rain overnight into Monday, so little chance of clear sky after the ~16:15 sunset. The waning gibbous Moon (roughly 70% lit) would wash out faint targets anyway; try again later in the week when it turns colder.",
+          "source": "Yr (Norwegian Met Institute)",
+          "url": "https://www.yr.no/en/forecast/daily-table/2-2963597/Ireland/Ireland"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Quiet weekend on the watchlist",
+          "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 Remastered or Borderlands since Friday's patch 5.02 news. Next up: Dawn of War IV on Thursday, then The Game Awards and Silksong's free expansion the following week.",
+          "source": "GamesRadar",
+          "url": "https://www.gamesradar.com/uk/upcoming-cd-projekt-red-games/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Still quiet; ADCC Latin America on Saturday",
+          "summary": "No major grappling results this weekend. ADCC Latin America (5 Dec) and IBJJF No-Gi Worlds in Las Vegas (10-12 Dec) are the next big dates.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16459071-mundial-no-gi-2026-astros-garantem-presenca-em-las-vegas"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC Riyadh next Saturday: Garry and Riley both on the card",
+          "summary": "Adesanya vs Magomedov headlines at the anb Arena on 5 Dec, with Ireland's Ian Machado Garry facing Yaroslav Amosov over five rounds and England's Luke Riley meeting Gabriel Santos; both bouts moved over from UFC 335.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Magomedov"
+        },
+        {
+          "headline": "Cage Warriors 215 featured ex-UFC names",
+          "summary": "Last night's card included Nathan Fletcher vs Danilo Adreani and Jordan Vucenic vs Ieuan Davies; results weren't widely reported by press time.",
+          "source": "MMA Junkie (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-veterans-combat-sports-action-130152358.html"
+        }
+      ]
+    }
+  ]
+}

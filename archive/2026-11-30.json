@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30T06:15:41+00:00",
+  "headline": "Antonelli signs off his title season with a dominant Qatar win and a Mercedes 1-2, cryptographers form a review group over AI codebreaking rumours, and Todd Howard confirms Elder Scrolls 6 is Hammerfell.",
+  "upcoming": [
+    {
+      "when": "Thu 3 Dec",
+      "what": "Warhammer 40,000: Dawn of War IV (PC); Jensen Huang before the US Senate Banking Committee"
+    },
+    {
+      "when": "Sat 5 Dec",
+      "what": "UFC Riyadh: Adesanya vs Magomedov, Ian Machado Garry vs Amosov, Luke Riley vs Gabriel Santos; ADCC Latin America Championship"
+    },
+    {
+      "when": "Sun 6 Dec",
+      "what": "F1 Abu Dhabi GP season finale, 13:00 Irish (qualifying Sat 14:00)"
+    },
+    {
+      "when": "10-12 Dec",
+      "what": "IBJJF No-Gi Worlds, Las Vegas; The Game Awards (expected Thu 10 Dec); Silksong 'Sea of Sorrow' expansion Fri 11 Dec; UFC 335 Oliveira vs Lopes Sat 12 Dec"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Antonelli wins Qatar by half a minute as Mercedes go 1-2",
+          "summary": "The new champion turned Russell's pole into a 31.5s victory over his team-mate across 57 laps, with Piastri, Verstappen and Norris completing the top five. Both Aston Martins and Lindblad retired; Abu Dhabi on Sunday closes the season.",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "headline": "Ferrari recover to 6th and 7th after a dire Saturday",
+          "summary": "Hamilton came home just ahead of Leclerc from 9th and 7th on the grid, though nearly a minute off the win; Hadjar, Lawson and Bortoleto rounded out the points.",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        }
+      ]
+    },
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Cryptographers form an incident review group amid AI codebreaking rumours",
+          "summary": "Twenty-one leading cryptographers have banded together to assess rumours that AI labs have made progress against encryption, aiming to separate real risk from hype.",
+          "source": "CyberScoop",
+          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+        },
+        {
+          "headline": "SpaceX disputes report that Iran used Starlink against US forces",
+          "summary": "The Washington Post reported Iran used Starlink terminals in early attacks; SpaceX denies it, while the Pentagon pushed back on only part of the story. SpaceX has since tightened reseller rules.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        },
+        {
+          "headline": "DeepMind credits self-improving AI for its rapid Gemini gains",
+          "summary": "Koray Kavukcuoglu says advances in recursive self-improvement explain the lab's recent jump, with four Gemini models shipped in a few months.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+        },
+        {
+          "headline": "Samsung readies its first humanoid robot for CES",
+          "summary": "A full-body-control prototype has been shown to Samsung's board ahead of a planned January showcase in Las Vegas.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Quiet day; Cygnus NG-25 outcome not yet confirmed",
+          "summary": "Yesterday's planned Falcon 9 launch of the Cygnus NG-25 cargo ship to the ISS had no confirmed result in the sources available at press time; check NASA's coverage for launch and berthing timing.",
+          "source": "Space Launch Schedule",
+          "url": "https://www.spacelaunchschedule.com/space-news/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, and the Moon is in the way later",
+          "summary": "Couldn't pull this morning's Met Éireann cloud forecast, so check before heading out. Dark by about 18:15; a bright waning gibbous Moon (roughly 70% lit, a week past full) rises mid-evening, so the best window for faint stuff is 18:15-20:30, with Saturn low in the south-west and Jupiter climbing in the east later.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/forecasts"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Todd Howard: Elder Scrolls 6 is set in Hammerfell and progressing well",
+          "summary": "Bethesda's boss gave a rare update on the long-awaited sequel, confirming the region fans had long suspected.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
+        },
+        {
+          "headline": "Rockstar rebuilt GTA 6's vehicle handling from scratch",
+          "summary": "Rockstar says the driving simulation was completely rewritten for the new game.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
+        },
+        {
+          "headline": "Watchlist quiet",
+          "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands 4 over the weekend.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet week before ADCC Latin America on Saturday",
+          "summary": "No major results over the weekend; the ADCC Latin American Championship on 5 Dec and IBJJF No-Gi Worlds the following weekend are next up.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Fight week for UFC Riyadh: Garry and Riley both in action Saturday",
+          "summary": "Adesanya meets Shara Magomedov in the main event, with Ian Machado Garry against Yaroslav Amosov in the co-main and Liverpool's Luke Riley also on the card.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/11/07/israel-adesanya-vs-shara-bullet-headlines-ufc-saudi-arabia-ian-garry-vs-yaroslav-amosov-co-main/"
+        }
+      ]
+    }
+  ]
+}

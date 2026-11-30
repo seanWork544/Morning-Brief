@@ -1,12 +1,8 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29T06:15:17+00:00",
-  "headline": "Russell snatches Qatar pole from a fuming, freshly crowned Antonelli, Nvidia's China chip-smuggling saga deepens, and hackers hit both the US Air Force cloud and the UK's DWP.",
+  "date": "2026-11-30",
+  "generated": "2026-11-30T06:15:41+00:00",
+  "headline": "Antonelli signs off his title season with a dominant Qatar win and a Mercedes 1-2, cryptographers form a review group over AI codebreaking rumours, and Todd Howard confirms Elder Scrolls 6 is Hammerfell.",
   "upcoming": [
-    {
-      "when": "Sun 29 Nov",
-      "what": "F1 Qatar GP (penultimate round), 16:00 Irish; Cygnus NG-25 to the ISS on Falcon 9, ~15:47 Irish (backup Mon)"
-    },
     {
       "when": "Thu 3 Dec",
       "what": "Warhammer 40,000: Dawn of War IV (PC); Jensen Huang before the US Senate Banking Committee"
@@ -29,16 +25,16 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Russell takes Qatar pole as Antonelli fumes over Mercedes' run order",
-          "summary": "George Russell beat new world champion Kimi Antonelli by 0.128s, with Norris, Piastri, Hadjar and Verstappen next; Antonelli, quickest in every practice, was unhappy at being sent out first for the final Q3 run. Race is 16:00 Irish today, and Pirelli's 27-lap tyre limit makes it at least a two-stop.",
-          "source": "The Star (Reuters)",
-          "url": "https://www.thestar.com.my/sport/motorsport/2026/11/29/motor-racing-russell-takes-qatar-pole-ahead-of-antonelli"
+          "headline": "Antonelli wins Qatar by half a minute as Mercedes go 1-2",
+          "summary": "The new champion turned Russell's pole into a 31.5s victory over his team-mate across 57 laps, with Piastri, Verstappen and Norris completing the top five. Both Aston Martins and Lindblad retired; Abu Dhabi on Sunday closes the season.",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         },
         {
-          "headline": "Ferrari's worst qualifying of the year: Leclerc 7th, Hamilton 9th",
-          "summary": "Vasseur admitted it was Ferrari's weakest pace all season, with Hamilton over 1.4s off pole and only ahead of the Audis among the front-runners. Ferrari still need around 10 points today to lock up second in the constructors'.",
-          "source": "The Race",
-          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-f1-2026-qatar-grand-prix-qualifying/"
+          "headline": "Ferrari recover to 6th and 7th after a dire Saturday",
+          "summary": "Hamilton came home just ahead of Leclerc from 9th and 7th on the grid, though nearly a minute off the win; Hadjar, Lawson and Bortoleto rounded out the points.",
+          "source": "Formula 1",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
@@ -46,28 +42,28 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "Smuggled Nvidia Blackwell racks turn up in Shanghai",
-          "summary": "Documents show restricted Blackwell hardware installed at a Chinese data centre, with one GB300 rack even used as loan collateral, days before Jensen Huang testifies to Congress on export-rule breaches.",
-          "source": "Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang/articleshow/136221540.cms"
+          "headline": "Cryptographers form an incident review group amid AI codebreaking rumours",
+          "summary": "Twenty-one leading cryptographers have banded together to assess rumours that AI labs have made progress against encryption, aiming to separate real risk from hype.",
+          "source": "CyberScoop",
+          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
         },
         {
-          "headline": "Hackers breach the US Air Force's Cloud One platform",
-          "summary": "Attackers got into the Air Force's flagship cloud during an upgrade, putting personnel and operational data at risk and pausing migration work while Cyber Command assesses the damage.",
-          "source": "Reuters",
-          "url": "https://reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27"
+          "headline": "SpaceX disputes report that Iran used Starlink against US forces",
+          "summary": "The Washington Post reported Iran used Starlink terminals in early attacks; SpaceX denies it, while the Pentagon pushed back on only part of the story. SpaceX has since tightened reseller rules.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
         },
         {
-          "headline": "UK's DWP knocked offline by a 'serious' cyber incident",
-          "summary": "The Department for Work and Pensions took services down on Friday; ministers say no personal data was taken so far, with the NCSC investigating.",
-          "source": "Reuters",
-          "url": "https://reuters.com/legal/litigation/uk-pensions-department-hit-by-cyber-incident-2026-11-27"
-        },
-        {
-          "headline": "OpenAI countersues Apple over hardware trade secrets",
-          "summary": "OpenAI alleges Apple lifted hardware details and leaned on shared suppliers, escalating their legal fight; a trial is pencilled in for July 2027.",
+          "headline": "DeepMind credits self-improving AI for its rapid Gemini gains",
+          "summary": "Koray Kavukcuoglu says advances in recursive self-improvement explain the lab's recent jump, with four Gemini models shipped in a few months.",
           "source": "Financial Times",
-          "url": "https://ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4"
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+        },
+        {
+          "headline": "Samsung readies its first humanoid robot for CES",
+          "summary": "A full-body-control prototype has been shown to Samsung's board ahead of a planned January showcase in Las Vegas.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
         }
       ]
     },
@@ -75,10 +71,10 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Cygnus NG-25 cargo launch to the ISS is today",
-          "summary": "Falcon 9 is set to loft Northrop Grumman's Cygnus at about 15:47 Irish time with roughly 5 tonnes of supplies, including NASA's first space crop-production chamber; cloud was the main weather concern, with Monday as backup.",
-          "source": "Northrop Grumman",
-          "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+          "headline": "Quiet day; Cygnus NG-25 outcome not yet confirmed",
+          "summary": "Yesterday's planned Falcon 9 launch of the Cygnus NG-25 cargo ship to the ISS had no confirmed result in the sources available at press time; check NASA's coverage for launch and berthing timing.",
+          "source": "Space Launch Schedule",
+          "url": "https://www.spacelaunchschedule.com/space-news/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"
         }
       ]
     },
@@ -86,10 +82,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: poor",
-          "summary": "Forecasts point to cloud building through the afternoon with light rain by evening and heavier rain overnight into Monday, so little chance of clear sky after the ~16:15 sunset. The waning gibbous Moon (roughly 70% lit) would wash out faint targets anyway; try again later in the week when it turns colder.",
-          "source": "Yr (Norwegian Met Institute)",
-          "url": "https://www.yr.no/en/forecast/daily-table/2-2963597/Ireland/Ireland"
+          "headline": "Tonight in Cavan: mixed, and the Moon is in the way later",
+          "summary": "Couldn't pull this morning's Met Éireann cloud forecast, so check before heading out. Dark by about 18:15; a bright waning gibbous Moon (roughly 70% lit, a week past full) rises mid-evening, so the best window for faint stuff is 18:15-20:30, with Saturn low in the south-west and Jupiter climbing in the east later.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/forecasts"
         }
       ]
     },
@@ -97,10 +93,22 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Quiet weekend on the watchlist",
-          "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 Remastered or Borderlands since Friday's patch 5.02 news. Next up: Dawn of War IV on Thursday, then The Game Awards and Silksong's free expansion the following week.",
-          "source": "GamesRadar",
-          "url": "https://www.gamesradar.com/uk/upcoming-cd-projekt-red-games/"
+          "headline": "Todd Howard: Elder Scrolls 6 is set in Hammerfell and progressing well",
+          "summary": "Bethesda's boss gave a rare update on the long-awaited sequel, confirming the region fans had long suspected.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
+        },
+        {
+          "headline": "Rockstar rebuilt GTA 6's vehicle handling from scratch",
+          "summary": "Rockstar says the driving simulation was completely rewritten for the new game.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
+        },
+        {
+          "headline": "Watchlist quiet",
+          "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands 4 over the weekend.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/archive/2026/11/"
         }
       ]
     },
@@ -108,10 +116,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Still quiet; ADCC Latin America on Saturday",
-          "summary": "No major grappling results this weekend. ADCC Latin America (5 Dec) and IBJJF No-Gi Worlds in Las Vegas (10-12 Dec) are the next big dates.",
+          "headline": "Quiet week before ADCC Latin America on Saturday",
+          "summary": "No major results over the weekend; the ADCC Latin American Championship on 5 Dec and IBJJF No-Gi Worlds the following weekend are next up.",
           "source": "FloGrappling",
-          "url": "https://www.flograppling.com/articles/16459071-mundial-no-gi-2026-astros-garantem-presenca-em-las-vegas"
+          "url": "https://www.flograppling.com/"
         }
       ]
     },
@@ -119,16 +127,10 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "UFC Riyadh next Saturday: Garry and Riley both on the card",
-          "summary": "Adesanya vs Magomedov headlines at the anb Arena on 5 Dec, with Ireland's Ian Machado Garry facing Yaroslav Amosov over five rounds and England's Luke Riley meeting Gabriel Santos; both bouts moved over from UFC 335.",
-          "source": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Magomedov"
-        },
-        {
-          "headline": "Cage Warriors 215 featured ex-UFC names",
-          "summary": "Last night's card included Nathan Fletcher vs Danilo Adreani and Jordan Vucenic vs Ieuan Davies; results weren't widely reported by press time.",
-          "source": "MMA Junkie (Yahoo Sports)",
-          "url": "https://sports.yahoo.com/mma/articles/ufc-veterans-combat-sports-action-130152358.html"
+          "headline": "Fight week for UFC Riyadh: Garry and Riley both in action Saturday",
+          "summary": "Adesanya meets Shara Magomedov in the main event, with Ian Machado Garry against Yaroslav Amosov in the co-main and Liverpool's Luke Riley also on the card.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/11/07/israel-adesanya-vs-shara-bullet-headlines-ufc-saudi-arabia-ian-garry-vs-yaroslav-amosov-co-main/"
         }
       ]
     }

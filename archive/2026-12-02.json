@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T06:10:46+00:00",
+  "headline": "Anthropic calms an encryption scare while OpenAI countersues Apple, Cygnus XL is berthed at the ISS, Cavan gets a clear frosty night, and Abu Dhabi still has money on the line for P3.",
+  "upcoming": [
+    {"when": "Thu 3 Dec", "what": "Release day: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold, Dragon Quest Monsters: The Withered World; CoD MW4 Season 1 Reloaded"},
+    {"when": "Fri 4 Dec", "what": "F1 Abu Dhabi GP practice: FP1 09:30, FP2 13:00 Irish (Vesti in Russell's Mercedes for FP1)"},
+    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Magomedov, Ian Machado Garry vs Amosov (prelims ~15:00, main card ~18:00 Irish); F1 qualifying 14:00; ADCC Latin America Championship"},
+    {"when": "Sun 6 Dec", "what": "F1 Abu Dhabi GP season finale, 13:00 Irish"},
+    {"when": "10-12 Dec", "what": "Path of Exile 2 1.0 (Thu 10); IBJJF No-Gi Worlds, Las Vegas; Silksong 'Sea of Sorrow' expansion (Fri 11); UFC 335 Oliveira vs Lopes (Sat 12)"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak, with a thin moon near new — the best meteor night of the year if skies play along"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {"headline": "Anthropic says its AI hasn't broken encryption", "summary": "After days of speculation over a research paper, Anthropic clarified that its work questions some maths behind quantum-resistant schemes, and an independent review found no immediate threat to current standards.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"},
+        {"headline": "OpenAI countersues Apple", "summary": "OpenAI accuses Apple of trade secret theft and of leaning on hardware suppliers, answering Apple's earlier suit; Apple calls it a distraction.", "source": "Quartz", "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"},
+        {"headline": "Unreleased Anthropic model finds 18-year-old network-boot bug", "summary": "A research model turned up a remote code execution flaw in server network-boot firmware that had gone unnoticed for 18 years — one for the networking crowd.", "source": "ai.info", "url": "https://ai.info/news/anthropic-ai-model-server-firmware-vulnerability"},
+        {"headline": "Amazon takes on Office with AI-first Quick apps", "summary": "AWS is launching Quick Docs in preview this month, with Quick Sheets and Quick Slides due in January, built around AI agents working inside the files.", "source": "The Decoder", "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"}
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {"headline": "Cygnus XL berthed at the ISS", "summary": "Jessica Watkins grabbed NG-25 with Canadarm2 just before 08:00 Irish time yesterday; its ~5 tonnes include a microgravity welding experiment and a crop-growth chamber, and it stays until May.", "source": "CASRAI", "url": "https://casrai.org/news/nasa-ng-25-cygnus-xl-arrives-iss-11000-pounds-research-investigations-2026"},
+        {"headline": "AI-assisted proof pushes on the Riemann hypothesis", "summary": "Axiom Math posted a machine-checked Lean proof of a conditional result extending Riemann-type work to totally real fields — narrow, but a sign of where formal maths is heading.", "source": "ai.info", "url": "https://ai.info/news/axiom-lean-extended-riemann-totally-real-fields"}
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {"headline": "Tonight in Cavan: good — clear, cold and still", "summary": "Met Éireann expects a dry, mostly clear night with light winds and frost; mist and fog may form later, so the best window is roughly 18:00-23:00 before the waning half moon rises around midnight. Look for Saturn in the south-west early on and Jupiter climbing in the east later.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {"headline": "Metro 2039 goes gold", "summary": "4A's next Metro is finished and holding its 4 February 2027 date.", "source": "Gaming Route", "url": "https://gamingroute.com/gaming-news-today-december-1-2026/"},
+        {"headline": "Game Pass December wave 1 lands", "summary": "Fourteen games arrive between 1 and 17 December, led by The Outer Worlds 2, while 13 titles leave mid- and end-month.", "source": "Gaming Route", "url": "https://gamingroute.com/xbox-game-pass-december-2026/"},
+        {"headline": "MindsEye studio reportedly sues a YouTuber for £150M", "summary": "Build a Rocket Boy has reportedly filed suit against critic Cyber Boi, in one of the stranger studio-versus-creator fights of the year.", "source": "Gaming Route / PC Gamer", "url": "https://gamingroute.com/gaming-news-today-december-1-2026/"},
+        {"headline": "Watchlist quiet", "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands in the last day; CD Projekt has already said The Witcher 4 skips this year's Game Awards.", "source": "AOL / CD Projekt", "url": "https://www.aol.com/articles/cd-projekt-says-witcher-4-094805734.html"}
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {"headline": "Still quiet before a busy fortnight", "summary": "No major grappling results in the last 48 hours; ADCC Latin America is on Saturday and IBJJF No-Gi Worlds run 10-12 December in Las Vegas.", "source": "IBJJF", "url": "https://ibjjf.com/events/championships"}
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {"headline": "Garry says Amosov isn't a punishment", "summary": "Ian Machado Garry insists he asked for a quick return and took the unbeaten-in-UFC Amosov willingly, while taking shots at the UFC for booking Prates vs Morales for an interim belt on 30 January.", "source": "Particle (BJPenn/CBS/Heavy)", "url": "https://particle.news/story/ian-machado-garry-insists-amosov-match-is-not-punishment-as-ufc-books-interim-title-path"},
+        {"headline": "Garry questions Amosov's 30-1 record", "summary": "The Irishman has called Amosov's record padded ahead of Saturday's five-round co-main in Riyadh.", "source": "WiseVoter", "url": "https://wisevoter.com/world/2026/12/02/garry-amosov-record-padded-ufc-saudi-arabia"},
+        {"headline": "UFC Riyadh card at a glance", "summary": "Adesanya vs Shara Magomedov headlines, with Chokheli vs Dulatov, Santos vs Abdullaev and Tuchalov vs Cutelaba also on the main card; Garry is the only Irish/UK name.", "source": "MiddleEasy", "url": "https://middleeasy.com/mma-news/ufc-saudi-arabia-full-card-december5-2026/"}
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {"headline": "Titles done, but P3 is a three-Brit scrap", "summary": "With Antonelli and Mercedes already champions, Russell (282), Hamilton (275) and Norris (274) fight for third; Russell seals it with a top-two finish.", "source": "The National", "url": "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"},
+        {"headline": "Red Bull and McLaren level for P3 in constructors'", "summary": "Both sit on 456 points with Red Bull ahead on wins; roughly $10m and 2027 wind-tunnel time ride on who outscores whom on Sunday.", "source": "The National", "url": "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"},
+        {"headline": "Russell sits out FP1", "summary": "Frederik Vesti takes his Mercedes for Friday's opening session, his fourth practice run for the team this year.", "source": "Yahoo Sports / GPblog", "url": "https://sports.yahoo.com/f1/articles/russell-miss-opening-practice-session-160700492.html"}
+      ]
+    }
+  ]
+}

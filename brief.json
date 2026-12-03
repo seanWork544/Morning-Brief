@@ -1,67 +1,65 @@
 {
-  "date": "2026-12-02",
-  "generated": "2026-12-02T06:10:46+00:00",
-  "headline": "Anthropic calms an encryption scare while OpenAI countersues Apple, Cygnus XL is berthed at the ISS, Cavan gets a clear frosty night, and Abu Dhabi still has money on the line for P3.",
+  "date": "2026-12-03",
+  "generated": "2026-12-03T06:15:41+00:00",
+  "headline": "Amazon goes big on open AI models and custom chips at re:Invent, Europa Clipper slingshots past Earth tonight, Stroll's back puts Aston Martin on alert for the Abu Dhabi finale, and Garry keeps the pressure on Amosov before Saturday.",
   "upcoming": [
-    {"when": "Thu 3 Dec", "what": "Release day: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold, Dragon Quest Monsters: The Withered World; CoD MW4 Season 1 Reloaded"},
-    {"when": "Fri 4 Dec", "what": "F1 Abu Dhabi GP practice: FP1 09:30, FP2 13:00 Irish (Vesti in Russell's Mercedes for FP1)"},
-    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Magomedov, Ian Machado Garry vs Amosov (prelims ~15:00, main card ~18:00 Irish); F1 qualifying 14:00; ADCC Latin America Championship"},
+    {"when": "Thu 3 Dec", "what": "Release day: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold, Dragon Quest Monsters: The Withered World; Europa Clipper's closest approach to Earth ~20:14 Irish"},
+    {"when": "Fri 4 Dec", "what": "F1 Abu Dhabi GP practice: FP1 09:30, FP2 13:00 Irish; Monster Hunter Wilds on Switch 2"},
+    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Shara Magomedov, Ian Machado Garry vs Amosov (prelims 15:00, main card 18:00 Irish); F1 qualifying 14:00; ADCC Latin America Championship"},
     {"when": "Sun 6 Dec", "what": "F1 Abu Dhabi GP season finale, 13:00 Irish"},
-    {"when": "10-12 Dec", "what": "Path of Exile 2 1.0 (Thu 10); IBJJF No-Gi Worlds, Las Vegas; Silksong 'Sea of Sorrow' expansion (Fri 11); UFC 335 Oliveira vs Lopes (Sat 12)"},
-    {"when": "13-14 Dec", "what": "Geminid meteor shower peak, with a thin moon near new — the best meteor night of the year if skies play along"}
+    {"when": "9-12 Dec", "what": "Attack on Titan 3 (Wed 9); The Game Awards and Professor Layton and the New World of Steam (Thu 10); Path of Exile 2 1.0 (11 Dec per ScreenRant); IBJJF No-Gi Worlds, Las Vegas (10-12); UFC 335 Oliveira vs Lopes (Sat 12)"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak, up to 100+/hour under dark skies with a thin moon; Frostpunk 2: The Surge DLC (Mon 14)"}
   ],
   "sections": [
     {
       "title": "Tech",
       "items": [
-        {"headline": "Anthropic says its AI hasn't broken encryption", "summary": "After days of speculation over a research paper, Anthropic clarified that its work questions some maths behind quantum-resistant schemes, and an independent review found no immediate threat to current standards.", "source": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"},
-        {"headline": "OpenAI countersues Apple", "summary": "OpenAI accuses Apple of trade secret theft and of leaning on hardware suppliers, answering Apple's earlier suit; Apple calls it a distraction.", "source": "Quartz", "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"},
-        {"headline": "Unreleased Anthropic model finds 18-year-old network-boot bug", "summary": "A research model turned up a remote code execution flaw in server network-boot firmware that had gone unnoticed for 18 years — one for the networking crowd.", "source": "ai.info", "url": "https://ai.info/news/anthropic-ai-model-server-firmware-vulnerability"},
-        {"headline": "Amazon takes on Office with AI-first Quick apps", "summary": "AWS is launching Quick Docs in preview this month, with Quick Sheets and Quick Slides due in January, built around AI agents working inside the files.", "source": "The Decoder", "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"}
+        {"headline": "Amazon releases Ergo, an open-weights coding model", "summary": "Unveiled at re:Invent, Ergo is a 1.1-trillion-parameter mixture-of-experts agentic coding model with a 1M-token context, priced cheaply on Bedrock — though Amazon's own numbers put it behind Kimi K3.1 Pro on at least one coding benchmark.", "source": "About Amazon", "url": "https://www.aboutamazon.com/amazon-ergo"},
+        {"headline": "Trainium3SR splits AI inference across two chips", "summary": "AWS pairs Trainium3 for prompt processing with a new SRAM-based chip for token generation, claiming up to 2,200 tokens per second on Ergo; it's in limited preview, with Trainium4 slated for 2027.", "source": "About Amazon", "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"},
+        {"headline": "OpenAI's cyber models land on AWS Bedrock", "summary": "An expanded OpenAI–AWS deal brings GPT-6 Cyber and related security models to Bedrock, plus up to $25M in AWS credits for essential-services customers.", "source": "OpenAI", "url": "https://openai.com/index/openai-aws-reinvent-2026"},
+        {"headline": "Jeff Dean's Discovery Loop raises a $1.2B seed", "summary": "The former Google chief scientist's AI-for-science startup closed one of the largest seed rounds ever, led by Radical and Khosla with Alphabet participating.", "source": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"}
       ]
     },
     {
       "title": "Science & Space",
       "items": [
-        {"headline": "Cygnus XL berthed at the ISS", "summary": "Jessica Watkins grabbed NG-25 with Canadarm2 just before 08:00 Irish time yesterday; its ~5 tonnes include a microgravity welding experiment and a crop-growth chamber, and it stays until May.", "source": "CASRAI", "url": "https://casrai.org/news/nasa-ng-25-cygnus-xl-arrives-iss-11000-pounds-research-investigations-2026"},
-        {"headline": "AI-assisted proof pushes on the Riemann hypothesis", "summary": "Axiom Math posted a machine-checked Lean proof of a conditional result extending Riemann-type work to totally real fields — narrow, but a sign of where formal maths is heading.", "source": "ai.info", "url": "https://ai.info/news/axiom-lean-extended-riemann-totally-real-fields"}
+        {"headline": "Europa Clipper's last Earth flyby is today", "summary": "NASA's Jupiter-bound probe makes its final gravity assist at around 20:14 Irish time, passing roughly 3,200 km above the ocean west of Africa; large amateur telescopes in southern Europe and Africa may catch it, but it's not one for Ireland. Jupiter arrival is due in April 2030.", "source": "Cosmic Herald", "url": "https://cosmicherald.com/article/europa-clipper-earth-gravity-assist-flyby-december-2026"},
+        {"headline": "December sky: Geminids, a record supermoon and a planet parade", "summary": "The Geminids peak on the night of 13-14 December, the closest full moon of the decade follows on the 23rd, and five planets line up in late-December evening skies.", "source": "TLDR Daily News", "url": "https://tldrdailynews.com/news/science/science/december-2026-skywatching-europa-clipper-flyby-geminids-and-supermoon-4rz3hxvsj4"}
       ]
     },
     {
       "title": "Stargazing",
       "items": [
-        {"headline": "Tonight in Cavan: good — clear, cold and still", "summary": "Met Éireann expects a dry, mostly clear night with light winds and frost; mist and fog may form later, so the best window is roughly 18:00-23:00 before the waning half moon rises around midnight. Look for Saturn in the south-west early on and Jupiter climbing in the east later.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
+        {"headline": "Tonight in Cavan: poor — cloud, mist and drizzle", "summary": "Met Éireann expects cloud spreading in through the day and a cloudy, misty night with patchy drizzle and fog, so little chance of clear sky; if a gap appears, early evening (after about 17:00) is best, before the waning moon rises late. Last night was the one to use — the Geminids on the 13th-14th are the next big target.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
       ]
     },
     {
       "title": "Gaming",
       "items": [
-        {"headline": "Metro 2039 goes gold", "summary": "4A's next Metro is finished and holding its 4 February 2027 date.", "source": "Gaming Route", "url": "https://gamingroute.com/gaming-news-today-december-1-2026/"},
-        {"headline": "Game Pass December wave 1 lands", "summary": "Fourteen games arrive between 1 and 17 December, led by The Outer Worlds 2, while 13 titles leave mid- and end-month.", "source": "Gaming Route", "url": "https://gamingroute.com/xbox-game-pass-december-2026/"},
-        {"headline": "MindsEye studio reportedly sues a YouTuber for £150M", "summary": "Build a Rocket Boy has reportedly filed suit against critic Cyber Boi, in one of the stranger studio-versus-creator fights of the year.", "source": "Gaming Route / PC Gamer", "url": "https://gamingroute.com/gaming-news-today-december-1-2026/"},
-        {"headline": "Watchlist quiet", "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands in the last day; CD Projekt has already said The Witcher 4 skips this year's Game Awards.", "source": "AOL / CD Projekt", "url": "https://www.aol.com/articles/cd-projekt-says-witcher-4-094805734.html"}
+        {"headline": "Big release day: Dawn of War IV and Thief Remastered", "summary": "Today brings Warhammer 40,000: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold and Dragon Quest Monsters: The Withered World, with Monster Hunter Wilds hitting Switch 2 tomorrow.", "source": "Screen Rant", "url": "https://screenrant.com/december-2026-video-games-releases-schedule-lineup/"},
+        {"headline": "Game Awards week ahead", "summary": "The Game Awards land on 10 December alongside Professor Layton and the New World of Steam, with Path of Exile 2's full launch right behind it.", "source": "Screen Rant", "url": "https://screenrant.com/december-2026-video-games-releases-schedule-lineup/"},
+        {"headline": "Watchlist: quiet, latest Witcher 4 notes", "summary": "Nothing new in the last day on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands; the most recent Witcher 4 reports (late November) had Sony handling its marketing ahead of a 2028 target, and CD Projekt has said it skips this year's Game Awards.", "source": "VGTimes", "url": "https://vgtimes.com/games/the-witcher-4/news/"}
       ]
     },
     {
       "title": "BJJ & Grappling",
       "items": [
-        {"headline": "Still quiet before a busy fortnight", "summary": "No major grappling results in the last 48 hours; ADCC Latin America is on Saturday and IBJJF No-Gi Worlds run 10-12 December in Las Vegas.", "source": "IBJJF", "url": "https://ibjjf.com/events/championships"}
+        {"headline": "Quiet before ADCC Latin America and No-Gi Worlds", "summary": "No major grappling results in the last 48 hours; ADCC Latin America runs Saturday and IBJJF No-Gi Worlds follow 10-12 December in Las Vegas.", "source": "IBJJF", "url": "https://ibjjf.com/events/championships"}
       ]
     },
     {
       "title": "MMA",
       "items": [
-        {"headline": "Garry says Amosov isn't a punishment", "summary": "Ian Machado Garry insists he asked for a quick return and took the unbeaten-in-UFC Amosov willingly, while taking shots at the UFC for booking Prates vs Morales for an interim belt on 30 January.", "source": "Particle (BJPenn/CBS/Heavy)", "url": "https://particle.news/story/ian-machado-garry-insists-amosov-match-is-not-punishment-as-ufc-books-interim-title-path"},
-        {"headline": "Garry questions Amosov's 30-1 record", "summary": "The Irishman has called Amosov's record padded ahead of Saturday's five-round co-main in Riyadh.", "source": "WiseVoter", "url": "https://wisevoter.com/world/2026/12/02/garry-amosov-record-padded-ufc-saudi-arabia"},
-        {"headline": "UFC Riyadh card at a glance", "summary": "Adesanya vs Shara Magomedov headlines, with Chokheli vs Dulatov, Santos vs Abdullaev and Tuchalov vs Cutelaba also on the main card; Garry is the only Irish/UK name.", "source": "MiddleEasy", "url": "https://middleeasy.com/mma-news/ufc-saudi-arabia-full-card-december5-2026/"}
+        {"headline": "Garry: 'I could have beaten Islam'", "summary": "In a UFC.com fight-week feature, Ian Machado Garry says outside opinions don't matter, believes he should have beaten Makhachev, and calls Amosov the test that proves who's elite — though a win offers him little ranking upside.", "source": "UFC.com", "url": "https://www.ufc.com/news/ian-machado-garry-back-to-the-future-ufc-saudi-arabia"},
+        {"headline": "Garry waves off Khabib comparisons for Amosov", "summary": "The Irishman says Amosov's UFC wins over Joel Alvarez and Neil Magny aren't elite-level and dismisses talk of him as the next Khabib or Chimaev; a loss would cost Garry his top-five spot.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/ian-garry-questions-yaroslav-amosov-comparisons-to-khabib-nurmagomedov-and-khamzat-chimaev"}
       ]
     },
     {
       "title": "Motorsport",
       "items": [
-        {"headline": "Titles done, but P3 is a three-Brit scrap", "summary": "With Antonelli and Mercedes already champions, Russell (282), Hamilton (275) and Norris (274) fight for third; Russell seals it with a top-two finish.", "source": "The National", "url": "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"},
-        {"headline": "Red Bull and McLaren level for P3 in constructors'", "summary": "Both sit on 456 points with Red Bull ahead on wins; roughly $10m and 2027 wind-tunnel time ride on who outscores whom on Sunday.", "source": "The National", "url": "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"},
-        {"headline": "Russell sits out FP1", "summary": "Frederik Vesti takes his Mercedes for Friday's opening session, his fourth practice run for the team this year.", "source": "Yahoo Sports / GPblog", "url": "https://sports.yahoo.com/f1/articles/russell-miss-opening-practice-session-160700492.html"}
+        {"headline": "Stroll doubtful with back trouble", "summary": "Aston Martin is preparing for Lance Stroll to miss the finale; reserve Jak Crawford is the likely stand-in, with Stoffel Vandoorne also on site.", "source": "Yahoo Sports / GPblog", "url": "https://sports.yahoo.com/f1/articles/aston-martin-experienced-driver-standby-190000365.html"},
+        {"headline": "Verstappen chases a sixth Abu Dhabi win in seven years", "summary": "He reckons Yas Marina suits Red Bull, who are level with McLaren on 456 points for third in the constructors' — a gap worth around €10m.", "source": "Yahoo Sports / AFP", "url": "https://sports.yahoo.com/f1/articles/verstappen-hunts-record-sixth-win-045456998.html"},
+        {"headline": "Hamilton and Verstappen front today's press conferences", "summary": "Hamilton sits with Norris and Lindblad, Verstappen with Antonelli and Albon; Hamilton also stays on for Tuesday's post-season tyre test.", "source": "GPblog", "url": "https://www.gpblog.com/en/news/hamilton-verstappen-and-norris-all-called-up-by-fia-in-abu-dhabi"}
       ]
     }
   ]

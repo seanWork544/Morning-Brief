@@ -51,7 +51,7 @@
       "title": "MMA",
       "items": [
         {"headline": "Garry: 'I could have beaten Islam'", "summary": "In a UFC.com fight-week feature, Ian Machado Garry says outside opinions don't matter, believes he should have beaten Makhachev, and calls Amosov the test that proves who's elite — though a win offers him little ranking upside.", "source": "UFC.com", "url": "https://www.ufc.com/news/ian-machado-garry-back-to-the-future-ufc-saudi-arabia"},
-        {"headline": "Garry waves off Khabib comparisons for Amosov", "summary": "The Irishman says Amosov's UFC wins over Joel Alvarez and Neil Magny aren't elite-level and dismisses talk of him as the next Khabib or Chimaev; a loss would cost Garry his top-five spot.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/ian-garry-questions-yaroslav-amosov-comparisons-to-khabib-nurmagomedov-and-khamzat-chimaev"}
+        {"headline": "Garry waves off Khabib comparisons for Amosov", "summary": "The Irishman says Amosov's UFC wins over Joel Alvarez and Neil Magny aren't elite-level and dismisses talk of him as the next Khabib or Chimaev; a loss would put his place near the top of the welterweight rankings at risk.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/ian-garry-questions-yaroslav-amosov-comparisons-to-khabib-nurmagomedov-and-khamzat-chimaev"}
       ]
     },
     {
@@ -59,7 +59,7 @@
       "items": [
         {"headline": "Stroll doubtful with back trouble", "summary": "Aston Martin is preparing for Lance Stroll to miss the finale; reserve Jak Crawford is the likely stand-in, with Stoffel Vandoorne also on site.", "source": "Yahoo Sports / GPblog", "url": "https://sports.yahoo.com/f1/articles/aston-martin-experienced-driver-standby-190000365.html"},
         {"headline": "Verstappen chases a sixth Abu Dhabi win in seven years", "summary": "He reckons Yas Marina suits Red Bull, who are level with McLaren on 456 points for third in the constructors' — a gap worth around €10m.", "source": "Yahoo Sports / AFP", "url": "https://sports.yahoo.com/f1/articles/verstappen-hunts-record-sixth-win-045456998.html"},
-        {"headline": "Hamilton and Verstappen front today's press conferences", "summary": "Hamilton sits with Norris and Lindblad, Verstappen with Antonelli and Albon; Hamilton also stays on for Tuesday's post-season tyre test.", "source": "GPblog", "url": "https://www.gpblog.com/en/news/hamilton-verstappen-and-norris-all-called-up-by-fia-in-abu-dhabi"}
+        {"headline": "Hamilton and Verstappen front today's press conferences", "summary": "Hamilton sits with Norris and Lindblad, Verstappen with Antonelli and Albon; Hamilton also stays on for the post-season tyre test.", "source": "GPblog", "url": "https://www.gpblog.com/en/news/hamilton-verstappen-and-norris-all-called-up-by-fia-in-abu-dhabi"}
       ]
     }
   ]

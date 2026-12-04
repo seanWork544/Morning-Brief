@@ -1,66 +1,44 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03T06:15:41+00:00",
-  "headline": "Amazon goes big on open AI models and custom chips at re:Invent, Europa Clipper slingshots past Earth tonight, Stroll's back puts Aston Martin on alert for the Abu Dhabi finale, and Garry keeps the pressure on Amosov before Saturday.",
+  "date": "2026-12-04",
+  "generated": "2026-12-04T06:10:42+00:00",
+  "headline": "A quantum-security scare knocks Bitcoin down 11%, Europa Clipper slingshots past Earth toward Jupiter, The Witcher 4 is teased for next week's Game Awards, and Stroll sits out FP1 as the F1 season finale gets underway in Abu Dhabi.",
   "upcoming": [
-    {"when": "Thu 3 Dec", "what": "Release day: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold, Dragon Quest Monsters: The Withered World; Europa Clipper's closest approach to Earth ~20:14 Irish"},
-    {"when": "Fri 4 Dec", "what": "F1 Abu Dhabi GP practice: FP1 09:30, FP2 13:00 Irish; Monster Hunter Wilds on Switch 2"},
-    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Shara Magomedov, Ian Machado Garry vs Amosov (prelims 15:00, main card 18:00 Irish); F1 qualifying 14:00; ADCC Latin America Championship"},
+    {"when": "Fri 4 Dec", "what": "F1 Abu Dhabi GP practice: FP1 09:30, FP2 13:00 Irish; Fight to Win 331 (22:00 Irish)"},
+    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Shara Magomedov, Ian Machado Garry vs Amosov (prelims 15:00, main card 18:00 Irish); F1 qualifying 14:00; ADCC Latin America Championship (from 12:00 Irish)"},
     {"when": "Sun 6 Dec", "what": "F1 Abu Dhabi GP season finale, 13:00 Irish"},
-    {"when": "9-12 Dec", "what": "Attack on Titan 3 (Wed 9); The Game Awards and Professor Layton and the New World of Steam (Thu 10); Path of Exile 2 1.0 (11 Dec per ScreenRant); IBJJF No-Gi Worlds, Las Vegas (10-12); UFC 335 Oliveira vs Lopes (Sat 12)"},
-    {"when": "13-14 Dec", "what": "Geminid meteor shower peak, up to 100+/hour under dark skies with a thin moon; Frostpunk 2: The Surge DLC (Mon 14)"}
+    {"when": "9-12 Dec", "what": "Attack on Titan 3 (Wed 9); The Game Awards with an expected Witcher 4 showing (Thu 10); IBJJF No-Gi Worlds, Las Vegas (10-12); UFC 335 Oliveira vs Lopes (Sat 12)"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a near-new moon; Frostpunk 2: The Surge DLC (Mon 14)"}
   ],
   "sections": [
-    {
-      "title": "Tech",
-      "items": [
-        {"headline": "Amazon releases Ergo, an open-weights coding model", "summary": "Unveiled at re:Invent, Ergo is a 1.1-trillion-parameter mixture-of-experts agentic coding model with a 1M-token context, priced cheaply on Bedrock — though Amazon's own numbers put it behind Kimi K3.1 Pro on at least one coding benchmark.", "source": "About Amazon", "url": "https://www.aboutamazon.com/amazon-ergo"},
-        {"headline": "Trainium3SR splits AI inference across two chips", "summary": "AWS pairs Trainium3 for prompt processing with a new SRAM-based chip for token generation, claiming up to 2,200 tokens per second on Ergo; it's in limited preview, with Trainium4 slated for 2027.", "source": "About Amazon", "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"},
-        {"headline": "OpenAI's cyber models land on AWS Bedrock", "summary": "An expanded OpenAI–AWS deal brings GPT-6 Cyber and related security models to Bedrock, plus up to $25M in AWS credits for essential-services customers.", "source": "OpenAI", "url": "https://openai.com/index/openai-aws-reinvent-2026"},
-        {"headline": "Jeff Dean's Discovery Loop raises a $1.2B seed", "summary": "The former Google chief scientist's AI-for-science startup closed one of the largest seed rounds ever, led by Radical and Khosla with Alphabet participating.", "source": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"}
-      ]
-    },
-    {
-      "title": "Science & Space",
-      "items": [
-        {"headline": "Europa Clipper's last Earth flyby is today", "summary": "NASA's Jupiter-bound probe makes its final gravity assist at around 20:14 Irish time, passing roughly 3,200 km above the ocean west of Africa; large amateur telescopes in southern Europe and Africa may catch it, but it's not one for Ireland. Jupiter arrival is due in April 2030.", "source": "Cosmic Herald", "url": "https://cosmicherald.com/article/europa-clipper-earth-gravity-assist-flyby-december-2026"},
-        {"headline": "December sky: Geminids, a record supermoon and a planet parade", "summary": "The Geminids peak on the night of 13-14 December, the closest full moon of the decade follows on the 23rd, and five planets line up in late-December evening skies.", "source": "TLDR Daily News", "url": "https://tldrdailynews.com/news/science/science/december-2026-skywatching-europa-clipper-flyby-geminids-and-supermoon-4rz3hxvsj4"}
-      ]
-    },
-    {
-      "title": "Stargazing",
-      "items": [
-        {"headline": "Tonight in Cavan: poor — cloud, mist and drizzle", "summary": "Met Éireann expects cloud spreading in through the day and a cloudy, misty night with patchy drizzle and fog, so little chance of clear sky; if a gap appears, early evening (after about 17:00) is best, before the waning moon rises late. Last night was the one to use — the Geminids on the 13th-14th are the next big target.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
-      ]
-    },
-    {
-      "title": "Gaming",
-      "items": [
-        {"headline": "Big release day: Dawn of War IV and Thief Remastered", "summary": "Today brings Warhammer 40,000: Dawn of War IV, Thief: The Dark Project Remastered, Rayman Legends Retold and Dragon Quest Monsters: The Withered World, with Monster Hunter Wilds hitting Switch 2 tomorrow.", "source": "Screen Rant", "url": "https://screenrant.com/december-2026-video-games-releases-schedule-lineup/"},
-        {"headline": "Game Awards week ahead", "summary": "The Game Awards land on 10 December alongside Professor Layton and the New World of Steam, with Path of Exile 2's full launch right behind it.", "source": "Screen Rant", "url": "https://screenrant.com/december-2026-video-games-releases-schedule-lineup/"},
-        {"headline": "Watchlist: quiet, latest Witcher 4 notes", "summary": "Nothing new in the last day on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands; the most recent Witcher 4 reports (late November) had Sony handling its marketing ahead of a 2028 target, and CD Projekt has said it skips this year's Game Awards.", "source": "VGTimes", "url": "https://vgtimes.com/games/the-witcher-4/news/"}
-      ]
-    },
-    {
-      "title": "BJJ & Grappling",
-      "items": [
-        {"headline": "Quiet before ADCC Latin America and No-Gi Worlds", "summary": "No major grappling results in the last 48 hours; ADCC Latin America runs Saturday and IBJJF No-Gi Worlds follow 10-12 December in Las Vegas.", "source": "IBJJF", "url": "https://ibjjf.com/events/championships"}
-      ]
-    },
-    {
-      "title": "MMA",
-      "items": [
-        {"headline": "Garry: 'I could have beaten Islam'", "summary": "In a UFC.com fight-week feature, Ian Machado Garry says outside opinions don't matter, believes he should have beaten Makhachev, and calls Amosov the test that proves who's elite — though a win offers him little ranking upside.", "source": "UFC.com", "url": "https://www.ufc.com/news/ian-machado-garry-back-to-the-future-ufc-saudi-arabia"},
-        {"headline": "Garry waves off Khabib comparisons for Amosov", "summary": "The Irishman says Amosov's UFC wins over Joel Alvarez and Neil Magny aren't elite-level and dismisses talk of him as the next Khabib or Chimaev; a loss would put his place near the top of the welterweight rankings at risk.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/ian-garry-questions-yaroslav-amosov-comparisons-to-khabib-nurmagomedov-and-khamzat-chimaev"}
-      ]
-    },
-    {
-      "title": "Motorsport",
-      "items": [
-        {"headline": "Stroll doubtful with back trouble", "summary": "Aston Martin is preparing for Lance Stroll to miss the finale; reserve Jak Crawford is the likely stand-in, with Stoffel Vandoorne also on site.", "source": "Yahoo Sports / GPblog", "url": "https://sports.yahoo.com/f1/articles/aston-martin-experienced-driver-standby-190000365.html"},
-        {"headline": "Verstappen chases a sixth Abu Dhabi win in seven years", "summary": "He reckons Yas Marina suits Red Bull, who are level with McLaren on 456 points for third in the constructors' — a gap worth around €10m.", "source": "Yahoo Sports / AFP", "url": "https://sports.yahoo.com/f1/articles/verstappen-hunts-record-sixth-win-045456998.html"},
-        {"headline": "Hamilton and Verstappen front today's press conferences", "summary": "Hamilton sits with Norris and Lindblad, Verstappen with Antonelli and Albon; Hamilton also stays on for the post-season tyre test.", "source": "GPblog", "url": "https://www.gpblog.com/en/news/hamilton-verstappen-and-norris-all-called-up-by-fia-in-abu-dhabi"}
-      ]
-    }
+    {"title": "Tech", "items": [
+      {"headline": "Quantum warnings rattle crypto markets", "summary": "After an NSA advisory and tech companies urged a faster move to post-quantum cryptography, Bitcoin fell over 11% to around $52K and ether dropped more than 9%.", "source": "Reuters", "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"},
+      {"headline": "Cloudflare pulls its post-quantum deadline forward to 2027", "summary": "Citing its own risk analysis and the NSA warning, Cloudflare now aims to be fully post-quantum two years earlier than planned — a notable move for anyone running network infrastructure.", "source": "Cloudflare", "url": "https://blog.cloudflare.com/project-quantum-leap/"},
+      {"headline": "Jensen Huang grilled by the US Senate", "summary": "Nvidia's CEO faced bipartisan questioning over export controls, with Sen. Elizabeth Warren accusing him of misleading lawmakers about chips reaching China.", "source": "Axios", "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing"},
+      {"headline": "EU warns Meta over AI scam ads", "summary": "A preliminary Digital Services Act finding tells Meta to tighten safeguards against deceptive AI-generated scam ads on Facebook and Instagram or face a fine.", "source": "New York Times", "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "Europa Clipper slingshots past Earth", "summary": "NASA's Jupiter-bound probe made its final planetary flyby yesterday evening, passing roughly 3,200 km above the Atlantic to pick up speed, with its instruments switched on for calibration against Earth.", "source": "Techno-Science", "url": "https://www.techno-science.net/en/news/europa-clipper-earth-flyby-jupiter-29844"},
+      {"headline": "Amazon books 120 more New Glenn launches", "summary": "Amazon signed for another 120 Blue Origin launches from 2029, plus a dedicated pad, to deploy more than 5,000 next-generation Leo internet satellites.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin"},
+      {"headline": "Mistral turns an AI model on physics", "summary": "The French lab's new model, Crashtral, is built to simulate physical systems rather than generate language — part of a wider push of AI into engineering and science.", "source": "Semafor", "url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: mixed — brief gaps, mostly cloud", "summary": "Dark by about 17:00; forecasts (Dublin-based, so a rough guide for Cavan) show mostly cloudy skies but dry, with short clear spells around 21:00-22:00 and again about 02:00-03:00. A waning crescent moon rises late, so any gap will be properly dark — rain arrives Saturday morning.", "source": "Yr (MET Norway)", "url": "https://www.yr.no/en/details/table/2-7778677/Ireland/Leinster/Dublin%20City/Dublin%20City"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "Watchlist: The Witcher 4 teased for The Game Awards", "summary": "A Game Awards teaser points to CD Projekt Red showing The Witcher 4 at next Thursday's show, with fans expecting the first proper look in a while.", "source": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"},
+      {"headline": "Rest of the watchlist quiet", "summary": "No fresh news on Cyberpunk 2, The Witcher 3's Songs of the Past or Borderlands 4 in the last day; Game Awards week may change that.", "source": "Game Rant", "url": "https://gamerant.com/the-witcher-4-game-awards-teaser-december-10-2026"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "Busy weekend: ADCC Latin America and Fight to Win 331", "summary": "Fight to Win 331 runs tonight and the ADCC Latin America Championship and ADCC Louisville Open go Saturday, all on FloGrappling; a fairly quiet news day otherwise ahead of No-Gi Worlds next week.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16485040-whats-streaming-on-flograppling-nov-30-dec-6"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "Garry vs Amosov: five rounds on Saturday", "summary": "Ian Machado Garry's co-main against Yaroslav Amosov — a Ukrainian army veteran with one loss in 31 fights — is the big test for Ireland's welterweight contender in Riyadh.", "source": "Athlon Sports", "url": "https://athlonsports.com/mma/who-is-yaroslav-amosov-ian-machado-garry-opponent-ufc-saudi-arabia"},
+      {"headline": "Adesanya meets Shara Magomedov in the main event", "summary": "The former champion, now ranked #9, faces the unbeaten-style striker 'Bullet' at middleweight; the card has had some shuffling, with Spivac vs Pinto reportedly removed.", "source": "UFC", "url": "https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "Stroll sits out FP1 but expects to race", "summary": "Lance Stroll says his back feels better and he's set for Sunday, though not guaranteed; he skips FP1 to protect it, with Aston Martin running Vandoorne and Jak Crawford in both cars this morning.", "source": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/"},
+      {"headline": "Alonso misses media day again", "summary": "Fernando Alonso skipped Thursday's media duties for personal reasons for a second race running, as Aston Martin's stand-ins do simulator correlation work for next year's car.", "source": "Crash.net", "url": "https://www.crash.net/f1/news/1111789/1/aston-martin-swaps-out-both-drivers-abu-dhabi-gp-fp1-amid-lance-stroll-back"},
+      {"headline": "Season finale weekend: practice today", "summary": "FP1 is at 09:30 and FP2 at 13:00 Irish time, with qualifying Saturday at 14:00 and the last race of 2026 on Sunday at 13:00.", "source": "RacingNews365", "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix"}
+    ]}
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T06:10:26+00:00",
+  "headline": "Adesanya gets a short-notice new opponent for tonight's UFC Riyadh with Ian Machado Garry in the co-main, Norris tops Friday practice ahead of Abu Dhabi qualifying, Microsoft offers buyouts to 60,000 staff, and ESA pushes for its own crewed spaceflight programme.",
+  "upcoming": [
+    {"when": "Sat 5 Dec", "what": "UFC Riyadh: Adesanya vs Kopylov, Ian Machado Garry vs Amosov (prelims 15:00, main card 18:00 Irish); F1 Abu Dhabi qualifying 14:00 Irish; ADCC Latin America Championship"},
+    {"when": "Sun 6 Dec", "what": "F1 Abu Dhabi GP season finale, 13:00 Irish"},
+    {"when": "9-11 Dec", "what": "Professor Layton and the New World of Steam (Wed 9); Attack on Titan 3 and The Game Awards with an expected Witcher 4 showing (Thu 10); Path of Exile 2 1.0 and Silksong's Sea of Sorrow update (Fri 11)"},
+    {"when": "10-12 Dec", "what": "IBJJF No-Gi World Championship, Las Vegas; UFC 335 Oliveira vs Lopes (Sat 12)"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a near-new moon; Frostpunk 2: The Surge DLC (Mon 14)"},
+    {"when": "15-17 Dec", "what": "ESA ministers meet in Rome on European human spaceflight (Tue 15); Nioh 3 DLC and Steam Winter Sale begins (Thu 17)"}
+  ],
+  "sections": [
+    {"title": "Tech", "items": [
+      {"headline": "Microsoft offers buyouts to about 60,000 staff", "summary": "More than a quarter of the workforce, across Windows, Xbox and Copilot, has been offered voluntary exits with a 9 December deadline for US staff; layoffs aren't ruled out.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"},
+      {"headline": "Nvidia-trained satellite AI ended up watching US bases", "summary": "Reporting says Nvidia A800 chips trained an AI for China's Jilin-1 satellites, one of which Iran's Revolutionary Guard later used to monitor US bases; Nvidia says the sales were legal.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"},
+      {"headline": "Congress edges toward tougher China chip curbs", "summary": "Proposals covering Nvidia processors and ASML chipmaking equipment are gaining ground, coming right after Jensen Huang's Senate grilling.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"},
+      {"headline": "DeepSeek may pull back on open-weight releases", "summary": "The Chinese lab is weighing limits on future open-source models, citing misuse risks such as cyberattacks — a blow for developers who rely on its free weights.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "ESA seeks go-ahead for European crewed spaceflight", "summary": "ESA will ask member states in Rome on 15 December for about €100M in early work on a European crew vehicle, part of a roughly €10B decade-long plan aiming for flights around 2036.", "source": "Orbital Wire", "url": "https://orbital-wire.com/agency-program-news/esa-seeks-ministerial-approval-european-human-spaceflight/"},
+      {"headline": "Gaia's fourth data release lands", "summary": "ESA unveiled Gaia data on some 2.8 billion stars, including record-setting black hole finds — a huge new resource for astronomers.", "source": "Starlust", "url": "https://starlust.org/watch-esa-unveils-goldmine-of-cosmic-data-from-gaia-covering-2-8-billion-stars-record-breaking-black-holes-and-more/"},
+      {"headline": "Dragonfly's rotors spin up in the wind tunnel", "summary": "NASA Langley tested the rotors of the Titan-bound rotorcraft, which is due to launch in July 2028 and reach Saturn's moon in 2034; also this week, Rocket Lab's Neutron moved into stage-one assembly.", "source": "Starlust", "url": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: good early, clouding over later", "summary": "Met Éireann expects clear spells across the north this evening after today's rain clears, turning cold with frost and fog patches, before cloud and drizzle creep up from the south overnight. Sunset is about 16:10 and it's dark by 18:00; best window roughly 18:00-midnight, with the waning crescent moon not rising until the small hours.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "Watchlist: Witcher 4 build-up to The Game Awards", "summary": "CD Projekt Red's tease points to a new look at The Witcher 4 at Thursday's show; no other new watchlist news today (Cyberpunk 2, Witcher 3, Borderlands 4 all quiet).", "source": "GameDaily", "url": "https://gamedaily.com/games/witcher-4-the-game-awards-2026-trailer-tease"},
+      {"headline": "A December of expansions rather than new games", "summary": "PC Gamer's rundown: the month is light on big launches but heavy on updates — Path of Exile 2's 1.0, Silksong's Sea of Sorrow, a Rogue Trader expansion and Frostpunk 2's The Surge, with Attack on Titan 3 on 10 December.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "ADCC Latin America today, No-Gi Worlds next week", "summary": "The ADCC Latin America Championship and Louisville Open run today on FloGrappling, and the IBJJF No-Gi Worlds follow in Las Vegas on 10-12 December. A quiet news day otherwise.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "Magomedov out, Kopylov steps in against Adesanya", "summary": "Shara Magomedov withdrew through illness and Roman Kopylov took the main event on three days' notice; both he and Adesanya made weight, and the whole 14-fight card came in on target.", "source": "Yahoo Sports", "url": "https://sports.yahoo.com/mma/articles/israel-adesanya-opponent-makes-weight-125735153.html"},
+      {"headline": "Ian Machado Garry vs Amosov is tonight's co-main", "summary": "Ireland's welterweight contender faces the one-loss Ukrainian in Riyadh; prelims start 15:00 and the main card 18:00 Irish time. England's Luke Riley also moves up to the main card against Gabriel Santos.", "source": "FightBook MMA", "url": "https://www.fightbookmma.com/ufc-riyadh-2026-weigh-in-results/"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "Norris quickest on Friday in Abu Dhabi", "summary": "Norris topped FP2 by 0.141s from Verstappen, with Russell third on his first run of the weekend; Verstappen led FP1 from the two Ferraris. Piastri lost a lap to track limits and finished seventh.", "source": "The Race", "url": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/"},
+      {"headline": "Stroll investigated as Aston Martin struggles", "summary": "Back in the car after his injury, Stroll reported power problems, finished last in FP2 and faces an investigation for impeding Piastri; Gasly is also under investigation for blocking Hulkenberg.", "source": "Crash.net", "url": "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results"},
+      {"headline": "Qualifying today, finale tomorrow", "summary": "Qualifying is at 14:00 Irish time and the last race of 2026 on Sunday at 13:00, with Red Bull chasing third in the constructors' from McLaren.", "source": "RacingNews365", "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix"}
+    ]}
+  ]
+}

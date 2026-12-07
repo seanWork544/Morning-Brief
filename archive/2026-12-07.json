@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-07T06:10:34+00:00",
+  "headline": "Verstappen steals the Abu Dhabi finale from Piastri on the penultimate lap as a one-point penalty swing hands Red Bull P3, the US says there's no evidence Huang broke the law, and Keighley teases CD Projekt for Thursday's Game Awards.",
+  "upcoming": [
+    {
+      "when": "Thu 10 Dec",
+      "what": "Attack on Titan 3 release; IBJJF No-Gi World Championship starts in Las Vegas (10-12 Dec)"
+    },
+    {
+      "when": "Fri 11 Dec",
+      "what": "The Game Awards, 00:30 Irish — watch for a CD Projekt appearance; Path of Exile 2 1.0 and Silksong's Sea of Sorrow launch"
+    },
+    {
+      "when": "Sat 12 Dec",
+      "what": "UFC 335: Oliveira vs Lopes for the BMF title, plus Pereira vs Pavlovich, Las Vegas (main card early Sunday Irish time)"
+    },
+    {
+      "when": "13-14 Dec",
+      "what": "Geminid meteor shower peak with a near-new moon; Frostpunk 2: The Surge DLC (Mon 14)"
+    },
+    {
+      "when": "15-17 Dec",
+      "what": "ESA ministers meet in Rome on European human spaceflight (Tue 15); Steam Winter Sale begins (Thu 17)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Verstappen wins the Abu Dhabi finale with a late pass on Piastri",
+          "summary": "Max Verstappen took his sixth Abu Dhabi win by passing Oscar Piastri on the penultimate lap, with new champion Kimi Antonelli third after leading early.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+        },
+        {
+          "headline": "Norris penalty costs McLaren P3 by a single point",
+          "summary": "A five-second post-race penalty for Norris after a late fight with Russell dropped him to fifth and handed Red Bull third in the constructors' by one point.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE"
+        },
+        {
+          "headline": "Pole-sitter Hadjar fades to eighth",
+          "summary": "Isack Hadjar lost the lead to Antonelli at the start, stopped early and struggled for pace, finishing over 23 seconds back. Leclerc waved Hamilton through for sixth.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8"
+        }
+      ]
+    },
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "US AG: no evidence Huang or Nvidia committed a crime",
+          "summary": "Todd Blanche said the export probe continues but nothing so far shows criminal conduct; Nvidia has created a chief compliance officer role after last week's late filing.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "headline": "NSA weighing curbs on AI-powered cryptography research",
+          "summary": "Reuters reports the NSA asked OpenAI and Anthropic to pause cryptographic work after AI-found weaknesses, with Google having halted similar research in November.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+        },
+        {
+          "headline": "Cyberattack halts LG Energy Solution's global battery output",
+          "summary": "The battery maker stopped production at all its plants after detecting an attack on Sunday, and its shares fell as much as 5.5% in Seoul.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Quiet weekend — Geminids are the next big thing",
+          "summary": "No major launches or discoveries since Saturday's NRO mission. The Geminid meteor shower peaks on the night of 13-14 December with a near-new moon, ideal if Cavan's skies cooperate.",
+          "source": "EarthSky",
+          "url": "https://earthsky.org/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor — cloud, then drizzle",
+          "summary": "Met Éireann expects a cloudy, mostly dry evening with mist and drizzle, then rain spreading from the west overnight; lows 6-10°C. Sunset is about 16:10 and the thin waning crescent moon won't rise until near dawn, but no clear window is forecast.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/ulster-forecast.html"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "CD Projekt teases a Game Awards appearance",
+          "summary": "Geoff Keighley's ticking-clock teaser drew a Ciri GIF reply from CD Projekt and The Witcher accounts; it could be Witcher 4 (targeting 2028), Songs of the Past or the Netflix show.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"
+        },
+        {
+          "headline": "The Game Awards: Thursday night, GTA 6 leads",
+          "summary": "The show airs at 00:30 Irish time on Friday; Borderlands and Cyberpunk 2 have been quiet since last week's update.",
+          "source": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "No-Gi Worlds this week in Las Vegas",
+          "summary": "A quiet weekend gives way to the IBJJF No-Gi World Championship, 10-12 December, streamed on FloGrappling.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16145316-how-to-watch-2026-world-ibjjf-jiu-jitsu-no-gi-championship-grappling"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC 335 fight week: Oliveira defends BMF belt vs Lopes",
+          "summary": "Charles Oliveira faces Diego Lopes for the BMF title on Saturday in Las Vegas, with Alex Pereira vs Sergei Pavlovich also on a stacked card.",
+          "source": "UFC.com",
+          "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"
+        },
+        {
+          "headline": "Fallout from Riyadh: Machado Garry wants a big 2027",
+          "summary": "After stopping Amosov, the Irishman's call-out to the welterweight elite is the story to watch as the UFC sets its early-2027 cards.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html"
+        }
+      ]
+    }
+  ]
+}

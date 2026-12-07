@@ -1,43 +1,142 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T06:10:26+00:00",
-  "headline": "Ian Machado Garry stops Amosov in Riyadh while a short-notice Kopylov outpoints Adesanya, Isack Hadjar snatches a maiden pole for today's Abu Dhabi finale, and Nvidia's late filing helps knock the Nasdaq down 2.4%.",
+  "date": "2026-12-07",
+  "generated": "2026-12-07T06:10:34+00:00",
+  "headline": "Verstappen steals the Abu Dhabi finale from Piastri on the penultimate lap as a one-point penalty swing hands Red Bull P3, the US says there's no evidence Huang broke the law, and Keighley teases CD Projekt for Thursday's Game Awards.",
   "upcoming": [
-    {"when": "Sun 6 Dec", "what": "F1 Abu Dhabi GP season finale, 13:00 Irish — Hadjar on pole, Red Bull and McLaren level for P3 in the constructors'"},
-    {"when": "9-11 Dec", "what": "Professor Layton and the New World of Steam (Wed 9); Attack on Titan 3 (Thu 10); The Game Awards, 00:30 Irish Fri 11 Dec; Path of Exile 2 1.0 and Silksong's Sea of Sorrow (Fri 11)"},
-    {"when": "10-12 Dec", "what": "IBJJF No-Gi World Championship, Las Vegas; UFC 335 Oliveira vs Lopes (Sat 12)"},
-    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a dark, near-new moon; Frostpunk 2: The Surge DLC (Mon 14)"},
-    {"when": "15-17 Dec", "what": "ESA ministers meet in Rome on European human spaceflight (Tue 15); Steam Winter Sale begins (Thu 17)"}
+    {
+      "when": "Thu 10 Dec",
+      "what": "Attack on Titan 3 release; IBJJF No-Gi World Championship starts in Las Vegas (10-12 Dec)"
+    },
+    {
+      "when": "Fri 11 Dec",
+      "what": "The Game Awards, 00:30 Irish — watch for a CD Projekt appearance; Path of Exile 2 1.0 and Silksong's Sea of Sorrow launch"
+    },
+    {
+      "when": "Sat 12 Dec",
+      "what": "UFC 335: Oliveira vs Lopes for the BMF title, plus Pereira vs Pavlovich, Las Vegas (main card early Sunday Irish time)"
+    },
+    {
+      "when": "13-14 Dec",
+      "what": "Geminid meteor shower peak with a near-new moon; Frostpunk 2: The Surge DLC (Mon 14)"
+    },
+    {
+      "when": "15-17 Dec",
+      "what": "ESA ministers meet in Rome on European human spaceflight (Tue 15); Steam Winter Sale begins (Thu 17)"
+    }
   ],
   "sections": [
-    {"title": "MMA", "items": [
-      {"headline": "Machado Garry finishes Amosov in round four", "summary": "Ireland's Ian Machado Garry hurt Amosov with a body kick and finished him with punches at 3:48 of the fourth, then told the UFC he'll fight anyone, anywhere, in 2027 — a pointed message to the welterweights who sit and wait.", "source": "Yahoo Sports", "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html"},
-      {"headline": "Kopylov beats Adesanya on three days' notice", "summary": "Roman Kopylov stepped in for Shara Magomedov and rocked Adesanya several times on the way to a one-sided unanimous decision, extending the former champion's losing run.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"},
-      {"headline": "Next up: UFC 335 on Saturday", "summary": "Charles Oliveira vs Diego Lopes headlines next weekend; full Riyadh prelim results, including Jafel Filho's first-round triangle, are on the play-by-play.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"}
-    ]},
-    {"title": "Motorsport", "items": [
-      {"headline": "Hadjar takes his first F1 pole in Abu Dhabi", "summary": "Isack Hadjar put the Red Bull on pole for the finale ahead of Antonelli and Russell, with Verstappen fourth; a second Q3 lap was deleted for track limits but his first was enough.", "source": "GrandPrix.com", "url": "https://www.grandprix.com/races/abu-dhabi-gp-2026-qualifying-report.html"},
-      {"headline": "McLaren pace vanishes: Piastri 5th, Norris 7th", "summary": "Friday's pacesetters lacked grip in qualifying, with Hamilton splitting them and Leclerc eighth. Red Bull and McLaren are level on points for third in the constructors', so today's race decides it.", "source": "RacingNews365", "url": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-qualifying"},
-      {"headline": "Race at 13:00 Irish time", "summary": "Q2 was red-flagged for Bortoleto's differential failure and Haas was fined for an unsafe release of Bearman into Verstappen's path; the last race of 2026 starts at 13:00.", "source": "VAVEL", "url": "https://www.vavel.com/en/motorsports/2026/12/05/1282156-f1-abu-dhabi-grand-prix-qualifying-live-yas-marina-pole-position-and-grid-updates.html"}
-    ]},
-    {"title": "Tech", "items": [
-      {"headline": "Nvidia misses its 10-Q deadline, flags control weaknesses", "summary": "Nvidia says its quarterly filing will be late and disclosed material weaknesses in internal controls tied to the board's investigation involving Jensen Huang — its first missed filing in two decades.", "source": "CBS News", "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"},
-      {"headline": "OpenAI revenue report sparks AI stock rout", "summary": "A WSJ report that OpenAI's fourth-quarter revenue is running well below target sent chip and neocloud stocks sliding; Nvidia fell nearly 8% and the Nasdaq closed down about 2.4% on Friday.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
-      {"headline": "MI6 chief warns of catastrophic AI risks", "summary": "Blaise Metreweli told the Doha Forum that AI could enable weapons and infrastructure attacks and warned of a period of broad cyber disruption ahead, calling for international crisis mechanisms.", "source": "AP", "url": "https://www.clickondetroit.com/business/2026/12/05/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead/"}
-    ]},
-    {"title": "Science & Space", "items": [
-      {"headline": "Falcon 9 lofts another NRO spy-satellite batch", "summary": "SpaceX launched NROL-132 from Vandenberg on Saturday, the fifth NROL mission of the year for the US proliferated reconnaissance constellation, with the booster landing at sea.", "source": "Space.com via Yahoo", "url": "https://www.yahoo.com/news/us/articles/spacex-launches-classified-spy-satellites-023757402.html"},
-      {"headline": "Canadian radar satellites ride Falcon 9", "summary": "MDA's two Chorus radar-imaging satellites launched from Cape Canaveral on Friday alongside three rideshare payloads. Otherwise a quiet weekend for space news.", "source": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"}
-    ]},
-    {"title": "Stargazing", "items": [
-      {"headline": "Tonight in Cavan: poor — cloud and drizzle", "summary": "Met Éireann has Ulster cloudy, misty and damp through today, staying rather cloudy tonight though mostly dry in the north, and mild (lows around 7-10°C). Sunset is about 16:10; there's no clear window worth planning around, and the waning crescent moon only rises in the small hours. Save your energy for the Geminids on 13-14 December.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/ulster"}
-    ]},
-    {"title": "Gaming", "items": [
-      {"headline": "The Game Awards this Thursday, GTA 6 leads nominations", "summary": "The show airs at 00:30 Irish time on Friday 11 December, with GTA 6 up for eight awards and the usual flood of reveals expected.", "source": "Digital Citizen", "url": "https://www.digitalcitizen.life/the-game-awards-2026-time-how-to-watch-game-of-the-year-nominees/"},
-      {"headline": "Watchlist: quiet before the show", "summary": "No new Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands news this weekend; CD Projekt's tease still points to a Witcher 4 look at The Game Awards.", "source": "GamesRadar+", "url": "https://gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"}
-    ]},
-    {"title": "BJJ & Grappling", "items": [
-      {"headline": "Quiet weekend; No-Gi Worlds next", "summary": "ADCC Latin America in Santiago, the ADCC Louisville Open and Rolls Gracie ran on FloGrappling this weekend, but no notable results had surfaced by this morning. The IBJJF No-Gi Worlds in Las Vegas on 10-12 December is the next big one.", "source": "FloGrappling", "url": "https://www.flograppling.com/events"}
-    ]}
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Verstappen wins the Abu Dhabi finale with a late pass on Piastri",
+          "summary": "Max Verstappen took his sixth Abu Dhabi win by passing Oscar Piastri on the penultimate lap, with new champion Kimi Antonelli third after leading early.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+        },
+        {
+          "headline": "Norris penalty costs McLaren P3 by a single point",
+          "summary": "A five-second post-race penalty for Norris after a late fight with Russell dropped him to fifth and handed Red Bull third in the constructors' by one point.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE"
+        },
+        {
+          "headline": "Pole-sitter Hadjar fades to eighth",
+          "summary": "Isack Hadjar lost the lead to Antonelli at the start, stopped early and struggled for pace, finishing over 23 seconds back. Leclerc waved Hamilton through for sixth.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8"
+        }
+      ]
+    },
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "US AG: no evidence Huang or Nvidia committed a crime",
+          "summary": "Todd Blanche said the export probe continues but nothing so far shows criminal conduct; Nvidia has created a chief compliance officer role after last week's late filing.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "headline": "NSA weighing curbs on AI-powered cryptography research",
+          "summary": "Reuters reports the NSA asked OpenAI and Anthropic to pause cryptographic work after AI-found weaknesses, with Google having halted similar research in November.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+        },
+        {
+          "headline": "Cyberattack halts LG Energy Solution's global battery output",
+          "summary": "The battery maker stopped production at all its plants after detecting an attack on Sunday, and its shares fell as much as 5.5% in Seoul.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Quiet weekend — Geminids are the next big thing",
+          "summary": "No major launches or discoveries since Saturday's NRO mission. The Geminid meteor shower peaks on the night of 13-14 December with a near-new moon, ideal if Cavan's skies cooperate.",
+          "source": "EarthSky",
+          "url": "https://earthsky.org/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor — cloud, then drizzle",
+          "summary": "Met Éireann expects a cloudy, mostly dry evening with mist and drizzle, then rain spreading from the west overnight; lows 6-10°C. Sunset is about 16:10 and the thin waning crescent moon won't rise until near dawn, but no clear window is forecast.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/ulster-forecast.html"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "CD Projekt teases a Game Awards appearance",
+          "summary": "Geoff Keighley's ticking-clock teaser drew a Ciri GIF reply from CD Projekt and The Witcher accounts; it could be Witcher 4 (targeting 2028), Songs of the Past or the Netflix show.",
+          "source": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"
+        },
+        {
+          "headline": "The Game Awards: Thursday night, GTA 6 leads",
+          "summary": "The show airs at 00:30 Irish time on Friday; Borderlands and Cyberpunk 2 have been quiet since last week's update.",
+          "source": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "No-Gi Worlds this week in Las Vegas",
+          "summary": "A quiet weekend gives way to the IBJJF No-Gi World Championship, 10-12 December, streamed on FloGrappling.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16145316-how-to-watch-2026-world-ibjjf-jiu-jitsu-no-gi-championship-grappling"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC 335 fight week: Oliveira defends BMF belt vs Lopes",
+          "summary": "Charles Oliveira faces Diego Lopes for the BMF title on Saturday in Las Vegas, with Alex Pereira vs Sergei Pavlovich also on a stacked card.",
+          "source": "UFC.com",
+          "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"
+        },
+        {
+          "headline": "Fallout from Riyadh: Machado Garry wants a big 2027",
+          "summary": "After stopping Amosov, the Irishman's call-out to the welterweight elite is the story to watch as the UFC sets its early-2027 cards.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html"
+        }
+      ]
+    }
   ]
 }

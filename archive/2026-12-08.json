@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T06:10:25+00:00",
+  "headline": "OpenAI claims an AI-built disproof of a famous 4D Poincaré conjecture, NASA's Roman telescope shows its first pictures, F1 runs its last lap of the 2026 cars in Abu Dhabi today, and the Witcher 4 looks set for Thursday's Game Awards.",
+  "upcoming": [
+    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec); Falcon 9 NROL-53 launch from Vandenberg (14:01 Irish)"},
+    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish — The Witcher 4 expected to appear"},
+    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — main card early Sunday Irish time"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin moon — the best meteor show of the year if skies clear"},
+    {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {"headline": "OpenAI says its model disproved the smooth 4D Poincaré conjecture", "summary": "OpenAI released six manuscripts claiming its AI constructed infinitely many exotic 4-spheres, with one construction checked in Lean; mathematicians still need to review it independently.", "source": "Nature", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
+        {"headline": "ARC Prize 2026: grand prize finally claimed", "summary": "Four teams cleared 85% on the private ARC-AGI-2 set within compute limits, with the top score at 91.25%; the separate ARC-AGI-3 grand prize remains unclaimed, best effort 72.56%.", "source": "ARC Prize", "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"},
+        {"headline": "YouTube cuts fully AI-made music out of subscription payouts", "summary": "AI tracks aren't banned, but they won't share in Premium revenue, and artists get a tool to flag synthetic copies of their voices for removal.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"},
+        {"headline": "F5 buys AI-agent security firm Zenity for ~$700M", "summary": "The networking and app-delivery company is adding governance and security for AI agents, with the deal expected to close in its fiscal Q2 2027.", "source": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-acquires-zenity"}
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {"headline": "NASA's Roman Space Telescope releases its first images", "summary": "The first-light set includes a Carina Nebula view; Roman has a Hubble-sized mirror but each frame covers roughly 100 times Hubble's field of view.", "source": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"},
+        {"headline": "Falcon 9 kicks off OneWeb's replacement fleet", "summary": "SpaceX launched 32 satellites from Vandenberg on Monday, the first batch of Eutelsat's next-generation OneWeb constellation, and all deployed as planned.", "source": "Astronomy", "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/"},
+        {"headline": "Pentagon confirms China tested a space weapon in orbit", "summary": "US defence officials confirmed reporting that China carried out an on-orbit weapons test, adding to concerns about counter-space capabilities.", "source": "KeepTrack (via Ars Technica)", "url": "https://keeptrack.space/week-in-review/week-in-review-2026-12-06"}
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {"headline": "Tonight in Cavan: mixed — moonless, but check the cloud", "summary": "New moon is tomorrow, so skies are as dark as they get from about 18:15 (sunset ~16:10); I couldn't pull a reliable cloud forecast, so check Met Éireann before heading out. If it clears, Jupiter rises in the east in the evening and Saturn sits low in the south-west early on.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/cavan"}
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {"headline": "The Witcher 4 looks set for Thursday's Game Awards", "summary": "After Geoff Keighley's tease, CD Projekt's Witcher account replied with a Ciri GIF, widely read as confirming an appearance — though CDPR said in late November it had no new content for the show, so keep expectations modest.", "source": "KitGuru", "url": "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-will-be-at-the-game-awards-next-week/"},
+        {"headline": "Quiet start to Game Awards week", "summary": "No new news on Cyberpunk 2, Witcher 3 or Borderlands since yesterday; studios are holding announcements for Thursday night."  , "source": "ScreenRant", "url": "https://screenrant.com/witcher-4-release-update-confirmed-cdpr/"}
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {"headline": "No-Gi Worlds preview: champions defend in Vegas", "summary": "Helena Crevar is favourite to repeat at super heavyweight, Shay Montague and Pawel Jaworski defend titles, and two-time silver medallist Lucas Castro is a roosterweight threat (10-12 Dec, FloGrappling).", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16485262-the-biggest-storylines-heading-into-2026-ibjjf-no-gi-worlds"}
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {"headline": "UFC 335 adds two fights, including King Green vs Jared Gordon", "summary": "Green and Gordon meet on short notice at a 165-lb catchweight, and John Yannis vs Malcolm Wellmaker is also added to Saturday's Las Vegas card.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/UFC-335-adds-two-fights-to-card-headlined-by-Oliveira-vs-Lopes-203896"},
+        {"headline": "Oliveira health rumours, but main event still on", "summary": "Reports of a cut near his eye and a minor dental procedure after losing a veneer in training sparked chatter; Lopes brushed off the surgery talk and nothing official threatens the BMF fight.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/charles-oliveira-reportedly-needs-last-minute-dental-procedure-before-ufc-335-clash-with-diego-lopes/"}
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {"headline": "Post-season test today in Abu Dhabi", "summary": "One last day in the 2026 cars at Yas Marina (05:00-14:00 Irish): race drivers try Pirelli's 2027 tyres while rookies like Beganovic, Fornaroli and Browning get a run. Verstappen, Alonso and Lawson sit it out.", "source": "RacingNews365", "url": "https://racingnews365.com/f1-post-season-testing-begins-days-after-abu-dhabi-2026-finale"},
+        {"headline": "Verstappen: 'not touching this car ever again'", "summary": "The Abu Dhabi winner called the 2026 engine formula terrible and the drivability awful, expecting gradual improvement until V8s return in 2030.", "source": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car"},
+        {"headline": "Abu Dhabi keeps its F1 race until 2040", "summary": "F1 and the FIA confirmed a long extension for the Yas Marina event; no financial terms were disclosed.", "source": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/07/f1-abu-dhabi-gp-extension/"}
+      ]
+    }
+  ]
+}

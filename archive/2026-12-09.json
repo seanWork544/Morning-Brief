@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T06:10:48+00:00",
+  "headline": "Tesla walks away from a SpaceX merger, Blue Origin raises $10B+, Hadjar tops F1's final test as Ferrari's engines cough, and Pereira says a UFC 335 win buys him another title shot.",
+  "upcoming": [
+    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec); Falcon 9 NROL-53 launch from Vandenberg (14:01 Irish)"},
+    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish — Keighley and CDPR teasing something Witcher"},
+    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — prelims 22:00, main card 02:00 Sunday Irish time"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin moon — the best meteor show of the year if skies clear"},
+    {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {"headline": "Tesla ends merger talks with SpaceX", "summary": "Both companies' special committees failed to agree terms, valuation included, and were dissolved; Tesla shares dropped by double digits on the news.", "source": "Techmeme / Bloomberg", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "NSA leans on AI labs over crypto-breaking research", "summary": "After asking Google, OpenAI and Anthropic to pause AI cryptography work, the NSA is weighing clearances and first sight of findings; China's MiniMax is also holding back some M4 capabilities over the same fears.", "source": "Techmeme / Reuters", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "DoorDash breach hits 273M+ accounts", "summary": "Have I Been Pwned added more than 273 million DoorDash customer records, making it one of the largest consumer breaches of the year — worth checking if you have an account.", "source": "Techmeme / TechCrunch", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "Cohere open-sources Transcribe 2 and a Nano speech model", "summary": "Both cover 14 languages under Apache 2.0, with Transcribe 2 reporting a 4.39% word error rate across seven English benchmarks.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"}
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {"headline": "Blue Origin raises $10B+ at a $140B+ valuation", "summary": "Its first outside funding round reportedly drew Amazon, Coatue, Accel, OpenAI and Nvidia, with Bezos himself said to have put in $2B.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"},
+        {"headline": "Starship heading for its first Florida launch", "summary": "Musk says the first Starship launch from Florida is due next month, as SpaceX fires up the next vehicle's upper-stage engines.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/tuesday-december-8-2026"},
+        {"headline": "Roman's Carina Nebula is today's APOD", "summary": "NASA's Astronomy Picture of the Day features the wide Carina Nebula complex from the new Roman Space Telescope's first-light set — worth a full-screen look.", "source": "NASA", "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"}
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {"headline": "Tonight in Cavan: mixed — new moon, cloud is the decider", "summary": "It's new moon, so skies are as dark as they get once it's fully dark around 18:00 (sunset ~16:05); if gaps open, look for early Geminids building toward this weekend's peak. Check Met Éireann's cloud map before heading out.", "source": "Met Éireann", "url": "https://www.met.ie/"}
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {"headline": "Keighley teases Witcher fans ahead of Thursday's Game Awards", "summary": "CDPR answered Keighley's ticking-clock tease with a Ciri GIF from the Witcher 4 trailer, though it could also be the Netflix show or The Witcher 3's Songs of the Past expansion due next year.", "source": "GamesRadar", "url": "https://gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"},
+        {"headline": "CDPR to grow past 1,300 developers, Witcher 4 still aimed at 2028", "summary": "CD Projekt plans to expand its dev workforce by over 20% by end-2027 while keeping 2028 as the Witcher 4 target. No Borderlands or Cyberpunk 2 news today.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"}
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {"headline": "No-Gi Worlds starts tomorrow in Las Vegas", "summary": "The IBJJF No-Gi World Championship runs 10-12 December; quiet otherwise as the grappling world gears up for it.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {"headline": "Pereira '100% certain' a UFC 335 win earns a title shot", "summary": "Coming off his June TKO loss to Ciryl Gane, Pereira faces Pavlovich, who is on a three-fight win streak, in Saturday's co-main.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/Alex-Pereira-10037-certain-UFC-335-win-will-earn-him-a-title-shot-203914"},
+        {"headline": "UFC 335 card and times locked in", "summary": "Oliveira is a slight favourite over Lopes for the BMF belt, Pavlovich is favoured over Pereira, and Moreno vs Johnson is on the main card, which starts at 02:00 Sunday Irish time. No Irish or UK fighters on the card.", "source": "Yahoo Sports", "url": "https://sports.yahoo.com/mma/article/ufc-335-full-fight-card-start-time-odds-everything-to-know-for-oliveira-vs-lopes-pereira-vs-pavlovich-001734784.html"}
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {"headline": "Hadjar fastest at F1's Abu Dhabi post-season test", "summary": "Red Bull's Isack Hadjar set a 1:24.870 over 113 laps, ahead of Norris and Mercedes reserve Frederik Vesti.", "source": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"},
+        {"headline": "Ferrari ends 2026 with engine trouble", "summary": "Leclerc lost two hours to a power unit change and Hamilton finished slowest of 27 after his own PU issue; Ferrari-powered Haas also had a suspected failure.", "source": "RACER", "url": "https://racer.com/2026/12/08/hadjar-tops-abu-dhabi-postseason-f1-test-as-ferrari-hits-trouble"}
+      ]
+    }
+  ]
+}

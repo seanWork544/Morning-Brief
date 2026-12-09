@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "generated": "2026-12-08T06:10:25+00:00",
-  "headline": "OpenAI claims an AI-built disproof of a famous 4D Poincaré conjecture, NASA's Roman telescope shows its first pictures, F1 runs its last lap of the 2026 cars in Abu Dhabi today, and the Witcher 4 looks set for Thursday's Game Awards.",
+  "date": "2026-12-09",
+  "generated": "2026-12-09T06:10:48+00:00",
+  "headline": "Tesla walks away from a SpaceX merger, Blue Origin raises $10B+, Hadjar tops F1's final test as Ferrari's engines cough, and Pereira says a UFC 335 win buys him another title shot.",
   "upcoming": [
     {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec); Falcon 9 NROL-53 launch from Vandenberg (14:01 Irish)"},
-    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish — The Witcher 4 expected to appear"},
-    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — main card early Sunday Irish time"},
+    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish — Keighley and CDPR teasing something Witcher"},
+    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — prelims 22:00, main card 02:00 Sunday Irish time"},
     {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin moon — the best meteor show of the year if skies clear"},
     {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
   ],
@@ -13,52 +13,51 @@
     {
       "title": "Tech",
       "items": [
-        {"headline": "OpenAI says its model disproved the smooth 4D Poincaré conjecture", "summary": "OpenAI released six manuscripts claiming its AI constructed infinitely many exotic 4-spheres, with one construction checked in Lean; mathematicians still need to review it independently.", "source": "Nature", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
-        {"headline": "ARC Prize 2026: grand prize finally claimed", "summary": "Four teams cleared 85% on the private ARC-AGI-2 set within compute limits, with the top score at 91.25%; the separate ARC-AGI-3 grand prize remains unclaimed, best effort 72.56%.", "source": "ARC Prize", "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"},
-        {"headline": "YouTube cuts fully AI-made music out of subscription payouts", "summary": "AI tracks aren't banned, but they won't share in Premium revenue, and artists get a tool to flag synthetic copies of their voices for removal.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"},
-        {"headline": "F5 buys AI-agent security firm Zenity for ~$700M", "summary": "The networking and app-delivery company is adding governance and security for AI agents, with the deal expected to close in its fiscal Q2 2027.", "source": "F5", "url": "https://www.f5.com/company/news/press-releases/f5-acquires-zenity"}
+        {"headline": "Tesla ends merger talks with SpaceX", "summary": "Both companies' special committees failed to agree terms, valuation included, and were dissolved; Tesla shares dropped by double digits on the news.", "source": "Techmeme / Bloomberg", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "NSA leans on AI labs over crypto-breaking research", "summary": "After asking Google, OpenAI and Anthropic to pause AI cryptography work, the NSA is weighing clearances and first sight of findings; China's MiniMax is also holding back some M4 capabilities over the same fears.", "source": "Techmeme / Reuters", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "DoorDash breach hits 273M+ accounts", "summary": "Have I Been Pwned added more than 273 million DoorDash customer records, making it one of the largest consumer breaches of the year — worth checking if you have an account.", "source": "Techmeme / TechCrunch", "url": "https://www.techmeme.com/261207/p57"},
+        {"headline": "Cohere open-sources Transcribe 2 and a Nano speech model", "summary": "Both cover 14 languages under Apache 2.0, with Transcribe 2 reporting a 4.39% word error rate across seven English benchmarks.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"}
       ]
     },
     {
       "title": "Science & Space",
       "items": [
-        {"headline": "NASA's Roman Space Telescope releases its first images", "summary": "The first-light set includes a Carina Nebula view; Roman has a Hubble-sized mirror but each frame covers roughly 100 times Hubble's field of view.", "source": "Spaceflight Now", "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"},
-        {"headline": "Falcon 9 kicks off OneWeb's replacement fleet", "summary": "SpaceX launched 32 satellites from Vandenberg on Monday, the first batch of Eutelsat's next-generation OneWeb constellation, and all deployed as planned.", "source": "Astronomy", "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/"},
-        {"headline": "Pentagon confirms China tested a space weapon in orbit", "summary": "US defence officials confirmed reporting that China carried out an on-orbit weapons test, adding to concerns about counter-space capabilities.", "source": "KeepTrack (via Ars Technica)", "url": "https://keeptrack.space/week-in-review/week-in-review-2026-12-06"}
+        {"headline": "Blue Origin raises $10B+ at a $140B+ valuation", "summary": "Its first outside funding round reportedly drew Amazon, Coatue, Accel, OpenAI and Nvidia, with Bezos himself said to have put in $2B.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"},
+        {"headline": "Starship heading for its first Florida launch", "summary": "Musk says the first Starship launch from Florida is due next month, as SpaceX fires up the next vehicle's upper-stage engines.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/tuesday-december-8-2026"},
+        {"headline": "Roman's Carina Nebula is today's APOD", "summary": "NASA's Astronomy Picture of the Day features the wide Carina Nebula complex from the new Roman Space Telescope's first-light set — worth a full-screen look.", "source": "NASA", "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"}
       ]
     },
     {
       "title": "Stargazing",
       "items": [
-        {"headline": "Tonight in Cavan: mixed — moonless, but check the cloud", "summary": "New moon is tomorrow, so skies are as dark as they get from about 18:15 (sunset ~16:10); I couldn't pull a reliable cloud forecast, so check Met Éireann before heading out. If it clears, Jupiter rises in the east in the evening and Saturn sits low in the south-west early on.", "source": "Met Éireann", "url": "https://www.met.ie/"}
+        {"headline": "Tonight in Cavan: mixed — new moon, cloud is the decider", "summary": "It's new moon, so skies are as dark as they get once it's fully dark around 18:00 (sunset ~16:05); if gaps open, look for early Geminids building toward this weekend's peak. Check Met Éireann's cloud map before heading out.", "source": "Met Éireann", "url": "https://www.met.ie/"}
       ]
     },
     {
       "title": "Gaming",
       "items": [
-        {"headline": "The Witcher 4 looks set for Thursday's Game Awards", "summary": "After Geoff Keighley's tease, CD Projekt's Witcher account replied with a Ciri GIF, widely read as confirming an appearance — though CDPR said in late November it had no new content for the show, so keep expectations modest.", "source": "KitGuru", "url": "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-will-be-at-the-game-awards-next-week/"},
-        {"headline": "Quiet start to Game Awards week", "summary": "No new news on Cyberpunk 2, Witcher 3 or Borderlands since yesterday; studios are holding announcements for Thursday night."  , "source": "ScreenRant", "url": "https://screenrant.com/witcher-4-release-update-confirmed-cdpr/"}
+        {"headline": "Keighley teases Witcher fans ahead of Thursday's Game Awards", "summary": "CDPR answered Keighley's ticking-clock tease with a Ciri GIF from the Witcher 4 trailer, though it could also be the Netflix show or The Witcher 3's Songs of the Past expansion due next year.", "source": "GamesRadar", "url": "https://gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"},
+        {"headline": "CDPR to grow past 1,300 developers, Witcher 4 still aimed at 2028", "summary": "CD Projekt plans to expand its dev workforce by over 20% by end-2027 while keeping 2028 as the Witcher 4 target. No Borderlands or Cyberpunk 2 news today.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"}
       ]
     },
     {
       "title": "BJJ & Grappling",
       "items": [
-        {"headline": "No-Gi Worlds preview: champions defend in Vegas", "summary": "Helena Crevar is favourite to repeat at super heavyweight, Shay Montague and Pawel Jaworski defend titles, and two-time silver medallist Lucas Castro is a roosterweight threat (10-12 Dec, FloGrappling).", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16485262-the-biggest-storylines-heading-into-2026-ibjjf-no-gi-worlds"}
+        {"headline": "No-Gi Worlds starts tomorrow in Las Vegas", "summary": "The IBJJF No-Gi World Championship runs 10-12 December; quiet otherwise as the grappling world gears up for it.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
       ]
     },
     {
       "title": "MMA",
       "items": [
-        {"headline": "UFC 335 adds two fights, including King Green vs Jared Gordon", "summary": "Green and Gordon meet on short notice at a 165-lb catchweight, and John Yannis vs Malcolm Wellmaker is also added to Saturday's Las Vegas card.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/UFC-335-adds-two-fights-to-card-headlined-by-Oliveira-vs-Lopes-203896"},
-        {"headline": "Oliveira health rumours, but main event still on", "summary": "Reports of a cut near his eye and a minor dental procedure after losing a veneer in training sparked chatter; Lopes brushed off the surgery talk and nothing official threatens the BMF fight.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/charles-oliveira-reportedly-needs-last-minute-dental-procedure-before-ufc-335-clash-with-diego-lopes/"}
+        {"headline": "Pereira '100% certain' a UFC 335 win earns a title shot", "summary": "Coming off his June TKO loss to Ciryl Gane, Pereira faces Pavlovich, who is on a three-fight win streak, in Saturday's co-main.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/Alex-Pereira-10037-certain-UFC-335-win-will-earn-him-a-title-shot-203914"},
+        {"headline": "UFC 335 card and times locked in", "summary": "Oliveira is a slight favourite over Lopes for the BMF belt, Pavlovich is favoured over Pereira, and Moreno vs Johnson is on the main card, which starts at 02:00 Sunday Irish time. No Irish or UK fighters on the card.", "source": "Yahoo Sports", "url": "https://sports.yahoo.com/mma/article/ufc-335-full-fight-card-start-time-odds-everything-to-know-for-oliveira-vs-lopes-pereira-vs-pavlovich-001734784.html"}
       ]
     },
     {
       "title": "Motorsport",
       "items": [
-        {"headline": "Post-season test today in Abu Dhabi", "summary": "One last day in the 2026 cars at Yas Marina (05:00-14:00 Irish): race drivers try Pirelli's 2027 tyres while rookies like Beganovic, Fornaroli and Browning get a run. Verstappen, Alonso and Lawson sit it out.", "source": "RacingNews365", "url": "https://racingnews365.com/f1-post-season-testing-begins-days-after-abu-dhabi-2026-finale"},
-        {"headline": "Verstappen: 'not touching this car ever again'", "summary": "The Abu Dhabi winner called the 2026 engine formula terrible and the drivability awful, expecting gradual improvement until V8s return in 2030.", "source": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car"},
-        {"headline": "Abu Dhabi keeps its F1 race until 2040", "summary": "F1 and the FIA confirmed a long extension for the Yas Marina event; no financial terms were disclosed.", "source": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/07/f1-abu-dhabi-gp-extension/"}
+        {"headline": "Hadjar fastest at F1's Abu Dhabi post-season test", "summary": "Red Bull's Isack Hadjar set a 1:24.870 over 113 laps, ahead of Norris and Mercedes reserve Frederik Vesti.", "source": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"},
+        {"headline": "Ferrari ends 2026 with engine trouble", "summary": "Leclerc lost two hours to a power unit change and Hamilton finished slowest of 27 after his own PU issue; Ferrari-powered Haas also had a suspected failure.", "source": "RACER", "url": "https://racer.com/2026/12/08/hadjar-tops-abu-dhabi-postseason-f1-test-as-ferrari-hits-trouble"}
       ]
     }
   ]

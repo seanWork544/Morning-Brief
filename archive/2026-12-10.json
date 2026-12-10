@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T06:09:47+00:00",
+  "headline": "Game Awards night with a Witcher tease in the air, No-Gi Worlds kicks off in Vegas, McLaren fights Norris's Abu Dhabi penalty, and UFC 335 is two sleeps away.",
+  "upcoming": [
+    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec)"},
+    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish time — Keighley has told Witcher fans to keep watching"},
+    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — prelims 22:00, main card 02:00 Sunday Irish time"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin crescent moon — best meteor show of the year if skies clear"},
+    {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
+  ],
+  "sections": [
+    {"title": "Tech", "items": [
+      {"headline": "Amodei: US should only pause AI if China does too", "summary": "Anthropic's CEO said any slowdown would need to be verifiable and include China, as the debate over AI brakes heats up following the NSA's cryptography-research requests.", "source": "Reuters", "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"},
+      {"headline": "OpenAI's chief scientist wants a defined 'stopping point'", "summary": "Jakub Pachocki argues labs need agreed ways to monitor progress and a point at which development would halt.", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"},
+      {"headline": "Filings detail Nvidia's 2020 deal with Beijing", "summary": "Chinese filings reportedly describe a 2020 agreement between Nvidia and China's government, raising fresh questions about export-control compliance.", "source": "CBS News", "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "OpenAI says its model disproved a famous topology conjecture", "summary": "OpenAI claims an internal model found a counterexample to the smooth 4D Poincaré conjecture; mathematicians are now checking the work before anyone celebrates.", "source": "Nature", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
+      {"headline": "Quiet day for launches", "summary": "No major mission milestones overnight; the next big European launch is Ariane 6 with MetOp-SG B1 on 18 December.", "source": "Morning Brief", "url": "https://www.nasaspaceflight.com/"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: mixed — dark moon, but check the cloud", "summary": "The moon is just past new so skies are as dark as they get; sunset is about 16:10 and full darkness by ~18:00. Early Geminids are already flying ahead of the 13-14 Dec peak, and Jupiter rises in the east in the evening. Couldn't pull a reliable cloud forecast this morning — check Met Éireann's cloud map before heading out; any clear spell after 19:00 is worth it.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "The Game Awards tonight — Witcher 4 tease expected", "summary": "Keighley told Witcher fans to keep an eye on the show and the official Witcher account replied with a GIF; CDPR hasn't confirmed what, if anything, it will show. Starts 00:30 Irish time.", "source": "Insider Gaming", "url": "https://insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026/"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "IBJJF No-Gi Worlds starts today in Las Vegas", "summary": "Three days of competition run through Saturday; last year Brazil took eight black belt titles, with Cole Abate, Helena Crevar and Elisabeth Clay among the US winners to watch again.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "UFC 335 fight week: Oliveira vs Lopes for the BMF belt", "summary": "Saturday in Las Vegas, Oliveira defends the BMF title against Diego Lopes, with Pereira vs Pavlovich in the co-main; main card starts 02:00 Sunday Irish time. No Irish fighters on the card.", "source": "UFC.com", "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "McLaren's review of Norris's Abu Dhabi penalty gets a date", "summary": "McLaren is trying to overturn the penalty to reclaim third in the constructors' standings, and the FIA has now scheduled its right-of-review hearing.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/"},
+      {"headline": "Hamilton: Abu Dhabi proved he and Leclerc can race cleanly", "summary": "After their wheel-to-wheel fight in the finale, Hamilton says the Ferrari pair showed they can scrap without drama heading into 2027.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/"},
+      {"headline": "Hadjar quietly fixing Red Bull's second-seat problem", "summary": "Despite criticism after Abu Dhabi, analysis suggests Hadjar's form — capped by topping the post-season test — makes him the answer Red Bull has lacked.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/why-hadjars-abu-dhabi-gp-backlash-misses-the-bigger-picture-for-red-bull/10881787/"}
+    ]}
+  ]
+}

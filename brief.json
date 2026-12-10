@@ -1,64 +1,40 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09T06:10:48+00:00",
-  "headline": "Tesla walks away from a SpaceX merger, Blue Origin raises $10B+, Hadjar tops F1's final test as Ferrari's engines cough, and Pereira says a UFC 335 win buys him another title shot.",
+  "date": "2026-12-10",
+  "generated": "2026-12-10T06:09:47+00:00",
+  "headline": "Game Awards night with a Witcher tease in the air, No-Gi Worlds kicks off in Vegas, McLaren fights Norris's Abu Dhabi penalty, and UFC 335 is two sleeps away.",
   "upcoming": [
-    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec); Falcon 9 NROL-53 launch from Vandenberg (14:01 Irish)"},
-    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish — Keighley and CDPR teasing something Witcher"},
+    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec)"},
+    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish time — Keighley has told Witcher fans to keep watching"},
     {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — prelims 22:00, main card 02:00 Sunday Irish time"},
-    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin moon — the best meteor show of the year if skies clear"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin crescent moon — best meteor show of the year if skies clear"},
     {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
   ],
   "sections": [
-    {
-      "title": "Tech",
-      "items": [
-        {"headline": "Tesla ends merger talks with SpaceX", "summary": "Both companies' special committees failed to agree terms, valuation included, and were dissolved; Tesla shares dropped by double digits on the news.", "source": "Techmeme / Bloomberg", "url": "https://www.techmeme.com/261207/p57"},
-        {"headline": "NSA leans on AI labs over crypto-breaking research", "summary": "After asking Google, OpenAI and Anthropic to pause AI cryptography work, the NSA is weighing clearances and first sight of findings; China's MiniMax is also holding back some M4 capabilities over the same fears.", "source": "Techmeme / Reuters", "url": "https://www.techmeme.com/261207/p57"},
-        {"headline": "DoorDash breach hits 273M+ accounts", "summary": "Have I Been Pwned added more than 273 million DoorDash customer records, making it one of the largest consumer breaches of the year — worth checking if you have an account.", "source": "Techmeme / TechCrunch", "url": "https://www.techmeme.com/261207/p57"},
-        {"headline": "Cohere open-sources Transcribe 2 and a Nano speech model", "summary": "Both cover 14 languages under Apache 2.0, with Transcribe 2 reporting a 4.39% word error rate across seven English benchmarks.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"}
-      ]
-    },
-    {
-      "title": "Science & Space",
-      "items": [
-        {"headline": "Blue Origin raises $10B+ at a $140B+ valuation", "summary": "Its first outside funding round reportedly drew Amazon, Coatue, Accel, OpenAI and Nvidia, with Bezos himself said to have put in $2B.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"},
-        {"headline": "Starship heading for its first Florida launch", "summary": "Musk says the first Starship launch from Florida is due next month, as SpaceX fires up the next vehicle's upper-stage engines.", "source": "BitDigest", "url": "https://bitdigest.substack.com/p/tuesday-december-8-2026"},
-        {"headline": "Roman's Carina Nebula is today's APOD", "summary": "NASA's Astronomy Picture of the Day features the wide Carina Nebula complex from the new Roman Space Telescope's first-light set — worth a full-screen look.", "source": "NASA", "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"}
-      ]
-    },
-    {
-      "title": "Stargazing",
-      "items": [
-        {"headline": "Tonight in Cavan: mixed — new moon, cloud is the decider", "summary": "It's new moon, so skies are as dark as they get once it's fully dark around 18:00 (sunset ~16:05); if gaps open, look for early Geminids building toward this weekend's peak. Check Met Éireann's cloud map before heading out.", "source": "Met Éireann", "url": "https://www.met.ie/"}
-      ]
-    },
-    {
-      "title": "Gaming",
-      "items": [
-        {"headline": "Keighley teases Witcher fans ahead of Thursday's Game Awards", "summary": "CDPR answered Keighley's ticking-clock tease with a Ciri GIF from the Witcher 4 trailer, though it could also be the Netflix show or The Witcher 3's Songs of the Past expansion due next year.", "source": "GamesRadar", "url": "https://gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"},
-        {"headline": "CDPR to grow past 1,300 developers, Witcher 4 still aimed at 2028", "summary": "CD Projekt plans to expand its dev workforce by over 20% by end-2027 while keeping 2028 as the Witcher 4 target. No Borderlands or Cyberpunk 2 news today.", "source": "Techmeme / FT", "url": "https://www.techmeme.com/261207/p48"}
-      ]
-    },
-    {
-      "title": "BJJ & Grappling",
-      "items": [
-        {"headline": "No-Gi Worlds starts tomorrow in Las Vegas", "summary": "The IBJJF No-Gi World Championship runs 10-12 December; quiet otherwise as the grappling world gears up for it.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
-      ]
-    },
-    {
-      "title": "MMA",
-      "items": [
-        {"headline": "Pereira '100% certain' a UFC 335 win earns a title shot", "summary": "Coming off his June TKO loss to Ciryl Gane, Pereira faces Pavlovich, who is on a three-fight win streak, in Saturday's co-main.", "source": "Sherdog", "url": "https://www.sherdog.com/news/news/Alex-Pereira-10037-certain-UFC-335-win-will-earn-him-a-title-shot-203914"},
-        {"headline": "UFC 335 card and times locked in", "summary": "Oliveira is a slight favourite over Lopes for the BMF belt, Pavlovich is favoured over Pereira, and Moreno vs Johnson is on the main card, which starts at 02:00 Sunday Irish time. No Irish or UK fighters on the card.", "source": "Yahoo Sports", "url": "https://sports.yahoo.com/mma/article/ufc-335-full-fight-card-start-time-odds-everything-to-know-for-oliveira-vs-lopes-pereira-vs-pavlovich-001734784.html"}
-      ]
-    },
-    {
-      "title": "Motorsport",
-      "items": [
-        {"headline": "Hadjar fastest at F1's Abu Dhabi post-season test", "summary": "Red Bull's Isack Hadjar set a 1:24.870 over 113 laps, ahead of Norris and Mercedes reserve Frederik Vesti.", "source": "Sky Sports", "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"},
-        {"headline": "Ferrari ends 2026 with engine trouble", "summary": "Leclerc lost two hours to a power unit change and Hamilton finished slowest of 27 after his own PU issue; Ferrari-powered Haas also had a suspected failure.", "source": "RACER", "url": "https://racer.com/2026/12/08/hadjar-tops-abu-dhabi-postseason-f1-test-as-ferrari-hits-trouble"}
-      ]
-    }
+    {"title": "Tech", "items": [
+      {"headline": "Amodei: US should only pause AI if China does too", "summary": "Anthropic's CEO said any slowdown would need to be verifiable and include China, as the debate over AI brakes heats up following the NSA's cryptography-research requests.", "source": "Reuters", "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"},
+      {"headline": "OpenAI's chief scientist wants a defined 'stopping point'", "summary": "Jakub Pachocki argues labs need agreed ways to monitor progress and a point at which development would halt.", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"},
+      {"headline": "Filings detail Nvidia's 2020 deal with Beijing", "summary": "Chinese filings reportedly describe a 2020 agreement between Nvidia and China's government, raising fresh questions about export-control compliance.", "source": "CBS News", "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "OpenAI says its model disproved a famous topology conjecture", "summary": "OpenAI claims an internal model found a counterexample to the smooth 4D Poincaré conjecture; mathematicians are now checking the work before anyone celebrates.", "source": "Nature", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
+      {"headline": "Quiet day for launches", "summary": "No major mission milestones overnight; the next big European launch is Ariane 6 with MetOp-SG B1 on 18 December.", "source": "Morning Brief", "url": "https://www.nasaspaceflight.com/"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: mixed — dark moon, but check the cloud", "summary": "The moon is just past new so skies are as dark as they get; sunset is about 16:10 and full darkness by ~18:00. Early Geminids are already flying ahead of the 13-14 Dec peak, and Jupiter rises in the east in the evening. Couldn't pull a reliable cloud forecast this morning — check Met Éireann's cloud map before heading out; any clear spell after 19:00 is worth it.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "The Game Awards tonight — Witcher 4 tease expected", "summary": "Keighley told Witcher fans to keep an eye on the show and the official Witcher account replied with a GIF; CDPR hasn't confirmed what, if anything, it will show. Starts 00:30 Irish time.", "source": "Insider Gaming", "url": "https://insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026/"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "IBJJF No-Gi Worlds starts today in Las Vegas", "summary": "Three days of competition run through Saturday; last year Brazil took eight black belt titles, with Cole Abate, Helena Crevar and Elisabeth Clay among the US winners to watch again.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "UFC 335 fight week: Oliveira vs Lopes for the BMF belt", "summary": "Saturday in Las Vegas, Oliveira defends the BMF title against Diego Lopes, with Pereira vs Pavlovich in the co-main; main card starts 02:00 Sunday Irish time. No Irish fighters on the card.", "source": "UFC.com", "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "McLaren's review of Norris's Abu Dhabi penalty gets a date", "summary": "McLaren is trying to overturn the penalty to reclaim third in the constructors' standings, and the FIA has now scheduled its right-of-review hearing.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/"},
+      {"headline": "Hamilton: Abu Dhabi proved he and Leclerc can race cleanly", "summary": "After their wheel-to-wheel fight in the finale, Hamilton says the Ferrari pair showed they can scrap without drama heading into 2027.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/"},
+      {"headline": "Hadjar quietly fixing Red Bull's second-seat problem", "summary": "Despite criticism after Abu Dhabi, analysis suggests Hadjar's form — capped by topping the post-season test — makes him the answer Red Bull has lacked.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/why-hadjars-abu-dhabi-gp-backlash-misses-the-bigger-picture-for-red-bull/10881787/"}
+    ]}
   ]
 }

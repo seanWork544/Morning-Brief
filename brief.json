@@ -1,40 +1,42 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T06:09:47+00:00",
-  "headline": "Game Awards night with a Witcher tease in the air, No-Gi Worlds kicks off in Vegas, McLaren fights Norris's Abu Dhabi penalty, and UFC 335 is two sleeps away.",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T06:15:26+00:00",
+  "headline": "GTA 6 sweeps The Game Awards while The Witcher 4 finally shows its face, Aston Martin names Wheatley boss as F1 green-lights V8s for 2030, and UFC 335 is tomorrow night.",
   "upcoming": [
-    {"when": "Thu 10 Dec", "what": "IBJJF No-Gi World Championship begins in Las Vegas (10-12 Dec)"},
-    {"when": "Fri 11 Dec", "what": "The Game Awards, 00:30 Irish time — Keighley has told Witcher fans to keep watching"},
-    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — prelims 22:00, main card 02:00 Sunday Irish time"},
-    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a thin crescent moon — best meteor show of the year if skies clear"},
+    {"when": "Sat 12 Dec", "what": "IBJJF No-Gi World Championship final day, Las Vegas — black belt finals"},
+    {"when": "Sat 12 Dec", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — main card ~03:00 Sunday Irish time (prelims ~01:00)"},
+    {"when": "13-14 Dec", "what": "Geminid meteor shower peak with a slim crescent moon — best meteor show of the year if skies clear"},
+    {"when": "To Mon 14 Dec", "what": "Monster Hunter Wilds: Ascendance expansion open beta"},
     {"when": "Fri 18 Dec", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou (~00:36 Irish)"}
   ],
   "sections": [
     {"title": "Tech", "items": [
-      {"headline": "Amodei: US should only pause AI if China does too", "summary": "Anthropic's CEO said any slowdown would need to be verifiable and include China, as the debate over AI brakes heats up following the NSA's cryptography-research requests.", "source": "Reuters", "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"},
-      {"headline": "OpenAI's chief scientist wants a defined 'stopping point'", "summary": "Jakub Pachocki argues labs need agreed ways to monitor progress and a point at which development would halt.", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"},
-      {"headline": "Filings detail Nvidia's 2020 deal with Beijing", "summary": "Chinese filings reportedly describe a 2020 agreement between Nvidia and China's government, raising fresh questions about export-control compliance.", "source": "CBS News", "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"}
+      {"headline": "OpenAI and Anthropic fast-track post-quantum encryption", "summary": "Both labs are reportedly speeding up moves to quantum-resistant encryption on internal systems, aiming for the first half of 2027, after reports that unreleased models turned up weaknesses in today's security standards. A follow-on to this week's AI-and-cryptography jitters; single-source report, so treat with some caution.", "source": "Journal Arta", "url": "https://journalarta.com/en/2026/12/11/openai-and-anthropic-rush-post-quantum-encryption-for/"},
+      {"headline": "Light morning for tech", "summary": "Most of the usual tech feeds were unreachable this morning, so this section is thin — no major launches confirmed overnight.", "source": "Morning Brief", "url": "https://www.techmeme.com/"}
     ]},
     {"title": "Science & Space", "items": [
-      {"headline": "OpenAI says its model disproved a famous topology conjecture", "summary": "OpenAI claims an internal model found a counterexample to the smooth 4D Poincaré conjecture; mathematicians are now checking the work before anyone celebrates.", "source": "Nature", "url": "https://www.nature.com/articles/d41586-026-03994-0"},
-      {"headline": "Quiet day for launches", "summary": "No major mission milestones overnight; the next big European launch is Ariane 6 with MetOp-SG B1 on 18 December.", "source": "Morning Brief", "url": "https://www.nasaspaceflight.com/"}
+      {"headline": "BepiColombo splits up in Mercury orbit", "summary": "ESA and JAXA's two Mercury orbiters were due to separate on Wednesday evening, with a briefing in Darmstadt on Thursday; an earlier thruster burn didn't go quite to plan, but the spacecraft are safely in orbit and the science phase is now close.", "source": "SpacePolicyOnline", "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/"},
+      {"headline": "US government funding deadline today", "summary": "The stopgap funding bill expires Friday and Congress is working on another; a lapse would hit NASA operations, so worth watching.", "source": "SpacePolicyOnline", "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/"}
     ]},
     {"title": "Stargazing", "items": [
-      {"headline": "Tonight in Cavan: mixed — dark moon, but check the cloud", "summary": "The moon is just past new so skies are as dark as they get; sunset is about 16:10 and full darkness by ~18:00. Early Geminids are already flying ahead of the 13-14 Dec peak, and Jupiter rises in the east in the evening. Couldn't pull a reliable cloud forecast this morning — check Met Éireann's cloud map before heading out; any clear spell after 19:00 is worth it.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts"}
+      {"headline": "Tonight in Cavan: mixed — dark skies, cloud unknown", "summary": "A slim crescent moon sets early, so it's about as dark as it gets; sunset is ~16:10 with full darkness by ~18:00. Geminids are ramping up ahead of the 13-14 Dec peak and Jupiter rises in the east during the evening. Couldn't reach a cloud forecast this morning — check Met Éireann's cloud map; any clear spell after 19:00 is worth a look, and keep the weekend free for the peak.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts"}
     ]},
     {"title": "Gaming", "items": [
-      {"headline": "The Game Awards tonight — Witcher 4 tease expected", "summary": "Keighley told Witcher fans to keep an eye on the show and the official Witcher account replied with a GIF; CDPR hasn't confirmed what, if anything, it will show. Starts 00:30 Irish time.", "source": "Insider Gaming", "url": "https://insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026/"}
+      {"headline": "The Witcher 4 gets a new cinematic trailer", "summary": "CDPR showed a Ciri-heavy cinematic at The Game Awards with Geralt appearing too — still no gameplay or date, with 2028 the current target window. The Witcher 3 also took Best Ongoing Game, with Songs of the Past due next year.", "source": "Insider Gaming", "url": "https://insider-gaming.com/the-witcher-4-reveals-new-cinematic-trailer-at-the-game-awards/"},
+      {"headline": "GTA 6 dominates The Game Awards, takes Game of the Year", "summary": "Rockstar swept the night, adding GOTY to wins including Best Narrative and Best Game Direction.", "source": "GamesRadar", "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"},
+      {"headline": "Big reveals: BioShock remake, RE Veronica, Judas dated", "summary": "A BioShock remake is due early 2028, Capcom's Resident Evil Veronica lands fall 2027, Ken Levine's Judas is set for 2027, and Metro 2039 stuck to February; Kingdom Hearts 4 also resurfaced. No Cyberpunk 2 or Borderlands news.", "source": "GamesRadar", "url": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"}
     ]},
     {"title": "BJJ & Grappling", "items": [
-      {"headline": "IBJJF No-Gi Worlds starts today in Las Vegas", "summary": "Three days of competition run through Saturday; last year Brazil took eight black belt titles, with Cole Abate, Helena Crevar and Elisabeth Clay among the US winners to watch again.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
+      {"headline": "No-Gi Worlds rolls on in Las Vegas", "summary": "The IBJJF No-Gi World Championship runs through Saturday, with the black belt finals to come; results sites weren't reachable this morning, so full recaps tomorrow.", "source": "IBJJF", "url": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"}
     ]},
     {"title": "MMA", "items": [
-      {"headline": "UFC 335 fight week: Oliveira vs Lopes for the BMF belt", "summary": "Saturday in Las Vegas, Oliveira defends the BMF title against Diego Lopes, with Pereira vs Pavlovich in the co-main; main card starts 02:00 Sunday Irish time. No Irish fighters on the card.", "source": "UFC.com", "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"}
+      {"headline": "UFC 335 tomorrow: Oliveira vs Lopes, Pereira vs Pavlovich", "summary": "The card looks settled with no late changes reported; Brandon Moreno vs Charles Johnson also features on the main card. Main card is ~03:00 Sunday Irish time (correcting yesterday's 02:00). No Irish or UK fighters on the card.", "source": "MMA Sucka", "url": "https://mmasucka.com/ufc/events/ufc-oliveira-vs-lopes/"},
+      {"headline": "Cormier and Pereira bury the hatchet", "summary": "The long-running feud between the commentator and Pereira cooled off during fight week ahead of Pereira's heavyweight test.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/daniel-cormier-tries-to-bury-the-hatchet-with-alex-pereira-ahead-of-ufc-335/"}
     ]},
     {"title": "Motorsport", "items": [
-      {"headline": "McLaren's review of Norris's Abu Dhabi penalty gets a date", "summary": "McLaren is trying to overturn the penalty to reclaim third in the constructors' standings, and the FIA has now scheduled its right-of-review hearing.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/"},
-      {"headline": "Hamilton: Abu Dhabi proved he and Leclerc can race cleanly", "summary": "After their wheel-to-wheel fight in the finale, Hamilton says the Ferrari pair showed they can scrap without drama heading into 2027.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/"},
-      {"headline": "Hadjar quietly fixing Red Bull's second-seat problem", "summary": "Despite criticism after Abu Dhabi, analysis suggests Hadjar's form — capped by topping the post-season test — makes him the answer Red Bull has lacked.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/why-hadjars-abu-dhabi-gp-backlash-misses-the-bigger-picture-for-red-bull/10881787/"}
+      {"headline": "Aston Martin confirms Wheatley as team principal", "summary": "Jonathan Wheatley takes charge at Aston Martin after the recent management shake-up that saw Krack depart.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/"},
+      {"headline": "FIA World Council approves F1's return to V8s in 2030", "summary": "The sport's governing council signed off on V8 power units for 2030, ending the current hybrid formula's run sooner than expected.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/"},
+      {"headline": "Perez sets 2029 as his final F1 season", "summary": "Sergio Perez says his current chapter will be his last, with retirement planned after 2029.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/"}
     ]}
   ]
 }

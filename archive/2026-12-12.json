@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T06:10:32+00:00",
+  "headline": "Fight night and finals day: UFC 335 lands in the early hours, No-Gi Worlds crowns its black belts tonight, the Geminids peak this weekend, and CDPR quietly tilts staff toward Cyberpunk 2.",
+  "upcoming": [
+    {"when": "Sat 12 Dec (evening, Irish time)", "what": "IBJJF No-Gi Worlds final day, Las Vegas — men's black belt semis plus all black belt finals incl. both absolutes, from ~17:30 Irish"},
+    {"when": "Sun 13 Dec, ~03:00", "what": "UFC 335: Oliveira vs Lopes (BMF title) and Pereira vs Pavlovich, Las Vegas — main card ~03:00 Irish (prelims ~01:00)"},
+    {"when": "Night of 13-14 Dec", "what": "Geminid meteor shower peak, with a thin moon out of the way — best of the year if it clears"},
+    {"when": "To Mon 14 Dec", "what": "Monster Hunter Wilds: Ascendance expansion open beta"},
+    {"when": "Fri 18 Dec, ~00:36", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"}
+  ],
+  "sections": [
+    {"title": "Tech", "items": [
+      {"headline": "Google rolls Gemini agents into Workspace", "summary": "Google has started bringing its Gemini agents into Workspace plan by plan, starting with new Business customers this week; it also shipped new Gemini transcription models that can handle live calls and up to eight hours of audio.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/google-starts-bringing-gemini-agents-into-workspace-plan-by-plan"},
+      {"headline": "Google's quantum computer for MIT pencilled in for 2028", "summary": "MIT expects a Google quantum machine to be installed from 2027 and ready for research use in 2028.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/mit-expects-google-quantum-computer-to-be-ready-for-research-in-2028"},
+      {"headline": "OpenAI says a median ChatGPT query uses about 0.33Wh", "summary": "OpenAI published energy figures putting a typical ChatGPT or Codex query at roughly a third of a watt-hour — a useful data point in the AI-power debate.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/openai-puts-median-chatgpt-and-codex-query-energy-use-at-0-33wh"},
+      {"headline": "Heads-up: Windows 11 December update can break Bluetooth calls", "summary": "Microsoft's latest cumulative update is reported to disrupt Bluetooth headset audio on calls; worth holding off if you rely on a BT headset.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/windows-11-december-update-can-break-bluetooth-calls"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "Quiet stretch for launches before Ariane 6's weather-sat flight", "summary": "Next notable European launch is Ariane 6 carrying EUMETSAT's MetOp-SG B1 polar weather satellite, targeted for the early hours of Friday 18 Dec Irish time; China also has a Long March 12 slated for Monday.", "source": "Astronomy", "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: mixed — Geminids ramping up, cloud uncertain", "summary": "Sunset ~16:10, properly dark by ~18:00, and the thin crescent moon is out of the way, so conditions are ideal if the sky cooperates. Couldn't confirm a current cloud forecast this morning — check Met Éireann's cloud map; any clear gap after 21:00 is worth a look for Geminids (radiant high in the east by late evening), with tomorrow night the main peak.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "CDPR shifts developers from The Witcher 4 to Cyberpunk 2", "summary": "CD Projekt's latest staffing figures show Witcher 4 slightly down and Cyberpunk 2 (Project Orion) up by about 15 people, with PlayStation reportedly landing a marketing deal for a CDPR release. Witcher 4 still looks like 2028. From late November, but new to the brief.", "source": "NoobFeed", "url": "https://www.noobfeed.com/news/cdpr-dev-the-witcher-4-cyberpunk-2"},
+      {"headline": "Sony sets a 2027 cutoff for new PlayStation disc orders", "summary": "Publishers have been told 1 December 2027 is the deadline for new PlayStation disc manufacturing orders — another step away from physical games.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/sony-gives-publishers-1-december-2027-deadline-for-new-playstation-disc-orders"},
+      {"headline": "Unreal Engine 5.9 adds experimental browser exports", "summary": "Epic's latest engine release can export projects to run in a web browser, still flagged experimental. No new Borderlands news this morning.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/unreal-engine-5-9-adds-experimental-browser-exports"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "No-Gi Worlds finals day in Las Vegas", "summary": "All black belt finals, including both absolutes and the men's semis, run today from ~17:30 Irish time at the Las Vegas Convention Center; full results in tomorrow's brief.", "source": "FloGrappling via Yahoo Sports", "url": "https://sports.yahoo.com/general/articles/live-updates-black-belt-day-031136154.html"},
+      {"headline": "Storylines to follow", "summary": "Flo's preview runs through the big names and divisions to watch, with a large group of returning champions in the field.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16485262-the-biggest-storylines-heading-into-2026-ibjjf-no-gi-worlds"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "UFC 335 tonight: Oliveira vs Lopes for the BMF belt", "summary": "Diego Lopes moves up to lightweight to face Charles Oliveira, with Alex Pereira vs Sergei Pavlovich at heavyweight as the co-main. Main card ~03:00 Sunday Irish time; no Irish or UK fighters on the card.", "source": "FOX5 Vegas", "url": "https://www.fox5vegas.com/2026/12/10/diego-lopes-faces-charles-oliveira-bmf-title-ufc-335-las-vegas/?outputType=amp"},
+      {"headline": "Lopes on why he's ready for lightweight", "summary": "The former featherweight contender explains the move up and why Oliveira is the fight he wanted.", "source": "MMA Sucka", "url": "https://mmasucka.com/news/diego-lopes-explains-why-hes-ready-to-move-up-to-lightweight-for-charles-oliveira-at-ufc-335/"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "McLaren contest Norris' Abu Dhabi penalty", "summary": "McLaren have lodged a petition for review of the penalty handed to Norris at the season finale — off-season, but not quite over.", "source": "Formula1.com", "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK"},
+      {"headline": "2027 race start times confirmed", "summary": "F1 has published official Grand Prix start times for next season — handy for planning Irish-time viewing. Otherwise a quiet off-season day after this week's V8 and Aston Martin news.", "source": "Formula1.com", "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G"}
+    ]}
+  ]
+}

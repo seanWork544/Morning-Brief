@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-13T06:15:44+00:00",
+  "headline": "Upset night in Vegas: Lopes flattens Oliveira in 58 seconds for the BMF belt and Pereira KOs Pavlovich, while Academia Gorila's Jaworski and Kapuscinska both win double gold at No-Gi Worlds. Clouds look set to spoil the Geminid peak.",
+  "upcoming": [
+    {"when": "Sun 13 - Mon 14 Dec", "what": "Geminid meteor shower peak (predicted ~14:00 UT Monday, so tonight and Monday night are both worth a look). Thin moon, but cloud looks likely tonight"},
+    {"when": "To Mon 14 Dec", "what": "Monster Hunter Wilds: Ascendance expansion open beta ends"},
+    {"when": "Fri 18 Dec, ~00:36", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"}
+  ],
+  "sections": [
+    {"title": "MMA", "items": [
+      {"headline": "Lopes knocks out Oliveira in 58 seconds to take the BMF belt", "summary": "Diego Lopes's first fight at lightweight ended almost before it started: a first-round knockout of Charles Oliveira, who was making his first BMF defence. Lopes is now 29-8.", "source": "CBS Sports", "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-charles-oliveira-diego-lopes-results-winners/"},
+      {"headline": "Pereira stops Pavlovich in round two and eyes a third title", "summary": "Alex Pereira finished Sergei Pavlovich at 2:28 of round two with an overhand right and a follow-up left. That puts him at the front of the heavyweight queue and keeps a third UFC belt in play.", "source": "Respect My Region", "url": "https://respectmyregion.com/ufc-335-recap-lopes-pereira/"},
+      {"headline": "Rest of the card: Moreno edges Johnson, Hooper bout ends in a no contest", "summary": "Brandon Moreno beat Charles Johnson on a unanimous decision, Damian Pinas stopped short-notice opponent Chris Ewert in round one, and Chris Padilla vs Chase Hooper ended in a no contest after an accidental low blow. No Irish or UK fighters were on the card.", "source": "MMA Mania", "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"}
+    ]},
+    {"title": "Tech", "items": [
+      {"headline": "OpenAI rolls out GPT-6.3 Astra with native audio and video understanding", "summary": "OpenAI's latest model update takes in audio and video directly instead of working from transcripts or frames.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/gpt-6-3-astra-rolls-out-with-direct-audio-and-video-understanding"},
+      {"headline": "Microsoft ships an emergency patch for Windows IIS", "summary": "Microsoft released an out-of-band fix for Internet Information Services. Worth applying quickly if you run IIS on any server.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/microsoft-releases-emergency-windows-patch-for-internet-information-services"},
+      {"headline": "Home Assistant ends Link remote access on older versions", "summary": "Remote access through Link stops working on Home Assistant 2026.12.1 and earlier, so update to keep reaching your setup away from home.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/home-assistant-cuts-link-remote-access-for-2026-12-1-and-older"},
+      {"headline": "HP packs up to 192GB of memory into a 2.87-litre workstation", "summary": "HP's new Z2 Mini G3a fits up to 192GB of memory into a tiny chassis, aimed at running local AI models and heavy workstation jobs.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/hp-s-z2-mini-g3a-puts-up-to-192gb-memory-in-a-2-87-litre-pc"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "Geminids peak: the year's best meteor shower", "summary": "Peak activity is predicted around 14:00 UT on Monday, with up to ~150 meteors an hour under perfect skies and the moon out of the way. The radiant near Castor climbs high after midnight. No new launches or major missions over the weekend; Ariane 6's MetOp-SG flight on Friday is next.", "source": "BBC Sky at Night", "url": "https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: poor, cloud and rain likely for the Geminid peak", "summary": "Met Éireann's latest outlook (issued Saturday) has Sunday night mostly cloudy and breezy, with rain spreading across the northern half of the country. Sunset is ~16:10 and the moon is no problem, so if a gap opens, look east-northeast from about 21:00 onward. Monday night is the backup.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "Quiet weekend after the Game Awards", "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands since Thursday's show. The latest is still CDPR moving some developers onto Cyberpunk 2, with Witcher 4 aimed at 2028. The Monster Hunter Wilds Ascendance beta closes Monday.", "source": "Digital Trends", "url": "https://www.digitaltrends.com/gaming/the-witcher-4-is-aiming-for-2028-as-cd-projekt-red-ramps-up-development/"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "Jaworski and Kapuscinska win double gold for Academia Gorila at No-Gi Worlds", "summary": "Pawel Jaworski won medium heavyweight and then the absolute, finishing Elder Cruz with a Z-lock. Martyna Kapuscinska also took medium heavyweight and the absolute, beating Elisabeth Clay on a decision.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"},
+      {"headline": "AOJ tops the team count with five black belt champions", "summary": "Mayssa Bastos, Ashlee Funegra, Maria Vicentini, Steven Gomez and Cole Abate all won gold for AOJ. Abate won his lightweight final with a heel hook on Danilo Moreira, and Helena Crevar won women's super heavyweight with a heel hook too.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "McLaren's Abu Dhabi appeal rejected, Red Bull keeps P3", "summary": "The FIA rejected McLaren's request for a review of Norris's Abu Dhabi penalty, so Red Bull keep third in the constructors' standings. McLaren have since questioned how consistently the rules are applied.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/"},
+      {"headline": "Hamilton says no off-season side quests, for now", "summary": "With Alonso heading to the Dakar and Verstappen to the Rolex 24 in January, Hamilton says he won't rule out other racing in the future but is focused on another F1 title.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/"}
+    ]}
+  ]
+}

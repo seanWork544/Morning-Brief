@@ -1,40 +1,140 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T06:15:44+00:00",
-  "headline": "Upset night in Vegas: Lopes flattens Oliveira in 58 seconds for the BMF belt and Pereira KOs Pavlovich, while Academia Gorila's Jaworski and Kapuscinska both win double gold at No-Gi Worlds. Clouds look set to spoil the Geminid peak.",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T06:15:11+00:00",
+  "headline": "Antonelli lifts his F1 trophy and Aston Martin drops a controversial sponsor, Seagate says its 2027 hard drives are already sold out, and tonight is Geminid peak night if the clouds allow.",
   "upcoming": [
-    {"when": "Sun 13 - Mon 14 Dec", "what": "Geminid meteor shower peak (predicted ~14:00 UT Monday, so tonight and Monday night are both worth a look). Thin moon, but cloud looks likely tonight"},
-    {"when": "To Mon 14 Dec", "what": "Monster Hunter Wilds: Ascendance expansion open beta ends"},
-    {"when": "Fri 18 Dec, ~00:36", "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"}
+    {
+      "when": "Mon 14 Dec (tonight)",
+      "what": "Geminid meteor shower peak night. Thin moon, radiant high after midnight; check the cloud before heading out"
+    },
+    {
+      "when": "Fri 18 Dec, ~00:36",
+      "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
+    },
+    {
+      "when": "Late Dec",
+      "what": "Quiet stretch for F1, UFC and big grappling cards: UFC 335 was the last major UFC card of 2026"
+    }
   ],
   "sections": [
-    {"title": "MMA", "items": [
-      {"headline": "Lopes knocks out Oliveira in 58 seconds to take the BMF belt", "summary": "Diego Lopes's first fight at lightweight ended almost before it started: a first-round knockout of Charles Oliveira, who was making his first BMF defence. Lopes is now 29-8.", "source": "CBS Sports", "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-charles-oliveira-diego-lopes-results-winners/"},
-      {"headline": "Pereira stops Pavlovich in round two and eyes a third title", "summary": "Alex Pereira finished Sergei Pavlovich at 2:28 of round two with an overhand right and a follow-up left. That puts him at the front of the heavyweight queue and keeps a third UFC belt in play.", "source": "Respect My Region", "url": "https://respectmyregion.com/ufc-335-recap-lopes-pereira/"},
-      {"headline": "Rest of the card: Moreno edges Johnson, Hooper bout ends in a no contest", "summary": "Brandon Moreno beat Charles Johnson on a unanimous decision, Damian Pinas stopped short-notice opponent Chris Ewert in round one, and Chris Padilla vs Chase Hooper ended in a no contest after an accidental low blow. No Irish or UK fighters were on the card.", "source": "MMA Mania", "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"}
-    ]},
-    {"title": "Tech", "items": [
-      {"headline": "OpenAI rolls out GPT-6.3 Astra with native audio and video understanding", "summary": "OpenAI's latest model update takes in audio and video directly instead of working from transcripts or frames.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/gpt-6-3-astra-rolls-out-with-direct-audio-and-video-understanding"},
-      {"headline": "Microsoft ships an emergency patch for Windows IIS", "summary": "Microsoft released an out-of-band fix for Internet Information Services. Worth applying quickly if you run IIS on any server.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/microsoft-releases-emergency-windows-patch-for-internet-information-services"},
-      {"headline": "Home Assistant ends Link remote access on older versions", "summary": "Remote access through Link stops working on Home Assistant 2026.12.1 and earlier, so update to keep reaching your setup away from home.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/home-assistant-cuts-link-remote-access-for-2026-12-1-and-older"},
-      {"headline": "HP packs up to 192GB of memory into a 2.87-litre workstation", "summary": "HP's new Z2 Mini G3a fits up to 192GB of memory into a tiny chassis, aimed at running local AI models and heavy workstation jobs.", "source": "TechEnclave", "url": "https://techenclave.com/news/items/hp-s-z2-mini-g3a-puts-up-to-192gb-memory-in-a-2-87-litre-pc"}
-    ]},
-    {"title": "Science & Space", "items": [
-      {"headline": "Geminids peak: the year's best meteor shower", "summary": "Peak activity is predicted around 14:00 UT on Monday, with up to ~150 meteors an hour under perfect skies and the moon out of the way. The radiant near Castor climbs high after midnight. No new launches or major missions over the weekend; Ariane 6's MetOp-SG flight on Friday is next.", "source": "BBC Sky at Night", "url": "https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide"}
-    ]},
-    {"title": "Stargazing", "items": [
-      {"headline": "Tonight in Cavan: poor, cloud and rain likely for the Geminid peak", "summary": "Met Éireann's latest outlook (issued Saturday) has Sunday night mostly cloudy and breezy, with rain spreading across the northern half of the country. Sunset is ~16:10 and the moon is no problem, so if a gap opens, look east-northeast from about 21:00 onward. Monday night is the backup.", "source": "Met Éireann", "url": "https://www.met.ie/forecasts/national-forecast/"}
-    ]},
-    {"title": "Gaming", "items": [
-      {"headline": "Quiet weekend after the Game Awards", "summary": "Nothing new on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands since Thursday's show. The latest is still CDPR moving some developers onto Cyberpunk 2, with Witcher 4 aimed at 2028. The Monster Hunter Wilds Ascendance beta closes Monday.", "source": "Digital Trends", "url": "https://www.digitaltrends.com/gaming/the-witcher-4-is-aiming-for-2028-as-cd-projekt-red-ramps-up-development/"}
-    ]},
-    {"title": "BJJ & Grappling", "items": [
-      {"headline": "Jaworski and Kapuscinska win double gold for Academia Gorila at No-Gi Worlds", "summary": "Pawel Jaworski won medium heavyweight and then the absolute, finishing Elder Cruz with a Z-lock. Martyna Kapuscinska also took medium heavyweight and the absolute, beating Elisabeth Clay on a decision.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"},
-      {"headline": "AOJ tops the team count with five black belt champions", "summary": "Mayssa Bastos, Ashlee Funegra, Maria Vicentini, Steven Gomez and Cole Abate all won gold for AOJ. Abate won his lightweight final with a heel hook on Danilo Moreira, and Helena Crevar won women's super heavyweight with a heel hook too.", "source": "FloGrappling", "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"}
-    ]},
-    {"title": "Motorsport", "items": [
-      {"headline": "McLaren's Abu Dhabi appeal rejected, Red Bull keeps P3", "summary": "The FIA rejected McLaren's request for a review of Norris's Abu Dhabi penalty, so Red Bull keep third in the constructors' standings. McLaren have since questioned how consistently the rules are applied.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/"},
-      {"headline": "Hamilton says no off-season side quests, for now", "summary": "With Alonso heading to the Dakar and Verstappen to the Rolex 24 in January, Hamilton says he won't rule out other racing in the future but is focused on another F1 title.", "source": "Autosport", "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/"}
-    ]}
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Seagate has sold out its 2027 hard drive supply",
+          "summary": "Seagate says next year's HDD output is already spoken for and it keeps raising prices without finding a ceiling, with AI data centre demand pushing margins sharply up. Expect pricey storage for a while.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+        },
+        {
+          "headline": "India will make WhatsApp and other messengers bind accounts to a SIM",
+          "summary": "From 1 January new messaging accounts in India must be tied to an active SIM, with tighter checks coming for existing users too.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+        },
+        {
+          "headline": "Quantum start-up Nord Quantique becomes a $1.4B unicorn",
+          "summary": "The Canadian firm extended its Series A to $64M total, valuing it at about $1.4 billion as investors keep piling into quantum hardware.",
+          "source": "BetaKit",
+          "url": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/"
+        },
+        {
+          "headline": "Google's AI-media checker now shows C2PA creation and edit history",
+          "summary": "Google's detector can now surface content credentials showing who made an image, which tools were used and how it was edited.",
+          "source": "TechEnclave",
+          "url": "https://techenclave.com/news/items/google-s-ai-media-detector-adds-c2pa-creation-and-editing-records"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship hardware is in Florida ahead of the first Space Coast launch",
+          "summary": "SpaceX has been shipping Starship pieces to Kennedy as Launch Complex 39A gets ready for its first Florida Starship flight. A quiet weekend otherwise; Ariane 6's MetOp-SG flight on Friday is next up.",
+          "source": "WUSF",
+          "url": "https://www.wusf.org/science-space/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch"
+        },
+        {
+          "headline": "Geminids peak today",
+          "summary": "The year's best meteor shower peaks around Monday afternoon UT, so tonight is the prime night, with the moon out of the way and the radiant near Castor climbing high after midnight.",
+          "source": "BBC Sky at Night",
+          "url": "https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, the Geminids are on but the cloud is a gamble",
+          "summary": "I couldn't get a fresh Met Éireann forecast this morning, so check the national forecast before heading out. Sunset is ~16:10 and the moon won't interfere; if skies clear, look east from about 21:00, best after midnight.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/forecasts/national-forecast/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Quiet Monday: nothing new on the watchlist",
+          "summary": "No fresh news on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands since the Game Awards. Witcher 4 is still aimed at 2028.",
+          "source": "Digital Trends",
+          "url": "https://www.digitaltrends.com/gaming/the-witcher-4-is-aiming-for-2028-as-cd-projekt-red-ramps-up-development/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet after No-Gi Worlds",
+          "summary": "No big grappling results since the weekend's No-Gi Worlds (Jaworski, Kapuscinska and AOJ the headline winners). Full black belt results are below if you missed them.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC 335 prelims: Haddon submits Gutierrez, Tafa misses weight by 15.5 lb",
+          "summary": "Beyond the main card, Cody Haddon submitted Chris Gutierrez in round two, Junior Tafa stopped Quentin Pasley in round one after a huge weight miss, Jared Gordon outpointed King Green and Ethyn Ewing beat Kyler Phillips.",
+          "source": "UFCalendar",
+          "url": "https://www.ufcalendar.com/events/ufc-335-2026-12-13"
+        },
+        {
+          "headline": "That was the UFC's last big card of 2026",
+          "summary": "UFC 335 was billed as the year's final major event, so expect a quiet run-up to Christmas while Lopes vs. Oliveira fallout and Pereira's heavyweight title push dominate the talk.",
+          "source": "POST Wrestling",
+          "url": "https://www.postwrestling.com/2026/08/25/ufc-335-ufc-336-dates-and-locations-confirmed-to-close-out-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Antonelli collects his F1 world title trophy",
+          "summary": "Kimi Antonelli received the championship trophy at the FIA Awards in Shanghai and said his title is just the start.",
+          "source": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg"
+        },
+        {
+          "headline": "Aston Martin ends its controversial Ondas sponsorship",
+          "summary": "Aston Martin has cut ties with sponsor Ondas, the latest change after naming Jonathan Wheatley team principal.",
+          "source": "Autosport",
+          "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
+        },
+        {
+          "headline": "How Hamilton and Leclerc are shaping Ferrari's car",
+          "summary": "An off-season look at how much influence Ferrari's two drivers actually have on design choices for next year's car.",
+          "source": "Autosport",
+          "url": "https://www.autosport.com/f1/news/how-hamilton-and-leclerc-are-really-influencing-ferraris-f1-car-design-choices/10882586/"
+        }
+      ]
+    }
   ]
 }

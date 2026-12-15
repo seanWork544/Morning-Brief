@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T06:16:22+00:00",
+  "headline": "Fred Vasseur walks out of Ferrari with immediate effect, OpenAI lets you drive a Mac by voice, and the UFC books its first trip to Kazakhstan.",
+  "upcoming": [
+    {
+      "when": "Thu 17 Dec",
+      "what": "Steam Winter Sale starts (runs to 4 Jan), and Nioh 3's Bloody Insurrection DLC lands"
+    },
+    {
+      "when": "Fri 18 Dec, 00:36",
+      "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
+    },
+    {
+      "when": "Sat 19 Dec, 08:53",
+      "what": "Falcon 9 launches 24 Amazon Leo broadband satellites from Cape Canaveral"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C launches six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "OpenAI's Skydive lets you run a Mac by talking to it",
+          "summary": "The new ChatGPT for macOS feature watches a live video feed of your screen and operates the computer by voice or text. It's starting with Pro users, and early reports say the EEA is excluded, so Ireland looks set to wait.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "headline": "Google rebuilds its Gemini agent to shop and make calls",
+          "summary": "The redesigned agent can make purchases, ring businesses and manage your schedule and inbox proactively. It's reported to be launching in four countries first.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "headline": "Deleted GitHub posts hint Baidu trained on restricted Nvidia chips",
+          "summary": "Since-removed bug reports suggest Baidu used a cluster of about 6,144 B300-class GPUs. They don't establish where the hardware was, or that any export law was broken.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "First Florida-bound Starship booster arrives at Kennedy",
+          "summary": "The Super Heavy booster has rolled off its barge and now faces pre-launch testing ahead of Starship's first flight from Florida.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+        },
+        {
+          "headline": "SpaceX launches another Space Force aircraft-tracking mission",
+          "summary": "A Falcon 9 left Vandenberg at 02:10 Irish time on Monday with satellites for a network that tracks airborne targets. The booster landed, though the Space Force hadn't publicly confirmed deployment.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+        },
+        {
+          "headline": "Roman Space Telescope captures about 300 million stars",
+          "summary": "NASA's new observatory has produced a vast panorama of the Milky Way.",
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-300-million-stars-in-a-stunning-milky-way-panorama/"
+        },
+        {
+          "headline": "A six-degree twist changes how molecules assemble",
+          "summary": "A Hebrew University-led team found that slightly twisting a building-block molecule steers it towards forming smaller rings, a handy lever for designing new materials.",
+          "source": "AFHU",
+          "url": "https://www.afhu.org/2026/12/14/scientists-discover-that-a-six-degree-difference-in-shape-can-change-the-size-of-molecular-rings/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor to mixed, best odds after midnight",
+          "summary": "Met Éireann (issued 05:00) has it mostly cloudy, with clear spells and scattered showers developing in the west and northwest; a separate model keeps Cavan overcast. Sunset is ~16:07, full dark by ~18:20, and the ~40% moon sets ~22:55. If it breaks, look for Geminid stragglers and Jupiter (up from ~21:30), then brilliant Venus before dawn. Aurora chance is low.",
+          "source": "Met Éireann",
+          "url": "https://met.ie/forecasts/national-forecast?LW=Cavan"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "The Witcher 4: CDPR talks quality bar and graphics",
+          "summary": "A production director cites GTA 6 and Cyberpunk 2077 as informing the game's quality bar, while the game director insists it should look much like the Game Awards trailer, even outside cutscenes. Still targeting 2028.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/games/the-witcher-4/news/"
+        },
+        {
+          "headline": "EVE Online breach exposes player identities",
+          "summary": "Player names and birth dates may have been exposed. If you have an account, be wary of phishing.",
+          "source": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
+        },
+        {
+          "headline": "Xbox wrongly suspended players over a GTA 6 achievement",
+          "summary": "Microsoft has confirmed that some users were suspended by mistake after unlocking it.",
+          "source": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
+        },
+        {
+          "headline": "Out this week: Frostpunk 2's final expansion and Yooka-Laylee",
+          "summary": "Frostpunk 2: The Surge and free-to-play Silver Palace were due Monday. Today brings Yooka-Laylee and the Impossible Lair: Definitive Edition, free for existing digital owners, plus RTS Defilade in early access.",
+          "source": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/best-new-games-releasing-this-week-december-14-20-news-d/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet day, but one to file away: ADCC 2028 is going to Rio",
+          "summary": "No fresh results since No-Gi Worlds. In case you missed it last week, the 2028 ADCC World Championship will be held in Rio de Janeiro for the first time, with Mo Jassim back as head organiser.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16552910-2028-adcc-world-championship-heads-to-rio-de-janeiro"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC and Zuffa Boxing are heading to Kazakhstan in 2027",
+          "summary": "Parent company TKO announced a multi-year deal on Monday, with plans centred on Almaty. There's no date or card yet, but Shavkat Rakhmonov is the obvious local name.",
+          "source": "Yahoo Sports / Deadline",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-zuffa-boxing-hold-first-205922321.html"
+        },
+        {
+          "headline": "UFC 336 main card set: Van vs Kape, Prates vs Morales",
+          "summary": "Joshua Van defends his title against Manel Kape in Toronto on 30 January, with an interim welterweight belt on the line in the co-main. Gable Steveson also features. Main card is 01:00 Sunday 31 January Irish time.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-336-main-card-announced-010000751.html"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Fred Vasseur resigns as Ferrari team principal",
+          "summary": "Vasseur is out with immediate effect, citing personal reasons, after four seasons and a runner-up finish in the 2026 constructors' standings. CEO Benedetto Vigna takes over for now.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal"
+        },
+        {
+          "headline": "Ferrari begins the hunt for a successor",
+          "summary": "Ferrari wants a permanent boss in place before the 2027 season and will consider internal and external candidates. Christian Horner's name is circulating, but that is speculation. Chairman John Elkann thanked Vasseur and said the team respects his decision.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/ferrari-react-to-surprise-resignation-of-f1-boss-fred-vasseur"
+        }
+      ]
+    }
+  ]
+}

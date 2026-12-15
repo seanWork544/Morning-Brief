@@ -1,19 +1,23 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-14T06:15:11+00:00",
-  "headline": "Antonelli lifts his F1 trophy and Aston Martin drops a controversial sponsor, Seagate says its 2027 hard drives are already sold out, and tonight is Geminid peak night if the clouds allow.",
+  "date": "2026-12-15",
+  "generated": "2026-12-15T06:16:22+00:00",
+  "headline": "Fred Vasseur walks out of Ferrari with immediate effect, OpenAI lets you drive a Mac by voice, and the UFC books its first trip to Kazakhstan.",
   "upcoming": [
     {
-      "when": "Mon 14 Dec (tonight)",
-      "what": "Geminid meteor shower peak night. Thin moon, radiant high after midnight; check the cloud before heading out"
+      "when": "Thu 17 Dec",
+      "what": "Steam Winter Sale starts (runs to 4 Jan), and Nioh 3's Bloody Insurrection DLC lands"
     },
     {
-      "when": "Fri 18 Dec, ~00:36",
+      "when": "Fri 18 Dec, 00:36",
       "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
     },
     {
-      "when": "Late Dec",
-      "what": "Quiet stretch for F1, UFC and big grappling cards: UFC 335 was the last major UFC card of 2026"
+      "when": "Sat 19 Dec, 08:53",
+      "what": "Falcon 9 launches 24 Amazon Leo broadband satellites from Cape Canaveral"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C launches six IRIDE Earth-observation satellites from Kourou (time tentative)"
     }
   ],
   "sections": [
@@ -21,28 +25,22 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "Seagate has sold out its 2027 hard drive supply",
-          "summary": "Seagate says next year's HDD output is already spoken for and it keeps raising prices without finding a ceiling, with AI data centre demand pushing margins sharply up. Expect pricey storage for a while.",
+          "headline": "OpenAI's Skydive lets you run a Mac by talking to it",
+          "summary": "The new ChatGPT for macOS feature watches a live video feed of your screen and operates the computer by voice or text. It's starting with Pro users, and early reports say the EEA is excluded, so Ireland looks set to wait.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "headline": "Google rebuilds its Gemini agent to shop and make calls",
+          "summary": "The redesigned agent can make purchases, ring businesses and manage your schedule and inbox proactively. It's reported to be launching in four countries first.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "headline": "Deleted GitHub posts hint Baidu trained on restricted Nvidia chips",
+          "summary": "Since-removed bug reports suggest Baidu used a cluster of about 6,144 B300-class GPUs. They don't establish where the hardware was, or that any export law was broken.",
           "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-        },
-        {
-          "headline": "India will make WhatsApp and other messengers bind accounts to a SIM",
-          "summary": "From 1 January new messaging accounts in India must be tied to an active SIM, with tighter checks coming for existing users too.",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
-        },
-        {
-          "headline": "Quantum start-up Nord Quantique becomes a $1.4B unicorn",
-          "summary": "The Canadian firm extended its Series A to $64M total, valuing it at about $1.4 billion as investors keep piling into quantum hardware.",
-          "source": "BetaKit",
-          "url": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/"
-        },
-        {
-          "headline": "Google's AI-media checker now shows C2PA creation and edit history",
-          "summary": "Google's detector can now surface content credentials showing who made an image, which tools were used and how it was edited.",
-          "source": "TechEnclave",
-          "url": "https://techenclave.com/news/items/google-s-ai-media-detector-adds-c2pa-creation-and-editing-records"
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
         }
       ]
     },
@@ -50,16 +48,28 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Starship hardware is in Florida ahead of the first Space Coast launch",
-          "summary": "SpaceX has been shipping Starship pieces to Kennedy as Launch Complex 39A gets ready for its first Florida Starship flight. A quiet weekend otherwise; Ariane 6's MetOp-SG flight on Friday is next up.",
-          "source": "WUSF",
-          "url": "https://www.wusf.org/science-space/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch"
+          "headline": "First Florida-bound Starship booster arrives at Kennedy",
+          "summary": "The Super Heavy booster has rolled off its barge and now faces pre-launch testing ahead of Starship's first flight from Florida.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
         },
         {
-          "headline": "Geminids peak today",
-          "summary": "The year's best meteor shower peaks around Monday afternoon UT, so tonight is the prime night, with the moon out of the way and the radiant near Castor climbing high after midnight.",
-          "source": "BBC Sky at Night",
-          "url": "https://www.skyatnightmagazine.com/news/geminid-meteor-shower-peak-2026-quick-guide"
+          "headline": "SpaceX launches another Space Force aircraft-tracking mission",
+          "summary": "A Falcon 9 left Vandenberg at 02:10 Irish time on Monday with satellites for a network that tracks airborne targets. The booster landed, though the Space Force hadn't publicly confirmed deployment.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+        },
+        {
+          "headline": "Roman Space Telescope captures about 300 million stars",
+          "summary": "NASA's new observatory has produced a vast panorama of the Milky Way.",
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-300-million-stars-in-a-stunning-milky-way-panorama/"
+        },
+        {
+          "headline": "A six-degree twist changes how molecules assemble",
+          "summary": "A Hebrew University-led team found that slightly twisting a building-block molecule steers it towards forming smaller rings, a handy lever for designing new materials.",
+          "source": "AFHU",
+          "url": "https://www.afhu.org/2026/12/14/scientists-discover-that-a-six-degree-difference-in-shape-can-change-the-size-of-molecular-rings/"
         }
       ]
     },
@@ -67,10 +77,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: mixed, the Geminids are on but the cloud is a gamble",
-          "summary": "I couldn't get a fresh Met Éireann forecast this morning, so check the national forecast before heading out. Sunset is ~16:10 and the moon won't interfere; if skies clear, look east from about 21:00, best after midnight.",
+          "headline": "Tonight in Cavan: poor to mixed, best odds after midnight",
+          "summary": "Met Éireann (issued 05:00) has it mostly cloudy, with clear spells and scattered showers developing in the west and northwest; a separate model keeps Cavan overcast. Sunset is ~16:07, full dark by ~18:20, and the ~40% moon sets ~22:55. If it breaks, look for Geminid stragglers and Jupiter (up from ~21:30), then brilliant Venus before dawn. Aurora chance is low.",
           "source": "Met Éireann",
-          "url": "https://www.met.ie/forecasts/national-forecast/"
+          "url": "https://met.ie/forecasts/national-forecast?LW=Cavan"
         }
       ]
     },
@@ -78,10 +88,28 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Quiet Monday: nothing new on the watchlist",
-          "summary": "No fresh news on The Witcher 4, Cyberpunk 2, Witcher 3 or Borderlands since the Game Awards. Witcher 4 is still aimed at 2028.",
-          "source": "Digital Trends",
-          "url": "https://www.digitaltrends.com/gaming/the-witcher-4-is-aiming-for-2028-as-cd-projekt-red-ramps-up-development/"
+          "headline": "The Witcher 4: CDPR talks quality bar and graphics",
+          "summary": "A production director cites GTA 6 and Cyberpunk 2077 as informing the game's quality bar, while the game director insists it should look much like the Game Awards trailer, even outside cutscenes. Still targeting 2028.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/games/the-witcher-4/news/"
+        },
+        {
+          "headline": "EVE Online breach exposes player identities",
+          "summary": "Player names and birth dates may have been exposed. If you have an account, be wary of phishing.",
+          "source": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
+        },
+        {
+          "headline": "Xbox wrongly suspended players over a GTA 6 achievement",
+          "summary": "Microsoft has confirmed that some users were suspended by mistake after unlocking it.",
+          "source": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
+        },
+        {
+          "headline": "Out this week: Frostpunk 2's final expansion and Yooka-Laylee",
+          "summary": "Frostpunk 2: The Surge and free-to-play Silver Palace were due Monday. Today brings Yooka-Laylee and the Impossible Lair: Definitive Edition, free for existing digital owners, plus RTS Defilade in early access.",
+          "source": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/best-new-games-releasing-this-week-december-14-20-news-d/"
         }
       ]
     },
@@ -89,10 +117,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Quiet after No-Gi Worlds",
-          "summary": "No big grappling results since the weekend's No-Gi Worlds (Jaworski, Kapuscinska and AOJ the headline winners). Full black belt results are below if you missed them.",
+          "headline": "Quiet day, but one to file away: ADCC 2028 is going to Rio",
+          "summary": "No fresh results since No-Gi Worlds. In case you missed it last week, the 2028 ADCC World Championship will be held in Rio de Janeiro for the first time, with Mo Jassim back as head organiser.",
           "source": "FloGrappling",
-          "url": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions"
+          "url": "https://www.flograppling.com/articles/16552910-2028-adcc-world-championship-heads-to-rio-de-janeiro"
         }
       ]
     },
@@ -100,16 +128,16 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "UFC 335 prelims: Haddon submits Gutierrez, Tafa misses weight by 15.5 lb",
-          "summary": "Beyond the main card, Cody Haddon submitted Chris Gutierrez in round two, Junior Tafa stopped Quentin Pasley in round one after a huge weight miss, Jared Gordon outpointed King Green and Ethyn Ewing beat Kyler Phillips.",
-          "source": "UFCalendar",
-          "url": "https://www.ufcalendar.com/events/ufc-335-2026-12-13"
+          "headline": "UFC and Zuffa Boxing are heading to Kazakhstan in 2027",
+          "summary": "Parent company TKO announced a multi-year deal on Monday, with plans centred on Almaty. There's no date or card yet, but Shavkat Rakhmonov is the obvious local name.",
+          "source": "Yahoo Sports / Deadline",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-zuffa-boxing-hold-first-205922321.html"
         },
         {
-          "headline": "That was the UFC's last big card of 2026",
-          "summary": "UFC 335 was billed as the year's final major event, so expect a quiet run-up to Christmas while Lopes vs. Oliveira fallout and Pereira's heavyweight title push dominate the talk.",
-          "source": "POST Wrestling",
-          "url": "https://www.postwrestling.com/2026/08/25/ufc-335-ufc-336-dates-and-locations-confirmed-to-close-out-2026/"
+          "headline": "UFC 336 main card set: Van vs Kape, Prates vs Morales",
+          "summary": "Joshua Van defends his title against Manel Kape in Toronto on 30 January, with an interim welterweight belt on the line in the co-main. Gable Steveson also features. Main card is 01:00 Sunday 31 January Irish time.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-336-main-card-announced-010000751.html"
         }
       ]
     },
@@ -117,22 +145,16 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Antonelli collects his F1 world title trophy",
-          "summary": "Kimi Antonelli received the championship trophy at the FIA Awards in Shanghai and said his title is just the start.",
-          "source": "Formula1.com",
-          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg"
+          "headline": "Fred Vasseur resigns as Ferrari team principal",
+          "summary": "Vasseur is out with immediate effect, citing personal reasons, after four seasons and a runner-up finish in the 2026 constructors' standings. CEO Benedetto Vigna takes over for now.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal"
         },
         {
-          "headline": "Aston Martin ends its controversial Ondas sponsorship",
-          "summary": "Aston Martin has cut ties with sponsor Ondas, the latest change after naming Jonathan Wheatley team principal.",
-          "source": "Autosport",
-          "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
-        },
-        {
-          "headline": "How Hamilton and Leclerc are shaping Ferrari's car",
-          "summary": "An off-season look at how much influence Ferrari's two drivers actually have on design choices for next year's car.",
-          "source": "Autosport",
-          "url": "https://www.autosport.com/f1/news/how-hamilton-and-leclerc-are-really-influencing-ferraris-f1-car-design-choices/10882586/"
+          "headline": "Ferrari begins the hunt for a successor",
+          "summary": "Ferrari wants a permanent boss in place before the 2027 season and will consider internal and external candidates. Christian Horner's name is circulating, but that is speculation. Chairman John Elkann thanked Vasseur and said the team respects his decision.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/ferrari-react-to-surprise-resignation-of-f1-boss-fred-vasseur"
         }
       ]
     }

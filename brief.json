@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "generated": "2026-12-15T06:16:22+00:00",
-  "headline": "Fred Vasseur walks out of Ferrari with immediate effect, OpenAI lets you drive a Mac by voice, and the UFC books its first trip to Kazakhstan.",
+  "date": "2026-12-16",
+  "generated": "2026-12-16T06:17:28+00:00",
+  "headline": "Nvidia reportedly halts AI chip shipments to China, Aprilia boss Massimo Rivola emerges as Ferrari's reported front-runner, and CD Projekt rules out another Cyberpunk 2077 expansion.",
   "upcoming": [
     {
       "when": "Thu 17 Dec",
@@ -9,15 +9,19 @@
     },
     {
       "when": "Fri 18 Dec, 00:36",
-      "what": "Ariane 6 launches EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
+      "what": "Ariane 6 due to launch EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
     },
     {
       "when": "Sat 19 Dec, 08:53",
-      "what": "Falcon 9 launches 24 Amazon Leo broadband satellites from Cape Canaveral"
+      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral"
     },
     {
       "when": "Wed 23 Dec, ~09:44",
-      "what": "Vega-C launches six IRIDE Earth-observation satellites from Kourou (time tentative)"
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
     }
   ],
   "sections": [
@@ -25,22 +29,28 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "OpenAI's Skydive lets you run a Mac by talking to it",
-          "summary": "The new ChatGPT for macOS feature watches a live video feed of your screen and operates the computer by voice or text. It's starting with Pro users, and early reports say the EEA is excluded, so Ireland looks set to wait.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+          "headline": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Reuters, citing anonymous sources, says several chips are on hold even though current US export rules allow them, with December RTX Pro 5500 deliveries cancelled too. ByteDance, Alibaba and Tencent would feel it most. Nvidia hadn't commented.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
         },
         {
-          "headline": "Google rebuilds its Gemini agent to shop and make calls",
-          "summary": "The redesigned agent can make purchases, ring businesses and manage your schedule and inbox proactively. It's reported to be launching in four countries first.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+          "headline": "First Houston-assembled Mac minis start shipping",
+          "summary": "Apple's Texas-assembled machines, put together by Foxconn, are due to reach US customers next week.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
         },
         {
-          "headline": "Deleted GitHub posts hint Baidu trained on restricted Nvidia chips",
-          "summary": "Since-removed bug reports suggest Baidu used a cluster of about 6,144 B300-class GPUs. They don't establish where the hardware was, or that any export law was broken.",
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+          "headline": "Cloudflare signs $8.6 billion compute deal",
+          "summary": "The seven-year agreement is with an unnamed US AI company and is mostly for CPU capacity rather than GPUs. It's reported to be the first time Cloudflare has reserved hardware for a single customer.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+        },
+        {
+          "headline": "Motorola sets 6 January for its wide foldable",
+          "summary": "The phone will be unveiled around CES 2027.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/"
         }
       ]
     },
@@ -48,28 +58,22 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "First Florida-bound Starship booster arrives at Kennedy",
-          "summary": "The Super Heavy booster has rolled off its barge and now faces pre-launch testing ahead of Starship's first flight from Florida.",
-          "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+          "headline": "Artemis III fuelling test could roll out on 28 December",
+          "summary": "NASA plans to take the core stage and twin boosters, minus upper stage and Orion, to Pad 39B for a tanking and countdown rehearsal. The crewed Earth-orbit mission, with ESA's Luca Parmitano as pilot, is due in 2027.",
+          "source": "Orbital Wire",
+          "url": "https://orbital-wire.com/launch-mission-tracking/nasa-artemis-iii-tanking-test-media-accreditation/"
         },
         {
-          "headline": "SpaceX launches another Space Force aircraft-tracking mission",
-          "summary": "A Falcon 9 left Vandenberg at 02:10 Irish time on Monday with satellites for a network that tracks airborne targets. The booster landed, though the Space Force hadn't publicly confirmed deployment.",
-          "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+          "headline": "Tightest pair of giant black holes found in the early universe",
+          "summary": "NASA's Chandra observatory helped reveal two supermassive black holes just 570 light-years apart, seen when the universe was about 2 billion years old. A merger could still take another 2 billion.",
+          "source": "ScienceDaily / NASA Chandra",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
         },
         {
-          "headline": "Roman Space Telescope captures about 300 million stars",
-          "summary": "NASA's new observatory has produced a vast panorama of the Milky Way.",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-300-million-stars-in-a-stunning-milky-way-panorama/"
-        },
-        {
-          "headline": "A six-degree twist changes how molecules assemble",
-          "summary": "A Hebrew University-led team found that slightly twisting a building-block molecule steers it towards forming smaller rings, a handy lever for designing new materials.",
-          "source": "AFHU",
-          "url": "https://www.afhu.org/2026/12/14/scientists-discover-that-a-six-degree-difference-in-shape-can-change-the-size-of-molecular-rings/"
+          "headline": "TRAPPIST-1's planets could fake signs of life",
+          "summary": "A new paper argues the famous seven-planet system may be prone to false-positive biosignatures, so any exciting detection there will need extra scrutiny.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper"
         }
       ]
     },
@@ -77,10 +81,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: poor to mixed, best odds after midnight",
-          "summary": "Met Éireann (issued 05:00) has it mostly cloudy, with clear spells and scattered showers developing in the west and northwest; a separate model keeps Cavan overcast. Sunset is ~16:07, full dark by ~18:20, and the ~40% moon sets ~22:55. If it breaks, look for Geminid stragglers and Jupiter (up from ~21:30), then brilliant Venus before dawn. Aurora chance is low.",
+          "headline": "Tonight in Cavan: mixed, so look early",
+          "summary": "Met Éireann (issued 05:30) expects clear spells and scattered showers at first, with cloud building from the west overnight. Best bet is ~18:20 to 21:00, though one model has patchy cloud even then. Sunset is ~16:07, and the ~46% moon sets ~00:10. Look for Saturn in the south during the evening; Jupiter rises ~21:25 and Mars ~22:15. Lows of 2 to 7°C. I couldn't get an aurora forecast this morning.",
           "source": "Met Éireann",
-          "url": "https://met.ie/forecasts/national-forecast?LW=Cavan"
+          "url": "https://www.met.ie/forecasts/national-forecast/"
         }
       ]
     },
@@ -88,28 +92,28 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "The Witcher 4: CDPR talks quality bar and graphics",
-          "summary": "A production director cites GTA 6 and Cyberpunk 2077 as informing the game's quality bar, while the game director insists it should look much like the Game Awards trailer, even outside cutscenes. Still targeting 2028.",
-          "source": "VGTimes",
-          "url": "https://vgtimes.com/games/the-witcher-4/news/"
+          "headline": "No second Cyberpunk 2077 expansion planned",
+          "summary": "CD Projekt's CFO says the focus is on The Witcher 4, Cyberpunk 2 and the unannounced Hadar, despite The Witcher 3 getting Songs of the Past in 2027. Push Square reckons Cyberpunk 2 is probably 2030 or later.",
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/still-no-plans-for-second-cyberpunk-2077-expansion-despite-the-witcher-3s-revival"
         },
         {
-          "headline": "EVE Online breach exposes player identities",
-          "summary": "Player names and birth dates may have been exposed. If you have an account, be wary of phishing.",
-          "source": "This Week in Videogames",
-          "url": "https://thisweekinvideogames.com/news/eve-online-player-identities-compromised-in-data-breach/"
+          "headline": "The Witcher 4 on Switch 2? Too early to say",
+          "summary": "CD Projekt Red isn't ready to discuss a possible port of the 2028 RPG.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23600-cd-projekt-red-says-it-s-too-early-to-talk-about-a-possible-switch-2-port-of-the-witcher-4"
         },
         {
-          "headline": "Xbox wrongly suspended players over a GTA 6 achievement",
-          "summary": "Microsoft has confirmed that some users were suspended by mistake after unlocking it.",
-          "source": "This Week in Videogames",
-          "url": "https://thisweekinvideogames.com/news/xbox-confirms-users-were-incorrectly-suspended-for-unlocking-gta-vi-achievement/"
+          "headline": "Tainted Grail: A King Foretold announced",
+          "summary": "The standalone game is due in spring 2027 on PS5, Xbox Series X|S and PC.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23601-tainted-grail-a-king-foretold-has-been-announced-for-a-spring-2027-launch"
         },
         {
-          "headline": "Out this week: Frostpunk 2's final expansion and Yooka-Laylee",
-          "summary": "Frostpunk 2: The Surge and free-to-play Silver Palace were due Monday. Today brings Yooka-Laylee and the Impossible Lair: Definitive Edition, free for existing digital owners, plus RTS Defilade in early access.",
-          "source": "AllKeyShop",
-          "url": "https://www.allkeyshop.com/blog/best-new-games-releasing-this-week-december-14-20-news-d/"
+          "headline": "Until Dawn 2 listed at 30fps, even on PS5 Pro",
+          "summary": "The PlayStation Store listing points to a single graphics mode on both consoles.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23595-until-dawn-2-will-run-at-only-30-fps-on-ps5-and-ps5-pro"
         }
       ]
     },
@@ -117,10 +121,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Quiet day, but one to file away: ADCC 2028 is going to Rio",
-          "summary": "No fresh results since No-Gi Worlds. In case you missed it last week, the 2028 ADCC World Championship will be held in Rio de Janeiro for the first time, with Mo Jassim back as head organiser.",
+          "headline": "Quiet day: Jaworski and Kapuscinska's double gold still leads",
+          "summary": "I found no major new results or announcements. The main follow-up is FloGrappling's look (in Portuguese) at Pawel Jaworski and Martyna Kapuscinska, who each won double gold at No-Gi Worlds.",
           "source": "FloGrappling",
-          "url": "https://www.flograppling.com/articles/16552910-2028-adcc-world-championship-heads-to-rio-de-janeiro"
+          "url": "https://www.flograppling.com/articles/16622295-mundial-no-gi-2026-pawel-jaworski-e-martyna-kapuscinska-reinam"
         }
       ]
     },
@@ -128,16 +132,16 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "UFC and Zuffa Boxing are heading to Kazakhstan in 2027",
-          "summary": "Parent company TKO announced a multi-year deal on Monday, with plans centred on Almaty. There's no date or card yet, but Shavkat Rakhmonov is the obvious local name.",
-          "source": "Yahoo Sports / Deadline",
-          "url": "https://sports.yahoo.com/mma/articles/ufc-zuffa-boxing-hold-first-205922321.html"
+          "headline": "Usman Nurmagomedov teases news amid UFC and PFL talk",
+          "summary": "He hinted at an announcement on social media as speculation swirls over his next promotion. Nothing is confirmed.",
+          "source": "Yahoo Sports / Sherdog",
+          "url": "https://sports.yahoo.com/mma/articles/usman-nurmagomedov-teases-unspecified-news-194709826.html"
         },
         {
-          "headline": "UFC 336 main card set: Van vs Kape, Prates vs Morales",
-          "summary": "Joshua Van defends his title against Manel Kape in Toronto on 30 January, with an interim welterweight belt on the line in the co-main. Gable Steveson also features. Main card is 01:00 Sunday 31 January Irish time.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mma/articles/ufc-336-main-card-announced-010000751.html"
+          "headline": "No UFC this weekend: next up is Dallas on 16 January",
+          "summary": "The calendars I checked show no UFC card until Yair Rodriguez vs Steve Garcia, with Daniel Rodriguez vs Roberto Soldić also on the bill. Main card is 01:00 Sunday 17 January Irish time.",
+          "source": "Estilo MMA",
+          "url": "https://www.estilomma.com/en/blog/ufc-calendar-upcoming-events-times-and-fight-cards"
         }
       ]
     },
@@ -145,16 +149,28 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Fred Vasseur resigns as Ferrari team principal",
-          "summary": "Vasseur is out with immediate effect, citing personal reasons, after four seasons and a runner-up finish in the 2026 constructors' standings. CEO Benedetto Vigna takes over for now.",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal"
+          "headline": "Massimo Rivola reported as favourite for Ferrari job",
+          "summary": "PlanetF1 says Aprilia's MotoGP boss, a former Ferrari sporting director, leads the race to replace Fred Vasseur. Ferrari has confirmed nothing, and CEO Benedetto Vigna remains in interim charge.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
         },
         {
-          "headline": "Ferrari begins the hunt for a successor",
-          "summary": "Ferrari wants a permanent boss in place before the 2027 season and will consider internal and external candidates. Christian Horner's name is circulating, but that is speculation. Chairman John Elkann thanked Vasseur and said the team respects his decision.",
-          "source": "RacingNews365",
-          "url": "https://racingnews365.com/ferrari-react-to-surprise-resignation-of-f1-boss-fred-vasseur"
+          "headline": "Hamilton and Leclerc pay tribute to Vasseur",
+          "summary": "Lewis Hamilton posted a warm farewell on Tuesday, crediting Vasseur with shaping his career. Charles Leclerc also paid tribute.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal"
+        },
+        {
+          "headline": "Boutsen VDS quits GT World Challenge Europe",
+          "summary": "The Porsche team is ending its programme to focus on other activities, including historic racing, after podiums at Brands Hatch, Zandvoort and Portimão in 2026.",
+          "source": "DailySportsCar",
+          "url": "https://dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html"
+        },
+        {
+          "headline": "GTWC Europe Bronze title changes hands after the season",
+          "summary": "Winward's Marvin Dienst and Rinat Salikhov are now full-season Bronze champions after a rules oversight had put Kessel's Dennis Marschall on top. Marschall and Dustin Blattner take the Endurance Bronze title.",
+          "source": "DailySportsCar",
+          "url": "https://dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html"
         }
       ]
     }

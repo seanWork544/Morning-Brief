@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T06:17:28+00:00",
+  "headline": "Nvidia reportedly halts AI chip shipments to China, Aprilia boss Massimo Rivola emerges as Ferrari's reported front-runner, and CD Projekt rules out another Cyberpunk 2077 expansion.",
+  "upcoming": [
+    {
+      "when": "Thu 17 Dec",
+      "what": "Steam Winter Sale starts (runs to 4 Jan), and Nioh 3's Bloody Insurrection DLC lands"
+    },
+    {
+      "when": "Fri 18 Dec, 00:36",
+      "what": "Ariane 6 due to launch EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
+    },
+    {
+      "when": "Sat 19 Dec, 08:53",
+      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Reuters, citing anonymous sources, says several chips are on hold even though current US export rules allow them, with December RTX Pro 5500 deliveries cancelled too. ByteDance, Alibaba and Tencent would feel it most. Nvidia hadn't commented.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "headline": "First Houston-assembled Mac minis start shipping",
+          "summary": "Apple's Texas-assembled machines, put together by Foxconn, are due to reach US customers next week.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
+        },
+        {
+          "headline": "Cloudflare signs $8.6 billion compute deal",
+          "summary": "The seven-year agreement is with an unnamed US AI company and is mostly for CPU capacity rather than GPUs. It's reported to be the first time Cloudflare has reserved hardware for a single customer.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+        },
+        {
+          "headline": "Motorola sets 6 January for its wide foldable",
+          "summary": "The phone will be unveiled around CES 2027.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Artemis III fuelling test could roll out on 28 December",
+          "summary": "NASA plans to take the core stage and twin boosters, minus upper stage and Orion, to Pad 39B for a tanking and countdown rehearsal. The crewed Earth-orbit mission, with ESA's Luca Parmitano as pilot, is due in 2027.",
+          "source": "Orbital Wire",
+          "url": "https://orbital-wire.com/launch-mission-tracking/nasa-artemis-iii-tanking-test-media-accreditation/"
+        },
+        {
+          "headline": "Tightest pair of giant black holes found in the early universe",
+          "summary": "NASA's Chandra observatory helped reveal two supermassive black holes just 570 light-years apart, seen when the universe was about 2 billion years old. A merger could still take another 2 billion.",
+          "source": "ScienceDaily / NASA Chandra",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+        },
+        {
+          "headline": "TRAPPIST-1's planets could fake signs of life",
+          "summary": "A new paper argues the famous seven-planet system may be prone to false-positive biosignatures, so any exciting detection there will need extra scrutiny.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, so look early",
+          "summary": "Met Éireann (issued 05:30) expects clear spells and scattered showers at first, with cloud building from the west overnight. Best bet is ~18:20 to 21:00, though one model has patchy cloud even then. Sunset is ~16:07, and the ~46% moon sets ~00:10. Look for Saturn in the south during the evening; Jupiter rises ~21:25 and Mars ~22:15. Lows of 2 to 7°C. I couldn't get an aurora forecast this morning.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/forecasts/national-forecast/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "No second Cyberpunk 2077 expansion planned",
+          "summary": "CD Projekt's CFO says the focus is on The Witcher 4, Cyberpunk 2 and the unannounced Hadar, despite The Witcher 3 getting Songs of the Past in 2027. Push Square reckons Cyberpunk 2 is probably 2030 or later.",
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/still-no-plans-for-second-cyberpunk-2077-expansion-despite-the-witcher-3s-revival"
+        },
+        {
+          "headline": "The Witcher 4 on Switch 2? Too early to say",
+          "summary": "CD Projekt Red isn't ready to discuss a possible port of the 2028 RPG.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23600-cd-projekt-red-says-it-s-too-early-to-talk-about-a-possible-switch-2-port-of-the-witcher-4"
+        },
+        {
+          "headline": "Tainted Grail: A King Foretold announced",
+          "summary": "The standalone game is due in spring 2027 on PS5, Xbox Series X|S and PC.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23601-tainted-grail-a-king-foretold-has-been-announced-for-a-spring-2027-launch"
+        },
+        {
+          "headline": "Until Dawn 2 listed at 30fps, even on PS5 Pro",
+          "summary": "The PlayStation Store listing points to a single graphics mode on both consoles.",
+          "source": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23595-until-dawn-2-will-run-at-only-30-fps-on-ps5-and-ps5-pro"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet day: Jaworski and Kapuscinska's double gold still leads",
+          "summary": "I found no major new results or announcements. The main follow-up is FloGrappling's look (in Portuguese) at Pawel Jaworski and Martyna Kapuscinska, who each won double gold at No-Gi Worlds.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16622295-mundial-no-gi-2026-pawel-jaworski-e-martyna-kapuscinska-reinam"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Usman Nurmagomedov teases news amid UFC and PFL talk",
+          "summary": "He hinted at an announcement on social media as speculation swirls over his next promotion. Nothing is confirmed.",
+          "source": "Yahoo Sports / Sherdog",
+          "url": "https://sports.yahoo.com/mma/articles/usman-nurmagomedov-teases-unspecified-news-194709826.html"
+        },
+        {
+          "headline": "No UFC this weekend: next up is Dallas on 16 January",
+          "summary": "The calendars I checked show no UFC card until Yair Rodriguez vs Steve Garcia, with Daniel Rodriguez vs Roberto Soldić also on the bill. Main card is 01:00 Sunday 17 January Irish time.",
+          "source": "Estilo MMA",
+          "url": "https://www.estilomma.com/en/blog/ufc-calendar-upcoming-events-times-and-fight-cards"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Massimo Rivola reported as favourite for Ferrari job",
+          "summary": "PlanetF1 says Aprilia's MotoGP boss, a former Ferrari sporting director, leads the race to replace Fred Vasseur. Ferrari has confirmed nothing, and CEO Benedetto Vigna remains in interim charge.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement"
+        },
+        {
+          "headline": "Hamilton and Leclerc pay tribute to Vasseur",
+          "summary": "Lewis Hamilton posted a warm farewell on Tuesday, crediting Vasseur with shaping his career. Charles Leclerc also paid tribute.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal"
+        },
+        {
+          "headline": "Boutsen VDS quits GT World Challenge Europe",
+          "summary": "The Porsche team is ending its programme to focus on other activities, including historic racing, after podiums at Brands Hatch, Zandvoort and Portimão in 2026.",
+          "source": "DailySportsCar",
+          "url": "https://dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html"
+        },
+        {
+          "headline": "GTWC Europe Bronze title changes hands after the season",
+          "summary": "Winward's Marvin Dienst and Rinat Salikhov are now full-season Bronze champions after a rules oversight had put Kessel's Dennis Marschall on top. Marschall and Dustin Blattner take the Endurance Bronze title.",
+          "source": "DailySportsCar",
+          "url": "https://dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html"
+        }
+      ]
+    }
+  ]
+}

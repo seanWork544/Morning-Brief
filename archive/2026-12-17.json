@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T06:17:17+00:00",
+  "headline": "Four US states sue to freeze high-risk AI, Ferrari keeps the door open to Christian Horner, and Squadron 42 finally gets a release date.",
+  "upcoming": [
+    {
+      "when": "Thu 17 Dec",
+      "what": "Steam Winter Sale starts (runs to 4 Jan), and Nioh 3's Bloody Insurrection DLC lands"
+    },
+    {
+      "when": "Fri 18 Dec, 00:36",
+      "what": "Ariane 6 due to launch EUMETSAT's MetOp-SG B1 weather satellite from Kourou"
+    },
+    {
+      "when": "Sat 19 Dec, 08:53",
+      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Thu 24 Dec",
+      "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Four US states sue to halt 'high-risk' AI models",
+          "summary": "Kentucky, New Hampshire, New Mexico and Rhode Island want development and release frozen until independent monitoring shows the models are safe. Defendants include OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese labs.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+        },
+        {
+          "headline": "Google to pay record $1 billion over kids and Gemini",
+          "summary": "The FTC says Google switched Gemini on by default for under-13s without properly telling parents or getting consent. The order also requires parental controls, a Gemini-free Search option and deletion of children's data.",
+          "source": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "headline": "OpenAI launches Skydive, a voice agent that drives your Mac",
+          "summary": "It's available to ChatGPT Plus subscribers and above, with the fastest setting kept for the $500 Pro tier.",
+          "source": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-launches-skydive-a-voice-agent-that-drives-your-mac"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Europe's next weather satellite launches tonight",
+          "summary": "Ariane 6 is due to lift off from French Guiana at 00:36 Irish time on Friday with MetOp-SG B1, bound for an orbit about 800 km up. It joins its sibling A1, launched in August 2025.",
+          "source": "Arianespace",
+          "url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
+        },
+        {
+          "headline": "Asteroids that spin too fast to exist",
+          "summary": "Rubin Observatory images revealed 66 asteroids spinning faster than the usual 2.2-hour limit. Two of them, roughly 2 km or more across, turn about every four to five minutes.",
+          "source": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+        },
+        {
+          "headline": "Could Martian microbes be breathing the thin air?",
+          "summary": "A preprint suggests life on Mars could live off atmospheric gases, which might explain why rovers haven't found it. It's a hypothesis, not a detection.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor, with a slim chance after 01:30",
+          "summary": "Met Éireann (issued 21:00 Wednesday) has rain reaching all areas through late afternoon and evening. Its earlier Ulster forecast has clear spells and showers following overnight, so any window is likely late; I couldn't get hourly cloud figures. Sunset is ~16:08, full darkness ~18:20, and the first-quarter moon (~56% lit) sets ~01:30. If it clears, Jupiter and Mars will be well up. Lows of 4 to 7°C. Aurora is unlikely (estimated Kp 2.6).",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/national-forecast.html"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Squadron 42 finally has a date: 30 June 2027",
+          "summary": "Star Citizen's single-player campaign is coming to PC via Steam and the RSI launcher, with full VR support on day one. The cast includes Mark Hamill, Gary Oldman, Gillian Anderson and Henry Cavill.",
+          "source": "Wccftech",
+          "url": "https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support/"
+        },
+        {
+          "headline": "The Witcher 4 passes 2 million wishlist additions",
+          "summary": "CD Projekt Red says it took five days from the store pages opening on 11 December, after the Game Awards trailer.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/178017-the-witcher-4-surpasses-2-million-wishlist-additions-in-five-days.html"
+        },
+        {
+          "headline": "Halo Studios boss Pierre Hintze is leaving",
+          "summary": "Meanwhile Bungie-era Halo veteran CJ Cowan is joining the team on a new Halo game. I could only see the headline reports, not the full story.",
+          "source": "Variety",
+          "url": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/"
+        },
+        {
+          "headline": "Into the Dead: Our Darkest Days hits 1.0 on 10 March",
+          "summary": "The side-scrolling zombie survival game leaves Early Access on PC and arrives on PS5, Xbox Series X|S and Switch 2 the same day.",
+          "source": "Worthplaying",
+          "url": "https://worthplaying.com/article/2026/12/16/news/151667-into-the-dead-our-darkest-days-gets-march-2027-release-date-across-all-platforms-trailer/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Pawel Jaworski is the new pound-for-pound number one",
+          "summary": "FloGrappling's updated rankings reward his double gold at No-Gi Worlds. Martyna Kapuscinska climbs to second in the women's list behind Helena Crevar. Otherwise it's a quiet day.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16628542-pawel-jaworski-new-1-p4p-grappler-after-no-gi-worlds-double-gold"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Dana White isn't sure Conor McGregor will fight again",
+          "summary": "White pointed to age and the serious injury behind what's likely to be another year out. The Dubliner tore his ACL 69 seconds into his comeback against Max Holloway.",
+          "source": "MMA Fighting / Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/dana-white-not-sold-conor-200112224.html"
+        },
+        {
+          "headline": "Reports say Usman Nurmagomedov has signed with the UFC",
+          "summary": "A 2027 debut is being talked up, but neither side has confirmed a deal and a PFL return isn't ruled out. His manager denied similar reports in November.",
+          "source": "AgentMMA",
+          "url": "https://agentmma.com/news/94141-reports-say-usman-nurmagomedov-has-signed-with-ufc-debut-expected-in-2027"
+        },
+        {
+          "headline": "Jourdain vs Font added to UFC 337",
+          "summary": "Charles Jourdain meets Rob Font on 20 February. The same round-up has Sean O'Malley expecting a Petr Yan rematch between March and May, and the UFC back in London on 20 March.",
+          "source": "MMA News",
+          "url": "https://www.mmanews.com/article/jake-paul-retirement-bet-cedric-doumbe-sean-omalley"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Ferrari won't rule out Christian Horner",
+          "summary": "CEO Benedetto Vigna refused to discuss names but wants a new team principal in place before the season, with leadership the key quality. Gazzetta reportedly has Massimo Rivola meeting chairman John Elkann on Sunday.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/ferrari-refuse-to-rule-out-christian-horner-as-new-team-principal"
+        },
+        {
+          "headline": "Ferrari's 2027 car is the SF-27, launching 17 February",
+          "summary": "Vigna confirmed the name at the Maranello Christmas lunch. The reveal comes a day before F1's season launch event in Milan.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name"
+        },
+        {
+          "headline": "FIA president open to a 12th F1 team",
+          "summary": "Mohammed Ben Sulayem says a Chinese entry would make the most commercial sense, provided it's the right choice for the sport.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/12th-f1-team-gets-support-from-fia-president-with-one-condition"
+        },
+        {
+          "headline": "Øgaard completes Selected Car Racing's Spa 24 Hours crew",
+          "summary": "Sebastian Øgaard becomes the team's fourth driver for the 24-27 June race. They won at Monza and Portimão in 2026 and missed the Gold Cup title by three points.",
+          "source": "DailySportsCar",
+          "url": "https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html"
+        }
+      ]
+    }
+  ]
+}

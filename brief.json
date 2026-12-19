@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "generated": "2026-12-18T06:17:50+00:00",
-  "headline": "Ireland's F2 champion Alex Dunne heads for IndyCar, TSMC commits $22.6 billion to a Texas chip plant, and Ariane 6 stays on the ground.",
+  "date": "2026-12-19",
+  "generated": "2026-12-19T06:15:56+00:00",
+  "headline": "Fight night in Lyon and Belfast, Ferrari loses a second senior figure in a week, and Rocket Lab now owns Iridium.",
   "upcoming": [
     {
       "when": "Sat 19 Dec, 08:53",
-      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral"
+      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral (time as listed yesterday)"
     },
     {
       "when": "Sat 19 Dec, 16:00",
@@ -33,22 +33,22 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "TSMC confirms a $22.6 billion chip plant in Texas",
-          "summary": "The advanced 2nm-class fab is planned for Brazos County and aimed at AI and high-performance computing chips. A state incentive filing points to a five-year build starting in 2027.",
-          "source": "eeNews Europe",
-          "url": "https://www.eenewseurope.com/en/tsmc-texas-fab-investment/"
-        },
-        {
-          "headline": "Google unveils Gemini Titanium, an AI built for cyber defence",
-          "summary": "It hunts for software weaknesses, writes fixes and simulates attacks, with access limited to vetted partners. Google says its Chrome team used it to find 140 previously unknown flaws; that's the company's own figure, via a news digest.",
+          "headline": "Anthropic publishes 270 AI-generated biology conjectures",
+          "summary": "Thousands of Claude agents worked through public DNA and protein data for two months, and human scientists picked the candidates from 2.3 million leads. They are proposals rather than proven findings, and grants are on offer to test them.",
           "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
         },
         {
-          "headline": "Apple reportedly signs $8.5 billion memory deal with Micron",
-          "summary": "The agreement covers memory chips made in the US. I only have this from a newsletter round-up, so treat the details as provisional.",
-          "source": "BitDigest",
-          "url": "https://bitdigest.substack.com/p/thursday-december-17-2026"
+          "headline": "OpenAI's GPT-6.3 Astra can reportedly guess phone PINs from video",
+          "summary": "In a small test it inferred some PINs by watching thumb movements, though other testing gave mixed results. I have this from a digest, not the original reports.",
+          "source": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        },
+        {
+          "headline": "Micron plans a $25 billion chip-packaging plant in New York",
+          "summary": "Its shares reportedly slipped about 5% after hours on the spending, following a big two-day rally in chip stocks. This comes from a news round-up, so treat the figures as provisional.",
+          "source": "The CODEW",
+          "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-18-2026.html"
         }
       ]
     },
@@ -56,22 +56,22 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Ariane 6 weather satellite launch scrubbed",
-          "summary": "Last night's attempt to launch MetOp-SG B1 from French Guiana was called off over a ground system issue. I couldn't find a confirmed new date.",
-          "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+          "headline": "Rocket Lab completes its takeover of Iridium",
+          "summary": "The deal brings a 66-satellite low-orbit network and its L-band spectrum under the launch company's roof. The Iridium name stays.",
+          "source": "KeepTrack",
+          "url": "https://keeptrack.space/space-brief/space-brief-2026-12-18"
         },
         {
-          "headline": "The most pristine galaxy ever measured",
-          "summary": "UMP-DLA-1, seen about 1.1 billion years after the Big Bang, has the lowest heavy-element content on record. It showed up only as a shadow against a brighter quasar behind it, and probably holds fewer than 10,000 stars.",
-          "source": "Sci.News",
-          "url": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
-        },
-        {
-          "headline": "Two giant black holes, just 570 light-years apart",
-          "summary": "Chandra and the VLT confirmed the pair, each around 10 million solar masses, as they were some 2 billion years after the Big Bang. It's the tightest such pair known from that era, and a merger could take another 2 billion years.",
+          "headline": "Dating the Milky Way's last great collision",
+          "summary": "Researchers used Gaia data and globular clusters to time the merger with Gaia-Sausage-Enceladus, a galaxy about a quarter of ours in size. It set off a burst of star formation lasting a few hundred million years, and Omega Centauri is probably the victim's surviving core.",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years"
+          "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
+        },
+        {
+          "headline": "Update: still no confirmed new date for Ariane 6",
+          "summary": "A tracker carried an unconfirmed slot for the early hours of this morning, but I found no sign of a launch or an official date for the MetOp-SG B1 weather satellite after Thursday night's scrub.",
+          "source": "KeepTrack",
+          "url": "https://keeptrack.space/space-brief/space-brief-2026-12-18"
         }
       ]
     },
@@ -79,10 +79,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: poor evening, mixed before dawn",
-          "summary": "Met Éireann (issued 05:00, national forecast) has a wet, windy start with heavy rain at times, clearing northeastwards overnight to clear spells and showers. Best window is roughly 03:00 to 06:30, after the ~68% lit moon sets at ~02:50; Jupiter and Mars will be high in the south. Sunset is ~16:08, full darkness ~18:20. Lows of 1 to 6°C with a few mist or fog patches. I had no hourly cloud or aurora figures this morning.",
+          "headline": "Tonight in Cavan: poor, with an outside chance before dawn",
+          "summary": "Met Éireann has heavy rain spreading east overnight in fresh to strong, gusty winds, then clear spells and scattered showers; lows 3 to 8°C. Best bet is about 04:20 to 06:30, once the ~77% lit moon has set, with Jupiter and Mars high in the south. Sunset is ~16:08, full darkness ~18:20. This is yesterday morning's Ulster forecast, the newest I could open, so check for an update; I had no aurora figures.",
           "source": "Met Éireann",
-          "url": "https://met.ie/forecasts/national-forecast?LW=Cavan"
+          "url": "https://www.met.ie/ulster-forecast.html"
         }
       ]
     },
@@ -90,22 +90,22 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Titan Quest II leaves Early Access on 19 January",
-          "summary": "Version 1.0 lands on PC, PS5 and Xbox Series X|S with the final story chapter, reworked masteries and an endgame system called Kaos Curses. Online co-op is included.",
-          "source": "RPGamer",
-          "url": "https://rpgamer.com/2026/12/titan-quest-ii-previews-1-0-release/"
+          "headline": "007 First Light is getting a sequel",
+          "summary": "IO Interactive confirmed it is in development with Amazon MGM Studios, with no release window yet. The first game has passed 5 million sales and is the studio's fastest seller.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-18-2026/"
         },
         {
-          "headline": "Update: the next mainline Halo is in new hands",
-          "summary": "Fuller details on yesterday's story: Activision's new Methodical Games is building it, with Bungie veteran CJ Cowan as narrative design director. Halo Studios now supports existing titles, with Damon Conn and Angela Hession reportedly replacing Pierre Hintze.",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company"
+          "headline": "Stars of Icarus launches on 18 February",
+          "summary": "Muse Games' crew-based spaceship dogfighter, a spiritual follow-up to Guns of Icarus, comes to PC via Steam with battles of up to 8v8 and a ranked mode.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/stars-of-icarus-release-date-announcement/"
         },
         {
-          "headline": "Borderlands 4: a minor weekly refresh",
-          "summary": "The 17 December update is mostly rotations: Genone is the Big Encore boss and Gone Are My Leggies the Wildcard Mission until 24 December. No balance changes were listed, though I couldn't check the official notes.",
-          "source": "The Based Otaku",
-          "url": "https://thebasedotaku.com/guides/borderlands-4-december-17-update-patch-notes/"
+          "headline": "Wardens of Avalon shows 13 minutes of gameplay",
+          "summary": "The new video for the dark Arthurian action RPG focuses on the Fiefdom, your base between expeditions. It's due on PC on 9 February.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-18-2026/"
         }
       ]
     },
@@ -113,10 +113,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Quiet day: CJI 3 is the one to pencil in",
-          "summary": "No significant new stories turned up. From FloGrappling's 30 November explainer: Craig Jones's event is planned for Miami in April 2027, with a single 16-athlete bracket, a grand prize of about $1 million and $50,000 per submission. No exact date or venue yet.",
+          "headline": "Quiet day on the mats",
+          "summary": "I found no new results or announcements from the past 48 hours. The latest item of note is still this week's No-Gi rankings update, where Martyna Kapuscinska jumped from outside the top 20 to No. 2 pound-for-pound behind Helena Crevar.",
           "source": "FloGrappling",
-          "url": "https://www.flograppling.com/articles/16485359-everything-we-know-about-cji-3-so-far"
+          "url": "https://www.flograppling.com/articles/16628542-pawel-jaworski-new-1-p4p-grappler-after-no-gi-worlds-double-gold"
         }
       ]
     },
@@ -124,16 +124,22 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "Drogheda's Ciarán Clarke fights at PFL Lyon tomorrow",
-          "summary": "He meets Gocha Shainidze on prelims starting at 16:00 Irish time. Taylor Lapilus and Mitch McKee contest the bantamweight title in the main event, and England's Fabian Edwards faces Ilian Bouafia on the main card.",
-          "source": "MiddleEasy",
-          "url": "https://middleeasy.com/pfl/pfl-lyon-full-card-14-fights-december19-2026/"
+          "headline": "PFL Lyon is on: Ciarán Clarke weighs in for tonight",
+          "summary": "Drogheda's Clarke came in at 134.2 lb against Gocha Shainidze's 135.4, with prelims from 16:00 Irish time. Taylor Lapilus and Mitch McKee both hit 135 for the bantamweight title fight.",
+          "source": "MMA Junkie / Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/pfl-lyon-weigh-results-lapilus-154534094.html"
         },
         {
-          "headline": "No UFC until 16 January",
-          "summary": "The 2027 schedule opens in Dallas with Yair Rodriguez vs Steve Garcia. Gabriel Bonfim vs Sean Brady follows on 23 January, then UFC 336 in Toronto on 30 January with Joshua Van vs Manel Kape.",
-          "source": "Paramount+",
-          "url": "https://www.paramountplus.com/sneak-peak/ufc-schedule-fights-events-2027/"
+          "headline": "UK fighters to watch in Lyon",
+          "summary": "England's Fabian Edwards (186 lb) meets Ilian Bouafia (185.5) on the main card from 20:00 Irish time. Jack Cartwright and Dean Garnett are on the prelims. It's the PFL's last event of 2026.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/PFL-Lyon-weighin-results-Bantamweight-title-fight-set-204064"
+        },
+        {
+          "headline": "Merab Dvalishvili pushes for a fourth Petr Yan fight",
+          "summary": "Yan leads their series 2-1. Nothing is booked, and the UFC itself is off until 16 January.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Petr-Yan-leads-Merab-Dvalishvili-21-as-Merab-pushes-for-a-fourth-fight-204059"
         }
       ]
     },
@@ -141,28 +147,22 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Irish F2 champion Alex Dunne is going to IndyCar",
-          "summary": "The 21-year-old joins Dale Coyne Racing for 2027 with Kingspan backing. His teammate is 18-year-old Indy NXT champion Nikita Johnson.",
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/16/f2-champion-dunne-confirmed-at-dcr-for-2027-indycar-season"
+          "headline": "Ferrari loses another senior figure",
+          "summary": "Head of track engineering Matteo Togninalli is leaving after about two decades, days after team principal Fred Vasseur resigned. Toto Wolff reckons Vasseur made the right call.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli"
         },
         {
-          "headline": "Vasseur breaks his silence on leaving Ferrari",
-          "summary": "In a LinkedIn farewell he cited personal reasons, thanked the tifosi and wished the team well. CEO Benedetto Vigna is running the team in the interim.",
-          "source": "GPblog / Yahoo Sports",
-          "url": "https://sports.yahoo.com/f1/articles/fred-vasseur-breaks-silence-following-145700694.html"
+          "headline": "Cadillac's F1 engine project gets a US home",
+          "summary": "GM opened a 238,000 sq ft power unit headquarters in Concord, North Carolina, with nine dynos. The target is its own F1 engine in 2030.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project"
         },
         {
-          "headline": "Verstappen in tears over Lambiase farewell video",
-          "summary": "A TV retrospective on their partnership got to him. The engineer is now on gardening leave and joins McLaren as chief racing officer on 1 July 2027.",
+          "headline": "Ex-F1 driver Adrian Sutil on trial for alleged fraud",
+          "summary": "The case in Stuttgart concerns an alleged hypercar scheme worth at least €48 million, and he could face up to six years in prison if convicted. On the GT and endurance side, I found nothing significant from the past two days.",
           "source": "RacingNews365",
-          "url": "https://racingnews365.com/max-verstappen-moved-to-tears-by-emotional-farewell-video"
-        },
-        {
-          "headline": "Williams boss: we got the 2026 car wrong",
-          "summary": "James Vowles called it his hardest year after Williams finished ninth with 16 points, blaming a flawed concept, late drawings and excess weight. On the GT and endurance side, I found nothing significant from the past two days.",
-          "source": "Motorsport Week",
-          "url": "https://motorsportweek.com/2026/12/17/james-vowles-hardest-year-f1-2026"
+          "url": "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case"
         }
       ]
     }

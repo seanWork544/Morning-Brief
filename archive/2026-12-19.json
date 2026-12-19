@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T06:15:56+00:00",
+  "headline": "Fight night in Lyon and Belfast, Ferrari loses a second senior figure in a week, and Rocket Lab now owns Iridium.",
+  "upcoming": [
+    {
+      "when": "Sat 19 Dec, 08:53",
+      "what": "Falcon 9 due to launch 24 Amazon Leo broadband satellites from Cape Canaveral (time as listed yesterday)"
+    },
+    {
+      "when": "Sat 19 Dec, 16:00",
+      "what": "PFL Lyon prelims with Drogheda's Ciarán Clarke; main card 20:00, Lapilus vs McKee for the bantamweight title"
+    },
+    {
+      "when": "Sat 19 Dec, ~22:30",
+      "what": "Boxing in Belfast: Anthony Cacace vs Nick Ball, WBA super-featherweight title (DAZN from 19:00)"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Thu 24 Dec",
+      "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Anthropic publishes 270 AI-generated biology conjectures",
+          "summary": "Thousands of Claude agents worked through public DNA and protein data for two months, and human scientists picked the candidates from 2.3 million leads. They are proposals rather than proven findings, and grants are on offer to test them.",
+          "source": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        },
+        {
+          "headline": "OpenAI's GPT-6.3 Astra can reportedly guess phone PINs from video",
+          "summary": "In a small test it inferred some PINs by watching thumb movements, though other testing gave mixed results. I have this from a digest, not the original reports.",
+          "source": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+        },
+        {
+          "headline": "Micron plans a $25 billion chip-packaging plant in New York",
+          "summary": "Its shares reportedly slipped about 5% after hours on the spending, following a big two-day rally in chip stocks. This comes from a news round-up, so treat the figures as provisional.",
+          "source": "The CODEW",
+          "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-18-2026.html"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Rocket Lab completes its takeover of Iridium",
+          "summary": "The deal brings a 66-satellite low-orbit network and its L-band spectrum under the launch company's roof. The Iridium name stays.",
+          "source": "KeepTrack",
+          "url": "https://keeptrack.space/space-brief/space-brief-2026-12-18"
+        },
+        {
+          "headline": "Dating the Milky Way's last great collision",
+          "summary": "Researchers used Gaia data and globular clusters to time the merger with Gaia-Sausage-Enceladus, a galaxy about a quarter of ours in size. It set off a burst of star formation lasting a few hundred million years, and Omega Centauri is probably the victim's surviving core.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
+        },
+        {
+          "headline": "Update: still no confirmed new date for Ariane 6",
+          "summary": "A tracker carried an unconfirmed slot for the early hours of this morning, but I found no sign of a launch or an official date for the MetOp-SG B1 weather satellite after Thursday night's scrub.",
+          "source": "KeepTrack",
+          "url": "https://keeptrack.space/space-brief/space-brief-2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor, with an outside chance before dawn",
+          "summary": "Met Éireann has heavy rain spreading east overnight in fresh to strong, gusty winds, then clear spells and scattered showers; lows 3 to 8°C. Best bet is about 04:20 to 06:30, once the ~77% lit moon has set, with Jupiter and Mars high in the south. Sunset is ~16:08, full darkness ~18:20. This is yesterday morning's Ulster forecast, the newest I could open, so check for an update; I had no aurora figures.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/ulster-forecast.html"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "007 First Light is getting a sequel",
+          "summary": "IO Interactive confirmed it is in development with Amazon MGM Studios, with no release window yet. The first game has passed 5 million sales and is the studio's fastest seller.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-18-2026/"
+        },
+        {
+          "headline": "Stars of Icarus launches on 18 February",
+          "summary": "Muse Games' crew-based spaceship dogfighter, a spiritual follow-up to Guns of Icarus, comes to PC via Steam with battles of up to 8v8 and a ranked mode.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/stars-of-icarus-release-date-announcement/"
+        },
+        {
+          "headline": "Wardens of Avalon shows 13 minutes of gameplay",
+          "summary": "The new video for the dark Arthurian action RPG focuses on the Fiefdom, your base between expeditions. It's due on PC on 9 February.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-18-2026/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet day on the mats",
+          "summary": "I found no new results or announcements from the past 48 hours. The latest item of note is still this week's No-Gi rankings update, where Martyna Kapuscinska jumped from outside the top 20 to No. 2 pound-for-pound behind Helena Crevar.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/articles/16628542-pawel-jaworski-new-1-p4p-grappler-after-no-gi-worlds-double-gold"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "PFL Lyon is on: Ciarán Clarke weighs in for tonight",
+          "summary": "Drogheda's Clarke came in at 134.2 lb against Gocha Shainidze's 135.4, with prelims from 16:00 Irish time. Taylor Lapilus and Mitch McKee both hit 135 for the bantamweight title fight.",
+          "source": "MMA Junkie / Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/pfl-lyon-weigh-results-lapilus-154534094.html"
+        },
+        {
+          "headline": "UK fighters to watch in Lyon",
+          "summary": "England's Fabian Edwards (186 lb) meets Ilian Bouafia (185.5) on the main card from 20:00 Irish time. Jack Cartwright and Dean Garnett are on the prelims. It's the PFL's last event of 2026.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/PFL-Lyon-weighin-results-Bantamweight-title-fight-set-204064"
+        },
+        {
+          "headline": "Merab Dvalishvili pushes for a fourth Petr Yan fight",
+          "summary": "Yan leads their series 2-1. Nothing is booked, and the UFC itself is off until 16 January.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Petr-Yan-leads-Merab-Dvalishvili-21-as-Merab-pushes-for-a-fourth-fight-204059"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Ferrari loses another senior figure",
+          "summary": "Head of track engineering Matteo Togninalli is leaving after about two decades, days after team principal Fred Vasseur resigned. Toto Wolff reckons Vasseur made the right call.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/ferrari-departure-statement-matteo-togninalli"
+        },
+        {
+          "headline": "Cadillac's F1 engine project gets a US home",
+          "summary": "GM opened a 238,000 sq ft power unit headquarters in Concord, North Carolina, with nine dynos. The target is its own F1 engine in 2030.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project"
+        },
+        {
+          "headline": "Ex-F1 driver Adrian Sutil on trial for alleged fraud",
+          "summary": "The case in Stuttgart concerns an alleged hypercar scheme worth at least €48 million, and he could face up to six years in prison if convicted. On the GT and endurance side, I found nothing significant from the past two days.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case"
+        }
+      ]
+    }
+  ]
+}

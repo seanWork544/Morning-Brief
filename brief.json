@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20T06:16:33+00:00",
-  "headline": "Cacace keeps his world title in Belfast, Clarke is stopped in Lyon, and Starship aims for a double catch, with launch at 21:00 tonight.",
+  "date": "2026-12-21",
+  "generated": "2026-12-21T06:22:00+00:00",
+  "headline": "Starship's double-catch attempt was scrubbed by a pad leak and tries again at 21:00 tonight, Ferrari's top job is still open, and Makhachev heads for RAF wrestling.",
   "upcoming": [
     {
-      "when": "Sun 20 Dec, 21:00",
-      "what": "Starship Flight 16 from Starbase, Texas: 75-minute window, backups 21 and 22 Dec"
+      "when": "Mon 21 Dec, 21:00",
+      "what": "Starship Flight 16 retry from Starbase, Texas (75-minute window; backup Tue 22 Dec, then stand-down until 4 Jan)"
     },
     {
       "when": "Tue 22 to Wed 23 Dec",
-      "what": "Ursid meteor shower peaks, under a nearly full moon"
+      "what": "Ursid meteor shower peaks, under a bright waxing moon"
     },
     {
       "when": "Wed 23 Dec, ~09:44",
-      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative, as listed yesterday)"
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
     },
     {
       "when": "Thu 24 Dec",
@@ -26,48 +26,25 @@
   ],
   "sections": [
     {
-      "title": "MMA",
-      "items": [
-        {
-          "headline": "Ciarán Clarke stopped in the third round in Lyon",
-          "summary": "The Drogheda man lost by TKO to the unbeaten Gocha Shainidze at 2:16 of round three, dropping to 10-2.",
-          "source": "Fightnews",
-          "url": "https://fightnews.com/complete-pfl-lyon-results/203035"
-        },
-        {
-          "headline": "Lapilus wins the PFL bantamweight title in 16 seconds",
-          "summary": "Taylor Lapilus dropped Mitch McKee with a kick and a left hand, then finished him on the ground for McKee's first pro loss. England's Fabian Edwards submitted Ilian Bouafia in round one, while Jack Cartwright and Dean Garnett both lost. Fightnews reports this was the last event under the PFL banner.",
-          "source": "Fightnews",
-          "url": "https://fightnews.com/complete-pfl-lyon-results/203035"
-        },
-        {
-          "headline": "Boxing: Anthony Cacace outpoints Nick Ball in Belfast",
-          "summary": "Cacace kept his WBA super-featherweight title by unanimous decision (116-112, 116-114, 115-113) and wants O'Shaquie Foster for all the belts in 2027. Lewis Crocker won by third-round KO on the undercard, and Tyrone McKenna retired after a points loss.",
-          "source": "Irish Times",
-          "url": "https://www.irishtimes.com/sport/boxing/2026/12/19/anthony-cacace-wins-unanimous-decision-over-nick-ball-to-retain-world-title-in-belfast/"
-        }
-      ]
-    },
-    {
       "title": "Tech",
       "items": [
         {
-          "headline": "EU fines TikTok a record €1.91 billion over addictive design",
-          "summary": "The penalty falls under the Digital Services Act, and reports say TikTok has also been ordered to end infinite scroll. It landed on Thursday; I'm relying on press coverage, as the Commission's own page wouldn't load.",
-          "source": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+          "headline": "Microsoft pulls its post-quantum crypto deadline forward to 2027",
+          "summary": "Microsoft now wants its post-quantum cryptography migration finished by the end of 2027, two years earlier than its previous 2029 target, according to CNBC's reporting.",
+          "source": "AI Weekly (via CNBC)",
+          "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027"
         },
         {
-          "headline": "US blacklists 47 entities over diverted AI chips",
-          "summary": "The Commerce Department acted on Friday, alleging that advanced chips and servers, including some linked to Megaspeed, were being redirected. Nvidia is separately reported to be demanding tougher customer checks from AI cloud providers. Both come from a news digest.",
-          "source": "WorldAttention",
-          "url": "https://worldattention.com/daily-briefing/2026-12-19"
+          "headline": "DeepMind's interpretability lead Neel Nanda leaves for METR",
+          "summary": "Nanda, who ran Google DeepMind's mechanistic interpretability team, has resigned to join the AI evaluation non-profit METR, Gizmodo reports.",
+          "source": "AI Weekly (via Gizmodo)",
+          "url": "https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl"
         },
         {
-          "headline": "Google and Meta reportedly release new AI models",
-          "summary": "Google's Gemini Helium is pitched at cheap, high-volume work, and Meta's Muse Glimmer 1.5 is an open 30B model meant to run on a single consumer graphics card. I have these from one digest, not the companies.",
-          "source": "WorldAttention",
-          "url": "https://worldattention.com/daily-briefing/2026-12-19"
+          "headline": "OpenAI says its models wrote a near-peak kernel for Etched chips in 28 hours",
+          "summary": "OpenAI claims its models produced an attention kernel for Etched hardware that hit 97% of theoretical peak in just over a day, part of a wider push on AI-driven research work.",
+          "source": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-models-hit-97-roofline-on-etched-kernel-in-28-hours"
         }
       ]
     },
@@ -75,28 +52,10 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Starship tries for a double catch tonight",
-          "summary": "Flight 16's window opens at 21:00 Irish time with 24 Starlink V3 satellites aboard. SpaceX wants to catch the booster about 6.5 minutes after launch, then the ship some 22.5 hours later if its systems check out.",
-          "source": "Teslarati",
-          "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
-        },
-        {
-          "headline": "Falcon 9 booster flies for the 30th time",
-          "summary": "It launched 24 Amazon Leo satellites from Cape Canaveral yesterday at 11:18 Irish time, after weather delays, and landed at sea. Amazon now has roughly 450 in orbit.",
-          "source": "Starlust",
-          "url": "https://starlust.org/watch-spacex-launches-24-more-amazon-leo-satellites-on-falcon-9s-30th-flight"
-        },
-        {
-          "headline": "Update: Ariane 6 was due to fly overnight, result unknown",
-          "summary": "Arianespace reset the MetOp-SG B1 weather satellite launch for 00:36 Irish time this morning. I couldn't find confirmation that it flew.",
-          "source": "Arianespace",
-          "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
-        },
-        {
-          "headline": "Starliner's return is set for 19 January, without a crew",
-          "summary": "NASA and Boeing are targeting an uncrewed cargo run to the space station on an Atlas V. The flight was originally meant to carry astronauts.",
-          "source": "Starlust",
-          "url": "https://starlust.org/nasa-boeing-to-launch-starliners-comeback-mission-to-iss-on-january-19/"
+          "headline": "Starship Flight 16 scrubbed about 20 minutes before liftoff",
+          "summary": "A significant leak in the ground-side propellant loading system halted Sunday's count; the rocket itself wasn't at fault. SpaceX retries tonight at 21:00 Irish time for the booster-and-ship double catch, with Tuesday as backup before a break until 4 January.",
+          "source": "ShiftDelete",
+          "url": "https://shiftdelete.net/en/starship-flight-16-scrub-ground-propellant-leak-new-launch-date"
         }
       ]
     },
@@ -104,10 +63,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: mixed, so go early",
-          "summary": "Met Éireann expects a mainly dry start with some clear spells and light winds, before cloud and rain spread from the west. Best window is about 18:30 to 21:00, with Saturn well up in the south, though an ~85% lit moon will wash out faint objects until it sets around 05:50. Sunset is ~16:09, full darkness ~18:20. A minor (G1) geomagnetic storm watch gives a slim aurora chance low in the north. The forecast was issued yesterday morning, so check for an update.",
-          "source": "Met Éireann",
-          "url": "https://www.met.ie/forecasts/national-forecast/"
+          "headline": "Tonight in Cavan: mixed, with clear spells between showers",
+          "summary": "Forecasts point to clear spells and scattered showers tonight with lows of about 2-5°C, so expect gaps rather than a clean sky. Dark from roughly 18:00 (sunset about 16:05), but a bright waxing gibbous moon washes out faint stuff; aim for the Moon itself, Jupiter rising in the east during the evening, and an early look for Ursid meteors ahead of tomorrow's peak.",
+          "source": "irishweather.ie (Met Éireann data)",
+          "url": "https://irishweather.ie/"
         }
       ]
     },
@@ -115,16 +74,22 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Fortnite Winterfest makes Post Malone a boss fight",
-          "summary": "Update 44.10 is live, with 14 daily presents and the event running until 8 January. Infinite Royale's shield bonus has been halved.",
-          "source": "VideoGamer",
-          "url": "https://www.videogamer.com/news/fortnite-winterfest-2026-update-44-10-post-malone-boss/"
+          "headline": "Witcher 4 director says the trailer hides clues about Ciri's Lynx school",
+          "summary": "Sebastian Kalemba told PC Gamer that details like where Ciri wears her medallion are deliberate hints, ones you'd need many rewatches to spot.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
         },
         {
-          "headline": "Nine indie games reach Xbox in Christmas week",
-          "summary": "They arrive from 21 December, including Warhounds on the 23rd and Die in the Dungeon on the 24th. None are on Game Pass at launch. Otherwise it's quiet, with nothing new found on your watchlist.",
-          "source": "GameGPU",
-          "url": "https://en.gamegpu.com/news/igry/microsoft-zavershit-2026-god-podborkoj-iz-9-igr-na-xbox"
+          "headline": "BioShock remake is set for 2028, without Ken Levine at the helm",
+          "summary": "Levine says he isn't meaningfully involved with the remake but is looking forward to playing it.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+        },
+        {
+          "headline": "Helldivers 2 to fix stratagem bouncing and hellpod steering in February",
+          "summary": "Arrowhead says two of the game's most-complained-about systems get reworked early next year.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
         }
       ]
     },
@@ -132,10 +97,27 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Another quiet day, but awards voting is open",
-          "summary": "I found no new results from the past 48 hours. FloGrappling has posted the dates, categories and voting details for its 2026 awards.",
-          "source": "FloGrappling",
-          "url": "https://www.flograppling.com/articles/16646749-2026-flograppling-awards-dates-categories-how-to-vote"
+          "headline": "Islam Makhachev signs with Real American Freestyle",
+          "summary": "RAF announced the former UFC champion is coming to its freestyle wrestling league, despite him previously turning down outside events over injury risk. No opponent or date yet. Otherwise a quiet stretch in grappling before Christmas.",
+          "source": "BJJ Eastern Europe",
+          "url": "https://www.bjjee.com/bjj-news/islam-makhachev-signs-with-raf-after-saying-he-had-no-interest-in-outside-events"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Mokaev alleges Albazi pulled a gun on him",
+          "summary": "The UK-based flyweight Muhammad Mokaev made the claim publicly; Amir Albazi answered with 'no comment'.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/12/20/muhammad-mokaev-amir-albazi-pulled-gun/"
+        },
+        {
+          "headline": "Michal Oleksiejczuk joins his brother on the UFC Cleveland card",
+          "summary": "He'll face veteran Vicente Luque on the same event as his brother.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/"
         }
       ]
     },
@@ -143,22 +125,10 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Christian Horner reportedly in the frame at Ferrari",
-          "summary": "Reports say the Scuderia will consider him to replace Fred Vasseur, with his demands for control seen as the sticking point. Interim boss Benedetto Vigna won't discuss names.",
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/19/christian-horner-under-consideration-ferrari-team-principal-reports/"
-        },
-        {
-          "headline": "Aprilia's Massimo Rivola may be the likelier pick",
-          "summary": "Italian reports claim the MotoGP boss already has a formal offer, though a deal is far from done. Vigna says the answer will come by the start of the season.",
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/"
-        },
-        {
-          "headline": "Ferrari could split the top job",
-          "summary": "A RacingNews365 analysis points to rumours of Rivola as team principal with endurance chief Antonello Coletta as technical team advisor, and rates Horner unlikely. I found no significant GT or endurance news from the past two days.",
-          "source": "RacingNews365",
-          "url": "https://racingnews365.com/ferrari-poised-to-implement-shock-leadership-shake-up-after-double-exit"
+          "headline": "Ferrari's team principal search drags on as Rivola hesitates",
+          "summary": "Aprilia's Massimo Rivola reportedly remains first choice but hasn't accepted, wanting guarantees of real authority, which keeps Christian Horner in the frame. Italian reports say the decision could slip into January.",
+          "source": "PaddockNews24",
+          "url": "https://www.paddocknews24.com/en/news-f1/ferrari-team-principal-search-horner-returns-to-the-picture-as-rivola-hesitates"
         }
       ]
     }

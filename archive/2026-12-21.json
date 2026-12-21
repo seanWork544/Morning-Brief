@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T06:22:00+00:00",
+  "headline": "Starship's double-catch attempt was scrubbed by a pad leak and tries again at 21:00 tonight, Ferrari's top job is still open, and Makhachev heads for RAF wrestling.",
+  "upcoming": [
+    {
+      "when": "Mon 21 Dec, 21:00",
+      "what": "Starship Flight 16 retry from Starbase, Texas (75-minute window; backup Tue 22 Dec, then stand-down until 4 Jan)"
+    },
+    {
+      "when": "Tue 22 to Wed 23 Dec",
+      "what": "Ursid meteor shower peaks, under a bright waxing moon"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Thu 24 Dec",
+      "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Microsoft pulls its post-quantum crypto deadline forward to 2027",
+          "summary": "Microsoft now wants its post-quantum cryptography migration finished by the end of 2027, two years earlier than its previous 2029 target, according to CNBC's reporting.",
+          "source": "AI Weekly (via CNBC)",
+          "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027"
+        },
+        {
+          "headline": "DeepMind's interpretability lead Neel Nanda leaves for METR",
+          "summary": "Nanda, who ran Google DeepMind's mechanistic interpretability team, has resigned to join the AI evaluation non-profit METR, Gizmodo reports.",
+          "source": "AI Weekly (via Gizmodo)",
+          "url": "https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl"
+        },
+        {
+          "headline": "OpenAI says its models wrote a near-peak kernel for Etched chips in 28 hours",
+          "summary": "OpenAI claims its models produced an attention kernel for Etched hardware that hit 97% of theoretical peak in just over a day, part of a wider push on AI-driven research work.",
+          "source": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-models-hit-97-roofline-on-etched-kernel-in-28-hours"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship Flight 16 scrubbed about 20 minutes before liftoff",
+          "summary": "A significant leak in the ground-side propellant loading system halted Sunday's count; the rocket itself wasn't at fault. SpaceX retries tonight at 21:00 Irish time for the booster-and-ship double catch, with Tuesday as backup before a break until 4 January.",
+          "source": "ShiftDelete",
+          "url": "https://shiftdelete.net/en/starship-flight-16-scrub-ground-propellant-leak-new-launch-date"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, with clear spells between showers",
+          "summary": "Forecasts point to clear spells and scattered showers tonight with lows of about 2-5°C, so expect gaps rather than a clean sky. Dark from roughly 18:00 (sunset about 16:05), but a bright waxing gibbous moon washes out faint stuff; aim for the Moon itself, Jupiter rising in the east during the evening, and an early look for Ursid meteors ahead of tomorrow's peak.",
+          "source": "irishweather.ie (Met Éireann data)",
+          "url": "https://irishweather.ie/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Witcher 4 director says the trailer hides clues about Ciri's Lynx school",
+          "summary": "Sebastian Kalemba told PC Gamer that details like where Ciri wears her medallion are deliberate hints, ones you'd need many rewatches to spot.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+        },
+        {
+          "headline": "BioShock remake is set for 2028, without Ken Levine at the helm",
+          "summary": "Levine says he isn't meaningfully involved with the remake but is looking forward to playing it.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+        },
+        {
+          "headline": "Helldivers 2 to fix stratagem bouncing and hellpod steering in February",
+          "summary": "Arrowhead says two of the game's most-complained-about systems get reworked early next year.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Islam Makhachev signs with Real American Freestyle",
+          "summary": "RAF announced the former UFC champion is coming to its freestyle wrestling league, despite him previously turning down outside events over injury risk. No opponent or date yet. Otherwise a quiet stretch in grappling before Christmas.",
+          "source": "BJJ Eastern Europe",
+          "url": "https://www.bjjee.com/bjj-news/islam-makhachev-signs-with-raf-after-saying-he-had-no-interest-in-outside-events"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Mokaev alleges Albazi pulled a gun on him",
+          "summary": "The UK-based flyweight Muhammad Mokaev made the claim publicly; Amir Albazi answered with 'no comment'.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/12/20/muhammad-mokaev-amir-albazi-pulled-gun/"
+        },
+        {
+          "headline": "Michal Oleksiejczuk joins his brother on the UFC Cleveland card",
+          "summary": "He'll face veteran Vicente Luque on the same event as his brother.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Ferrari's team principal search drags on as Rivola hesitates",
+          "summary": "Aprilia's Massimo Rivola reportedly remains first choice but hasn't accepted, wanting guarantees of real authority, which keeps Christian Horner in the frame. Italian reports say the decision could slip into January.",
+          "source": "PaddockNews24",
+          "url": "https://www.paddocknews24.com/en/news-f1/ferrari-team-principal-search-horner-returns-to-the-picture-as-rivola-hesitates"
+        }
+      ]
+    }
+  ]
+}

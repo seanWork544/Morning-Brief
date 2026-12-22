@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T06:15:31+00:00",
+  "headline": "Starship finally flew and the tower caught its booster, with a ship catch attempt due tonight; the US House cracked down on AI chip exports, and Ferrari's interim boss has started reshuffling.",
+  "upcoming": [
+    {
+      "when": "Tue 22 Dec, ~19:45",
+      "what": "Starship Flight 16: Ship 43 tower catch attempt at Starbase (approx., ~22.5 h after launch, only if the ship is healthy)"
+    },
+    {
+      "when": "Tue 22 to Wed 23 Dec",
+      "what": "Ursid meteor shower peaks, washed out somewhat by a bright waxing moon"
+    },
+    {
+      "when": "Wed 23 Dec, ~09:44",
+      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
+    },
+    {
+      "when": "Thu 24 Dec",
+      "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
+    },
+    {
+      "when": "Fri 25 Dec",
+      "what": "Borderlands 4 daily SHiFT code run ends on Mercenary Day"
+    },
+    {
+      "when": "Mon 28 Dec (earliest)",
+      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "US House passes chip export bill 331-0",
+          "summary": "The Export Controls Modernization Act, aimed at keeping Nvidia's top B200/B300-class chips out of Chinese AI labs, cleared the House unanimously on Monday and now heads to the Senate.",
+          "source": "Reuters (via ByteBrief)",
+          "url": "https://reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21"
+        },
+        {
+          "headline": "Anthropic ships Claude Sonnet 5.6 and Opus 5.6",
+          "summary": "The new models add a 3D build feature that can export CAD files, and Anthropic is doubling usage limits over the holidays until 3 January.",
+          "source": "TechCrunch (via ByteBrief)",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
+        },
+        {
+          "headline": "FTC sues Roblox over child-safety claims",
+          "summary": "The US regulator alleges Roblox misled parents about how safe the platform is for children; Pennsylvania and Utah have joined the case.",
+          "source": "Reuters (via ByteBrief)",
+          "url": "https://reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21"
+        },
+        {
+          "headline": "OpenAI opens 'Voyager' programme to AMD and Epic",
+          "summary": "Selected companies and researchers, including AMD and Epic Games, get early access to an OpenAI model called GPT-Ada.",
+          "source": "CNBC (via ByteBrief)",
+          "url": "https://cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship Flight 16 flies, and Mechazilla catches the booster",
+          "summary": "After Sunday's pad leak, Starship lifted off around 21:14 Irish time on Monday. Booster 23 became the first V3 Super Heavy caught by the tower, and Ship 43 reached orbit to deploy 24 Starlink V3 satellites.",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+        },
+        {
+          "headline": "Ship catch is the second half of the double, due this evening",
+          "summary": "If Ship 43 checks out healthy, SpaceX will bring it back for a tower catch about 22.5 hours after launch, roughly 19:45 Irish time tonight. A success would be the first booster-and-ship double catch.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, check the sky before heading out",
+          "summary": "Couldn't get a fresh Met Éireann reading this morning; the week's outlook is unsettled with showers and some clear spells. Darkness from about 17:00; the moon is a bright waxing gibbous near full (24 Dec), so the peaking Ursids will be thin, best after moonset in the small hours if it clears.",
+          "source": "Irish Farmers Journal (Met Éireann outlook)",
+          "url": "https://www.farmersjournal.ie/news/news/ireland-weather-no-sign-of-a-white-christmas-in-met-ireanns-early-forecast-943633"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Witcher 3 Remastered and Witcher 4 pick up PlayStation Blog awards",
+          "summary": "The Witcher 3 remaster won Best Rerelease in the PS Blog Game of the Year 2026 awards, while The Witcher 4 took Most Anticipated Game of 2027 and Beyond. GTA VI swept nine Platinum awards.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
+        },
+        {
+          "headline": "Borderlands 4: daily SHiFT codes until Christmas, then Gearbox goes quiet",
+          "summary": "Gearbox is posting daily cosmetic and Golden Key codes up to Mercenary Day on 25 December, and says the team is off until 2027, so don't expect patches before then.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
+        },
+        {
+          "headline": "Zelda movie Direct today, plus a 007 First Light sequel",
+          "summary": "Nintendo's live-action Zelda film Direct airs today at 14:00 Irish time (film only, no game news), and IO Interactive has confirmed a 007 First Light follow-up after the first passed 5 million sales.",
+          "source": "PlayDay.One",
+          "url": "https://playday.one/2026/12/20/weekly-roundup-december-14-20"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet week on the mats",
+          "summary": "No major grappling results or signings in the last 48 hours as the holiday lull sets in. Makhachev's move to Real American Freestyle (yesterday's brief) remains the big crossover story.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC confirms London return on 20 March 2027",
+          "summary": "A Fight Night is booked for The O2 with no bouts announced yet; Lerone Murphy and Lone'er Kavanagh are among the names floated to headline.",
+          "source": "Last Word on Sports (Yahoo)",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-announces-major-uk-return-064209491.html"
+        },
+        {
+          "headline": "Dana White hints at Paddy Pimblett's 2027 plans",
+          "summary": "White has teased what's next for the Liverpool lightweight after his title fight with Justin Gaethje, while Pimblett keeps trading barbs with Topuria.",
+          "source": "Heavy",
+          "url": "https://heavy.com/sports/ufc/dana-white-whats-next-paddy-pimblett/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Vigna starts reshaping Ferrari as head of track engineering exits",
+          "summary": "Interim team boss and CEO Benedetto Vigna has overseen the departure of Matteo Togninalli, head of track engineering since 2015, with more changes expected while the permanent team principal search continues.",
+          "source": "Roundtable Sports (Yahoo)",
+          "url": "https://sports.yahoo.com/f1/articles/ferrari-f1-news-team-principal-143229050.html"
+        },
+        {
+          "headline": "Ferrari's CEO says the team doesn't need a 'big name'",
+          "summary": "Vigna has played down a marquee hire for the top job, with Aprilia's Massimo Rivola still the name most linked and Christian Horner reportedly off the list.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+        }
+      ]
+    }
+  ]
+}

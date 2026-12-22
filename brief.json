@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21",
-  "generated": "2026-12-21T06:22:00+00:00",
-  "headline": "Starship's double-catch attempt was scrubbed by a pad leak and tries again at 21:00 tonight, Ferrari's top job is still open, and Makhachev heads for RAF wrestling.",
+  "date": "2026-12-22",
+  "generated": "2026-12-22T06:15:31+00:00",
+  "headline": "Starship finally flew and the tower caught its booster, with a ship catch attempt due tonight; the US House cracked down on AI chip exports, and Ferrari's interim boss has started reshuffling.",
   "upcoming": [
     {
-      "when": "Mon 21 Dec, 21:00",
-      "what": "Starship Flight 16 retry from Starbase, Texas (75-minute window; backup Tue 22 Dec, then stand-down until 4 Jan)"
+      "when": "Tue 22 Dec, ~19:45",
+      "what": "Starship Flight 16: Ship 43 tower catch attempt at Starbase (approx., ~22.5 h after launch, only if the ship is healthy)"
     },
     {
       "when": "Tue 22 to Wed 23 Dec",
-      "what": "Ursid meteor shower peaks, under a bright waxing moon"
+      "what": "Ursid meteor shower peaks, washed out somewhat by a bright waxing moon"
     },
     {
       "when": "Wed 23 Dec, ~09:44",
@@ -18,6 +18,10 @@
     {
       "when": "Thu 24 Dec",
       "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
+    },
+    {
+      "when": "Fri 25 Dec",
+      "what": "Borderlands 4 daily SHiFT code run ends on Mercenary Day"
     },
     {
       "when": "Mon 28 Dec (earliest)",
@@ -29,22 +33,28 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "Microsoft pulls its post-quantum crypto deadline forward to 2027",
-          "summary": "Microsoft now wants its post-quantum cryptography migration finished by the end of 2027, two years earlier than its previous 2029 target, according to CNBC's reporting.",
-          "source": "AI Weekly (via CNBC)",
-          "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027"
+          "headline": "US House passes chip export bill 331-0",
+          "summary": "The Export Controls Modernization Act, aimed at keeping Nvidia's top B200/B300-class chips out of Chinese AI labs, cleared the House unanimously on Monday and now heads to the Senate.",
+          "source": "Reuters (via ByteBrief)",
+          "url": "https://reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21"
         },
         {
-          "headline": "DeepMind's interpretability lead Neel Nanda leaves for METR",
-          "summary": "Nanda, who ran Google DeepMind's mechanistic interpretability team, has resigned to join the AI evaluation non-profit METR, Gizmodo reports.",
-          "source": "AI Weekly (via Gizmodo)",
-          "url": "https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl"
+          "headline": "Anthropic ships Claude Sonnet 5.6 and Opus 5.6",
+          "summary": "The new models add a 3D build feature that can export CAD files, and Anthropic is doubling usage limits over the holidays until 3 January.",
+          "source": "TechCrunch (via ByteBrief)",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
         },
         {
-          "headline": "OpenAI says its models wrote a near-peak kernel for Etched chips in 28 hours",
-          "summary": "OpenAI claims its models produced an attention kernel for Etched hardware that hit 97% of theoretical peak in just over a day, part of a wider push on AI-driven research work.",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/alerts/openai-models-hit-97-roofline-on-etched-kernel-in-28-hours"
+          "headline": "FTC sues Roblox over child-safety claims",
+          "summary": "The US regulator alleges Roblox misled parents about how safe the platform is for children; Pennsylvania and Utah have joined the case.",
+          "source": "Reuters (via ByteBrief)",
+          "url": "https://reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21"
+        },
+        {
+          "headline": "OpenAI opens 'Voyager' programme to AMD and Epic",
+          "summary": "Selected companies and researchers, including AMD and Epic Games, get early access to an OpenAI model called GPT-Ada.",
+          "source": "CNBC (via ByteBrief)",
+          "url": "https://cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
         }
       ]
     },
@@ -52,10 +62,16 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Starship Flight 16 scrubbed about 20 minutes before liftoff",
-          "summary": "A significant leak in the ground-side propellant loading system halted Sunday's count; the rocket itself wasn't at fault. SpaceX retries tonight at 21:00 Irish time for the booster-and-ship double catch, with Tuesday as backup before a break until 4 January.",
-          "source": "ShiftDelete",
-          "url": "https://shiftdelete.net/en/starship-flight-16-scrub-ground-propellant-leak-new-launch-date"
+          "headline": "Starship Flight 16 flies, and Mechazilla catches the booster",
+          "summary": "After Sunday's pad leak, Starship lifted off around 21:14 Irish time on Monday. Booster 23 became the first V3 Super Heavy caught by the tower, and Ship 43 reached orbit to deploy 24 Starlink V3 satellites.",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+        },
+        {
+          "headline": "Ship catch is the second half of the double, due this evening",
+          "summary": "If Ship 43 checks out healthy, SpaceX will bring it back for a tower catch about 22.5 hours after launch, roughly 19:45 Irish time tonight. A success would be the first booster-and-ship double catch.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
         }
       ]
     },
@@ -63,10 +79,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: mixed, with clear spells between showers",
-          "summary": "Forecasts point to clear spells and scattered showers tonight with lows of about 2-5°C, so expect gaps rather than a clean sky. Dark from roughly 18:00 (sunset about 16:05), but a bright waxing gibbous moon washes out faint stuff; aim for the Moon itself, Jupiter rising in the east during the evening, and an early look for Ursid meteors ahead of tomorrow's peak.",
-          "source": "irishweather.ie (Met Éireann data)",
-          "url": "https://irishweather.ie/"
+          "headline": "Tonight in Cavan: mixed, check the sky before heading out",
+          "summary": "Couldn't get a fresh Met Éireann reading this morning; the week's outlook is unsettled with showers and some clear spells. Darkness from about 17:00; the moon is a bright waxing gibbous near full (24 Dec), so the peaking Ursids will be thin, best after moonset in the small hours if it clears.",
+          "source": "Irish Farmers Journal (Met Éireann outlook)",
+          "url": "https://www.farmersjournal.ie/news/news/ireland-weather-no-sign-of-a-white-christmas-in-met-ireanns-early-forecast-943633"
         }
       ]
     },
@@ -74,22 +90,22 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Witcher 4 director says the trailer hides clues about Ciri's Lynx school",
-          "summary": "Sebastian Kalemba told PC Gamer that details like where Ciri wears her medallion are deliberate hints, ones you'd need many rewatches to spot.",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+          "headline": "Witcher 3 Remastered and Witcher 4 pick up PlayStation Blog awards",
+          "summary": "The Witcher 3 remaster won Best Rerelease in the PS Blog Game of the Year 2026 awards, while The Witcher 4 took Most Anticipated Game of 2027 and Beyond. GTA VI swept nine Platinum awards.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
         },
         {
-          "headline": "BioShock remake is set for 2028, without Ken Levine at the helm",
-          "summary": "Levine says he isn't meaningfully involved with the remake but is looking forward to playing it.",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+          "headline": "Borderlands 4: daily SHiFT codes until Christmas, then Gearbox goes quiet",
+          "summary": "Gearbox is posting daily cosmetic and Golden Key codes up to Mercenary Day on 25 December, and says the team is off until 2027, so don't expect patches before then.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
         },
         {
-          "headline": "Helldivers 2 to fix stratagem bouncing and hellpod steering in February",
-          "summary": "Arrowhead says two of the game's most-complained-about systems get reworked early next year.",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+          "headline": "Zelda movie Direct today, plus a 007 First Light sequel",
+          "summary": "Nintendo's live-action Zelda film Direct airs today at 14:00 Irish time (film only, no game news), and IO Interactive has confirmed a 007 First Light follow-up after the first passed 5 million sales.",
+          "source": "PlayDay.One",
+          "url": "https://playday.one/2026/12/20/weekly-roundup-december-14-20"
         }
       ]
     },
@@ -97,10 +113,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Islam Makhachev signs with Real American Freestyle",
-          "summary": "RAF announced the former UFC champion is coming to its freestyle wrestling league, despite him previously turning down outside events over injury risk. No opponent or date yet. Otherwise a quiet stretch in grappling before Christmas.",
-          "source": "BJJ Eastern Europe",
-          "url": "https://www.bjjee.com/bjj-news/islam-makhachev-signs-with-raf-after-saying-he-had-no-interest-in-outside-events"
+          "headline": "Quiet week on the mats",
+          "summary": "No major grappling results or signings in the last 48 hours as the holiday lull sets in. Makhachev's move to Real American Freestyle (yesterday's brief) remains the big crossover story.",
+          "source": "FloGrappling",
+          "url": "https://www.flograppling.com/"
         }
       ]
     },
@@ -108,16 +124,16 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "Mokaev alleges Albazi pulled a gun on him",
-          "summary": "The UK-based flyweight Muhammad Mokaev made the claim publicly; Amir Albazi answered with 'no comment'.",
-          "source": "Cageside Press",
-          "url": "https://cagesidepress.com/2026/12/20/muhammad-mokaev-amir-albazi-pulled-gun/"
+          "headline": "UFC confirms London return on 20 March 2027",
+          "summary": "A Fight Night is booked for The O2 with no bouts announced yet; Lerone Murphy and Lone'er Kavanagh are among the names floated to headline.",
+          "source": "Last Word on Sports (Yahoo)",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-announces-major-uk-return-064209491.html"
         },
         {
-          "headline": "Michal Oleksiejczuk joins his brother on the UFC Cleveland card",
-          "summary": "He'll face veteran Vicente Luque on the same event as his brother.",
-          "source": "Cageside Press",
-          "url": "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/"
+          "headline": "Dana White hints at Paddy Pimblett's 2027 plans",
+          "summary": "White has teased what's next for the Liverpool lightweight after his title fight with Justin Gaethje, while Pimblett keeps trading barbs with Topuria.",
+          "source": "Heavy",
+          "url": "https://heavy.com/sports/ufc/dana-white-whats-next-paddy-pimblett/"
         }
       ]
     },
@@ -125,10 +141,16 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Ferrari's team principal search drags on as Rivola hesitates",
-          "summary": "Aprilia's Massimo Rivola reportedly remains first choice but hasn't accepted, wanting guarantees of real authority, which keeps Christian Horner in the frame. Italian reports say the decision could slip into January.",
-          "source": "PaddockNews24",
-          "url": "https://www.paddocknews24.com/en/news-f1/ferrari-team-principal-search-horner-returns-to-the-picture-as-rivola-hesitates"
+          "headline": "Vigna starts reshaping Ferrari as head of track engineering exits",
+          "summary": "Interim team boss and CEO Benedetto Vigna has overseen the departure of Matteo Togninalli, head of track engineering since 2015, with more changes expected while the permanent team principal search continues.",
+          "source": "Roundtable Sports (Yahoo)",
+          "url": "https://sports.yahoo.com/f1/articles/ferrari-f1-news-team-principal-143229050.html"
+        },
+        {
+          "headline": "Ferrari's CEO says the team doesn't need a 'big name'",
+          "summary": "Vigna has played down a marquee hire for the top job, with Aprilia's Massimo Rivola still the name most linked and Christian Horner reportedly off the list.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
         }
       ]
     }

@@ -1,60 +1,42 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22T06:15:31+00:00",
-  "headline": "Starship finally flew and the tower caught its booster, with a ship catch attempt due tonight; the US House cracked down on AI chip exports, and Ferrari's interim boss has started reshuffling.",
+  "date": "2026-12-23",
+  "generated": "2026-12-23T06:10:18+00:00",
+  "headline": "SpaceX caught the Starship upper stage for the first full-rocket recovery, the Witcher 4 director confirmed your Witcher 3 endings will carry over, and Alonso hinted 2027 could be his last F1 season.",
   "upcoming": [
-    {
-      "when": "Tue 22 Dec, ~19:45",
-      "what": "Starship Flight 16: Ship 43 tower catch attempt at Starbase (approx., ~22.5 h after launch, only if the ship is healthy)"
-    },
-    {
-      "when": "Tue 22 to Wed 23 Dec",
-      "what": "Ursid meteor shower peaks, washed out somewhat by a bright waxing moon"
-    },
-    {
-      "when": "Wed 23 Dec, ~09:44",
-      "what": "Vega-C due to launch six IRIDE Earth-observation satellites from Kourou (time tentative)"
-    },
-    {
-      "when": "Thu 24 Dec",
-      "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"
-    },
-    {
-      "when": "Fri 25 Dec",
-      "what": "Borderlands 4 daily SHiFT code run ends on Mercenary Day"
-    },
-    {
-      "when": "Mon 28 Dec (earliest)",
-      "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"
-    }
+    {"when": "Thu 24 Dec", "what": "Full moon: bright skies all night, so faint-object stargazing is off this week"},
+    {"when": "Thu 24 Dec", "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"},
+    {"when": "Sat 26 Dec (NET, unconfirmed)", "what": "Vega-C launch with six IRIDE radar satellites from Kourou; it may slip again behind Ariane 6/Metop-SG B1"},
+    {"when": "Mon 28 Dec (earliest)", "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"},
+    {"when": "Until Mon 4 Jan", "what": "Steam Winter Sale"},
+    {"when": "Sat 16 Jan", "what": "Next UFC card: Fight Night Rodriguez vs Garcia in Dallas (UFC is dark until then)"}
   ],
   "sections": [
     {
       "title": "Tech",
       "items": [
         {
-          "headline": "US House passes chip export bill 331-0",
-          "summary": "The Export Controls Modernization Act, aimed at keeping Nvidia's top B200/B300-class chips out of Chinese AI labs, cleared the House unanimously on Monday and now heads to the Senate.",
-          "source": "Reuters (via ByteBrief)",
-          "url": "https://reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21"
+          "headline": "AI chip export package heads to the President's desk",
+          "summary": "After the House's 331-0 vote, the AI Overwatch, MATCH and Chip Security Acts go to President Trump, tightening exports of advanced AI chips to China, Iran, Cuba and North Korea.",
+          "source": "AI Weekly (via CNBC)",
+          "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip"
         },
         {
-          "headline": "Anthropic ships Claude Sonnet 5.6 and Opus 5.6",
-          "summary": "The new models add a 3D build feature that can export CAD files, and Anthropic is doubling usage limits over the holidays until 3 January.",
-          "source": "TechCrunch (via ByteBrief)",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
+          "headline": "Meta sued over Muse AI reading Signal notifications",
+          "summary": "A California lawsuit says Meta's Muse assistant read Android push notifications to get at a user's encrypted Signal messages. It lands a day after Meta launched Muse Network, which lets personal agents coordinate with each other.",
+          "source": "AI Weekly (via Bloomberg Law)",
+          "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
         },
         {
-          "headline": "FTC sues Roblox over child-safety claims",
-          "summary": "The US regulator alleges Roblox misled parents about how safe the platform is for children; Pennsylvania and Utah have joined the case.",
-          "source": "Reuters (via ByteBrief)",
-          "url": "https://reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21"
+          "headline": "OpenAI's GPT-6.2 Cyber targets exploit hunting",
+          "summary": "A vetted-access security model, also on AWS Bedrock, that scores well ahead of rivals on exploit-chain benchmarks.",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
         },
         {
-          "headline": "OpenAI opens 'Voyager' programme to AMD and Epic",
-          "summary": "Selected companies and researchers, including AMD and Epic Games, get early access to an OpenAI model called GPT-Ada.",
-          "source": "CNBC (via ByteBrief)",
-          "url": "https://cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+          "headline": "Thousands of fake AI agent 'skills' push a Windows infostealer",
+          "summary": "JFrog found thousands of malicious agent skills across surge.sh hosts and GitHub repos, with inflated install counts used to make them look trustworthy.",
+          "source": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
         }
       ]
     },
@@ -62,16 +44,16 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Starship Flight 16 flies, and Mechazilla catches the booster",
-          "summary": "After Sunday's pad leak, Starship lifted off around 21:14 Irish time on Monday. Booster 23 became the first V3 Super Heavy caught by the tower, and Ship 43 reached orbit to deploy 24 Starlink V3 satellites.",
-          "source": "Teslarati",
-          "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+          "headline": "SpaceX catches Ship 43 and completes the double",
+          "summary": "The tower arms caught the Starship upper stage at about 19:47 Irish time on Tuesday, a day after Booster 23 was caught. It's the first time both stages of an orbital rocket have been recovered on one flight, and Musk says both will fly again.",
+          "source": "Starlust",
+          "url": "https://starlust.org/spacex-starship-flight-16-the-holy-grail-of-rocketry-is-finally-achieved/"
         },
         {
-          "headline": "Ship catch is the second half of the double, due this evening",
-          "summary": "If Ship 43 checks out healthy, SpaceX will bring it back for a tower catch about 22.5 hours after launch, roughly 19:45 Irish time tonight. A success would be the first booster-and-ship double catch.",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+          "headline": "Vega-C IRIDE launch slips again",
+          "summary": "The launch of six Italian radar satellites, planned for today, has moved back to 'late December'. It now waits for an Ariane 6 launch of Metop-SG B1 to go first.",
+          "source": "Space Launch Now",
+          "url": "https://spacelaunchnow.app/launch/vega-c-iride-1"
         }
       ]
     },
@@ -79,10 +61,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: mixed, check the sky before heading out",
-          "summary": "Couldn't get a fresh Met Éireann reading this morning; the week's outlook is unsettled with showers and some clear spells. Darkness from about 17:00; the moon is a bright waxing gibbous near full (24 Dec), so the peaking Ursids will be thin, best after moonset in the small hours if it clears.",
-          "source": "Irish Farmers Journal (Met Éireann outlook)",
-          "url": "https://www.farmersjournal.ie/news/news/ireland-weather-no-sign-of-a-white-christmas-in-met-ireanns-early-forecast-943633"
+          "headline": "Tonight in Cavan: poor to mixed",
+          "summary": "Met Éireann's outlook has clear spells and isolated showers over Ulster early tonight, then cloud and drizzle spreading in overnight. With the moon a day off full and very bright, it's moon-watching only, best in the early evening, from about 17:00.",
+          "source": "Met Éireann (national outlook)",
+          "url": "https://www.met.ie/forecasts/ulster"
         }
       ]
     },
@@ -90,22 +72,28 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Witcher 3 Remastered and Witcher 4 pick up PlayStation Blog awards",
-          "summary": "The Witcher 3 remaster won Best Rerelease in the PS Blog Game of the Year 2026 awards, while The Witcher 4 took Most Anticipated Game of 2027 and Beyond. GTA VI swept nine Platinum awards.",
-          "source": "How To Video Game",
-          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
+          "headline": "Witcher 4 will remember your Witcher 3 endings",
+          "summary": "Director Sebastian Kalemba says CD Projekt has a way to carry Witcher 3's branching endings into The Witcher 4, and that investigations will have you interpret clues yourself.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/178389-the-witcher-iv-quests-will-turn-clue-reading-into-a-player-decision.html"
         },
         {
-          "headline": "Borderlands 4: daily SHiFT codes until Christmas, then Gearbox goes quiet",
-          "summary": "Gearbox is posting daily cosmetic and Golden Key codes up to Mercenary Day on 25 December, and says the team is off until 2027, so don't expect patches before then.",
-          "source": "How To Video Game",
-          "url": "https://howtovideogame.com/gaming-news-december-18-2026/"
+          "headline": "Xbox Live went down for most of Tuesday",
+          "summary": "Sign-ins failed across console, PC and mobile from around 10:30 until late afternoon. Xbox's CTO blamed cloud servers that fell out of sync.",
+          "source": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
         },
         {
-          "headline": "Zelda movie Direct today, plus a 007 First Light sequel",
-          "summary": "Nintendo's live-action Zelda film Direct airs today at 14:00 Irish time (film only, no game news), and IO Interactive has confirmed a 007 First Light follow-up after the first passed 5 million sales.",
-          "source": "PlayDay.One",
-          "url": "https://playday.one/2026/12/20/weekly-roundup-december-14-20"
+          "headline": "Zelda movie trailer lands, film out 30 April",
+          "summary": "Nintendo's Direct showed the first full trailer for the live-action Legend of Zelda film.",
+          "source": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+        },
+        {
+          "headline": "KOTOR remake won't be on Game Pass day one",
+          "summary": "Saber's CEO says the Knights of the Old Republic remake will skip a day-one Game Pass launch.",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
         }
       ]
     },
@@ -113,10 +101,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Quiet week on the mats",
-          "summary": "No major grappling results or signings in the last 48 hours as the holiday lull sets in. Makhachev's move to Real American Freestyle (yesterday's brief) remains the big crossover story.",
-          "source": "FloGrappling",
-          "url": "https://www.flograppling.com/"
+          "headline": "Figueiredo vs Moreno, round five, will be a grappling match",
+          "summary": "Deiveson Figueiredo says he'll meet Brandon Moreno again at UFC BJJ on 21 January. It would be the fifth meeting between the flyweight rivals, this time under grappling rules.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Deiveson-Figueiredo-says-hell-face-Brandon-Moreno-at-UFC-BJJ-on-Jan-21-204092"
         }
       ]
     },
@@ -124,16 +112,22 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "UFC confirms London return on 20 March 2027",
-          "summary": "A Fight Night is booked for The O2 with no bouts announced yet; Lerone Murphy and Lone'er Kavanagh are among the names floated to headline.",
-          "source": "Last Word on Sports (Yahoo)",
-          "url": "https://sports.yahoo.com/mma/articles/ufc-announces-major-uk-return-064209491.html"
+          "headline": "Dana White open to Harrison vs Nunes 2 at 145",
+          "summary": "After their UFC 334 title fight, White says he'd consider a featherweight rematch between Kayla Harrison and Amanda Nunes.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Dana-White-open-to-Kayla-Harrison-Amanda-Nunes-rematch-at-145-pounds-204093"
         },
         {
-          "headline": "Dana White hints at Paddy Pimblett's 2027 plans",
-          "summary": "White has teased what's next for the Liverpool lightweight after his title fight with Justin Gaethje, while Pimblett keeps trading barbs with Topuria.",
-          "source": "Heavy",
-          "url": "https://heavy.com/sports/ufc/dana-white-whats-next-paddy-pimblett/"
+          "headline": "José Aldo eyes a bare-knuckle debut",
+          "summary": "The former featherweight king wants to fight at Hype FC's bare-knuckle event but says he has to clear it with the UFC first.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088"
+        },
+        {
+          "headline": "UFC dark until 16 January",
+          "summary": "No UFC cards over the holidays. The next one is Rodriguez vs Garcia in Dallas, then UFC 336 (Van vs Kape) in Toronto on 30 January.",
+          "source": "UFC.com",
+          "url": "https://www.ufc.com/events"
         }
       ]
     },
@@ -141,16 +135,16 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Vigna starts reshaping Ferrari as head of track engineering exits",
-          "summary": "Interim team boss and CEO Benedetto Vigna has overseen the departure of Matteo Togninalli, head of track engineering since 2015, with more changes expected while the permanent team principal search continues.",
-          "source": "Roundtable Sports (Yahoo)",
-          "url": "https://sports.yahoo.com/f1/articles/ferrari-f1-news-team-principal-143229050.html"
+          "headline": "Alonso hints 2027 could be his last F1 season",
+          "summary": "After a rough 2026 with Aston Martin's Honda-powered car, the 45-year-old said he feels close to the end, maybe after next year, and wants to stay in the sport outside the cockpit.",
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/"
         },
         {
-          "headline": "Ferrari's CEO says the team doesn't need a 'big name'",
-          "summary": "Vigna has played down a marquee hire for the top job, with Aprilia's Massimo Rivola still the name most linked and Christian Horner reportedly off the list.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+          "headline": "Verstappen is the last of Red Bull's title-era core",
+          "summary": "With race engineer Gianpiero Lambiase gone on gardening leave before joining McLaren as Chief Racing Officer in July 2027, Max is the only key figure left from Red Bull's 2021-24 run.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/max-verstappen-last-man-standing-as-latest-f1-championship-titan-departs-red-bull"
         }
       ]
     }

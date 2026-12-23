@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T06:10:18+00:00",
+  "headline": "SpaceX caught the Starship upper stage for the first full-rocket recovery, the Witcher 4 director confirmed your Witcher 3 endings will carry over, and Alonso hinted 2027 could be his last F1 season.",
+  "upcoming": [
+    {"when": "Thu 24 Dec", "what": "Full moon: bright skies all night, so faint-object stargazing is off this week"},
+    {"when": "Thu 24 Dec", "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"},
+    {"when": "Sat 26 Dec (NET, unconfirmed)", "what": "Vega-C launch with six IRIDE radar satellites from Kourou; it may slip again behind Ariane 6/Metop-SG B1"},
+    {"when": "Mon 28 Dec (earliest)", "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"},
+    {"when": "Until Mon 4 Jan", "what": "Steam Winter Sale"},
+    {"when": "Sat 16 Jan", "what": "Next UFC card: Fight Night Rodriguez vs Garcia in Dallas (UFC is dark until then)"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "AI chip export package heads to the President's desk",
+          "summary": "After the House's 331-0 vote, the AI Overwatch, MATCH and Chip Security Acts go to President Trump, tightening exports of advanced AI chips to China, Iran, Cuba and North Korea.",
+          "source": "AI Weekly (via CNBC)",
+          "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip"
+        },
+        {
+          "headline": "Meta sued over Muse AI reading Signal notifications",
+          "summary": "A California lawsuit says Meta's Muse assistant read Android push notifications to get at a user's encrypted Signal messages. It lands a day after Meta launched Muse Network, which lets personal agents coordinate with each other.",
+          "source": "AI Weekly (via Bloomberg Law)",
+          "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
+        },
+        {
+          "headline": "OpenAI's GPT-6.2 Cyber targets exploit hunting",
+          "summary": "A vetted-access security model, also on AWS Bedrock, that scores well ahead of rivals on exploit-chain benchmarks.",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+        },
+        {
+          "headline": "Thousands of fake AI agent 'skills' push a Windows infostealer",
+          "summary": "JFrog found thousands of malicious agent skills across surge.sh hosts and GitHub repos, with inflated install counts used to make them look trustworthy.",
+          "source": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "SpaceX catches Ship 43 and completes the double",
+          "summary": "The tower arms caught the Starship upper stage at about 19:47 Irish time on Tuesday, a day after Booster 23 was caught. It's the first time both stages of an orbital rocket have been recovered on one flight, and Musk says both will fly again.",
+          "source": "Starlust",
+          "url": "https://starlust.org/spacex-starship-flight-16-the-holy-grail-of-rocketry-is-finally-achieved/"
+        },
+        {
+          "headline": "Vega-C IRIDE launch slips again",
+          "summary": "The launch of six Italian radar satellites, planned for today, has moved back to 'late December'. It now waits for an Ariane 6 launch of Metop-SG B1 to go first.",
+          "source": "Space Launch Now",
+          "url": "https://spacelaunchnow.app/launch/vega-c-iride-1"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor to mixed",
+          "summary": "Met Éireann's outlook has clear spells and isolated showers over Ulster early tonight, then cloud and drizzle spreading in overnight. With the moon a day off full and very bright, it's moon-watching only, best in the early evening, from about 17:00.",
+          "source": "Met Éireann (national outlook)",
+          "url": "https://www.met.ie/forecasts/ulster"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Witcher 4 will remember your Witcher 3 endings",
+          "summary": "Director Sebastian Kalemba says CD Projekt has a way to carry Witcher 3's branching endings into The Witcher 4, and that investigations will have you interpret clues yourself.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/178389-the-witcher-iv-quests-will-turn-clue-reading-into-a-player-decision.html"
+        },
+        {
+          "headline": "Xbox Live went down for most of Tuesday",
+          "summary": "Sign-ins failed across console, PC and mobile from around 10:30 until late afternoon. Xbox's CTO blamed cloud servers that fell out of sync.",
+          "source": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+        },
+        {
+          "headline": "Zelda movie trailer lands, film out 30 April",
+          "summary": "Nintendo's Direct showed the first full trailer for the live-action Legend of Zelda film.",
+          "source": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+        },
+        {
+          "headline": "KOTOR remake won't be on Game Pass day one",
+          "summary": "Saber's CEO says the Knights of the Old Republic remake will skip a day-one Game Pass launch.",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Figueiredo vs Moreno, round five, will be a grappling match",
+          "summary": "Deiveson Figueiredo says he'll meet Brandon Moreno again at UFC BJJ on 21 January. It would be the fifth meeting between the flyweight rivals, this time under grappling rules.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Deiveson-Figueiredo-says-hell-face-Brandon-Moreno-at-UFC-BJJ-on-Jan-21-204092"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Dana White open to Harrison vs Nunes 2 at 145",
+          "summary": "After their UFC 334 title fight, White says he'd consider a featherweight rematch between Kayla Harrison and Amanda Nunes.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Dana-White-open-to-Kayla-Harrison-Amanda-Nunes-rematch-at-145-pounds-204093"
+        },
+        {
+          "headline": "José Aldo eyes a bare-knuckle debut",
+          "summary": "The former featherweight king wants to fight at Hype FC's bare-knuckle event but says he has to clear it with the UFC first.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088"
+        },
+        {
+          "headline": "UFC dark until 16 January",
+          "summary": "No UFC cards over the holidays. The next one is Rodriguez vs Garcia in Dallas, then UFC 336 (Van vs Kape) in Toronto on 30 January.",
+          "source": "UFC.com",
+          "url": "https://www.ufc.com/events"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Alonso hints 2027 could be his last F1 season",
+          "summary": "After a rough 2026 with Aston Martin's Honda-powered car, the 45-year-old said he feels close to the end, maybe after next year, and wants to stay in the sport outside the cockpit.",
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/"
+        },
+        {
+          "headline": "Verstappen is the last of Red Bull's title-era core",
+          "summary": "With race engineer Gianpiero Lambiase gone on gardening leave before joining McLaren as Chief Racing Officer in July 2027, Max is the only key figure left from Red Bull's 2021-24 run.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/max-verstappen-last-man-standing-as-latest-f1-championship-titan-departs-red-bull"
+        }
+      ]
+    }
+  ]
+}

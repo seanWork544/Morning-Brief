@@ -1,42 +1,36 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23T06:10:18+00:00",
-  "headline": "SpaceX caught the Starship upper stage for the first full-rocket recovery, the Witcher 4 director confirmed your Witcher 3 endings will carry over, and Alonso hinted 2027 could be his last F1 season.",
+  "date": "2026-12-24",
+  "generated": "2026-12-24T06:14:59+00:00",
+  "headline": "A quiet Christmas Eve: McGregor posts 25 minutes of sparring as he eyes a UFC return, Hamilton says Ferrari knew its 2026 engine was down on power, and Ferrari has revived talks with Christian Horner.",
   "upcoming": [
-    {"when": "Thu 24 Dec", "what": "Full moon: bright skies all night, so faint-object stargazing is off this week"},
-    {"when": "Thu 24 Dec", "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"},
-    {"when": "Sat 26 Dec (NET, unconfirmed)", "what": "Vega-C launch with six IRIDE radar satellites from Kourou; it may slip again behind Ariane 6/Metop-SG B1"},
-    {"when": "Mon 28 Dec (earliest)", "what": "Artemis III's partial rocket stack rolls out to Pad 39B for a fuelling test"},
+    {"when": "Thu 24 Dec (tonight)", "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"},
+    {"when": "Mon 28 Dec (earliest)", "what": "Artemis III partial stack rollout to Pad 39B for a fuelling test"},
     {"when": "Until Mon 4 Jan", "what": "Steam Winter Sale"},
-    {"when": "Sat 16 Jan", "what": "Next UFC card: Fight Night Rodriguez vs Garcia in Dallas (UFC is dark until then)"}
+    {"when": "Sat 16 Jan", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas (first UFC card of 2027)"},
+    {"when": "Thu 21 Jan", "what": "UFC BJJ 15: Figueiredo vs Moreno, round five under grappling rules"},
+    {"when": "Sat 23 Jan", "what": "UFC Fight Night: Bonfim vs Brady, plus RAF 17 wrestling (McMillen vs Ferguson) in Charlotte"}
   ],
   "sections": [
     {
       "title": "Tech",
       "items": [
         {
-          "headline": "AI chip export package heads to the President's desk",
-          "summary": "After the House's 331-0 vote, the AI Overwatch, MATCH and Chip Security Acts go to President Trump, tightening exports of advanced AI chips to China, Iran, Cuba and North Korea.",
-          "source": "AI Weekly (via CNBC)",
-          "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip"
-        },
-        {
-          "headline": "Meta sued over Muse AI reading Signal notifications",
-          "summary": "A California lawsuit says Meta's Muse assistant read Android push notifications to get at a user's encrypted Signal messages. It lands a day after Meta launched Muse Network, which lets personal agents coordinate with each other.",
-          "source": "AI Weekly (via Bloomberg Law)",
-          "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
-        },
-        {
-          "headline": "OpenAI's GPT-6.2 Cyber targets exploit hunting",
-          "summary": "A vetted-access security model, also on AWS Bedrock, that scores well ahead of rivals on exploit-chain benchmarks.",
+          "headline": "Ivanti pulls its cloud service desk offline after AI-driven attack",
+          "summary": "Ivanti took its cloud IT service management platform down after an attack, reportedly AI-assisted, exposed customers' IT credentials.",
           "source": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+          "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
         },
         {
-          "headline": "Thousands of fake AI agent 'skills' push a Windows infostealer",
-          "summary": "JFrog found thousands of malicious agent skills across surge.sh hosts and GitHub repos, with inflated install counts used to make them look trustworthy.",
-          "source": "JFrog Security Research",
-          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          "headline": "Chinese tech giants line up for Intel's AI chips",
+          "summary": "Sources say ByteDance, Alibaba, Tencent and others have committed to more than 2 million of Intel's Crescent Island AI chips as Nvidia struggles in China, though firm orders aren't signed yet.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+        },
+        {
+          "headline": "Anthropic's AI bug-hunting programme passes 21,000 fixes",
+          "summary": "Its open-source scanner effort now covers 594 projects and has sent over 85,000 vulnerability reports, with maintainers patching more than 21,000 issues so far.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
         }
       ]
     },
@@ -44,16 +38,16 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "SpaceX catches Ship 43 and completes the double",
-          "summary": "The tower arms caught the Starship upper stage at about 19:47 Irish time on Tuesday, a day after Booster 23 was caught. It's the first time both stages of an orbital rocket have been recovered on one flight, and Musk says both will fly again.",
-          "source": "Starlust",
-          "url": "https://starlust.org/spacex-starship-flight-16-the-holy-grail-of-rocketry-is-finally-achieved/"
+          "headline": "Rocket Lab launches NASA's orbital fuel-depot test",
+          "summary": "An Electron from New Zealand put Eta Space's LOXSAT into a 450 km orbit on Wednesday morning (Irish time). It will spend about nine months testing how to store and move liquid oxygen in space, a key step for orbital refuelling.",
+          "source": "Rocket Lab (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
         },
         {
-          "headline": "Vega-C IRIDE launch slips again",
-          "summary": "The launch of six Italian radar satellites, planned for today, has moved back to 'late December'. It now waits for an Ariane 6 launch of Metop-SG B1 to go first.",
-          "source": "Space Launch Now",
-          "url": "https://spacelaunchnow.app/launch/vega-c-iride-1"
+          "headline": "First Starlink launch in eight weeks slips to Christmas Eve",
+          "summary": "Falcon 9's Starlink 15-21 from Vandenberg was held at T-27 seconds on Wednesday when a plane strayed into the area. The new window opens around 19:47 Irish time tonight; it would be the first dedicated Starlink flight since 30 October.",
+          "source": "Santa Maria Times",
+          "url": "https://santamariatimes.com/news/local/military/vandenberg/spacex-falcon-9-launch-rescheduled-for-christmas-eve/article_281e0438-55cf-4c68-a74a-1fae022e5a36.html"
         }
       ]
     },
@@ -61,10 +55,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: poor to mixed",
-          "summary": "Met Éireann's outlook has clear spells and isolated showers over Ulster early tonight, then cloud and drizzle spreading in overnight. With the moon a day off full and very bright, it's moon-watching only, best in the early evening, from about 17:00.",
-          "source": "Met Éireann (national outlook)",
-          "url": "https://www.met.ie/forecasts/ulster"
+          "headline": "Tonight in Cavan: poor",
+          "summary": "Met Éireann has a cloudy, mild, breezy Christmas Eve night with rain spreading in, so expect little or no clear sky. The year's closest supermoon peaked early this morning; if you catch a gap, the still-full moon rises in the north-east in the early evening.",
+          "source": "Met Éireann / TheJournal.ie",
+          "url": "https://www.thejournal.ie/supermoon-in-ireland-tonight-7268389-Dec2026/"
         }
       ]
     },
@@ -72,28 +66,10 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Witcher 4 will remember your Witcher 3 endings",
-          "summary": "Director Sebastian Kalemba says CD Projekt has a way to carry Witcher 3's branching endings into The Witcher 4, and that investigations will have you interpret clues yourself.",
-          "source": "VGTimes",
-          "url": "https://vgtimes.com/gaming-news/178389-the-witcher-iv-quests-will-turn-clue-reading-into-a-player-decision.html"
-        },
-        {
-          "headline": "Xbox Live went down for most of Tuesday",
-          "summary": "Sign-ins failed across console, PC and mobile from around 10:30 until late afternoon. Xbox's CTO blamed cloud servers that fell out of sync.",
-          "source": "Pure Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
-        },
-        {
-          "headline": "Zelda movie trailer lands, film out 30 April",
-          "summary": "Nintendo's Direct showed the first full trailer for the live-action Legend of Zelda film.",
-          "source": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
-        },
-        {
-          "headline": "KOTOR remake won't be on Game Pass day one",
-          "summary": "Saber's CEO says the Knights of the Old Republic remake will skip a day-one Game Pass launch.",
-          "source": "Kotaku",
-          "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
+          "headline": "Quiet holiday week, nothing new on the watchlist",
+          "summary": "No fresh news on The Witcher 4, Project Orion, The Witcher 3 or Borderlands in the last day. The Steam Winter Sale runs until 4 January if you need something for the break.",
+          "source": "Steam",
+          "url": "https://store.steampowered.com/"
         }
       ]
     },
@@ -101,10 +77,22 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Figueiredo vs Moreno, round five, will be a grappling match",
-          "summary": "Deiveson Figueiredo says he'll meet Brandon Moreno again at UFC BJJ on 21 January. It would be the fifth meeting between the flyweight rivals, this time under grappling rules.",
+          "headline": "Shara Magomedov to grapple Gegard Mousasi",
+          "summary": "A report says the UFC striker will face the veteran in a submission-only match at Hype FC before the year is out.",
           "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Deiveson-Figueiredo-says-hell-face-Brandon-Moreno-at-UFC-BJJ-on-Jan-21-204092"
+          "url": "https://www.sherdog.com/news/news/Report-Sharabutdin-Magomedov-to-grapple-Gegard-Mousasi-at-Hype-FC-204097"
+        },
+        {
+          "headline": "Chimaev needs under a minute to beat Rashad Evans at RAF 16",
+          "summary": "Khamzat Chimaev beat the former UFC champion quickly in freestyle wrestling and then called out Georges St-Pierre, who is fielding rumours of his own RAF deal.",
+          "source": "BJJ Eastern Europe",
+          "url": "https://www.bjjee.com/bjj-news/khamzat-chimaev-beats-rashad-evans-in-under-a-minute-at-raf-16-calls-out-georges-st-pierre/"
+        },
+        {
+          "headline": "Tony Ferguson booked for RAF 17",
+          "summary": "Tommy McMillen makes his Real American Freestyle debut against Ferguson on 23 January in Charlotte.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Tommy-McMillen-draws-Tony-Ferguson-in-RAF-Wrestling-debut-at-RAF-17-204100"
         }
       ]
     },
@@ -112,22 +100,22 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "Dana White open to Harrison vs Nunes 2 at 145",
-          "summary": "After their UFC 334 title fight, White says he'd consider a featherweight rematch between Kayla Harrison and Amanda Nunes.",
+          "headline": "🇮🇪 McGregor posts 25 minutes of sparring",
+          "summary": "Conor McGregor shared a long sparring session online as he keeps pushing for a UFC return.",
           "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Dana-White-open-to-Kayla-Harrison-Amanda-Nunes-rematch-at-145-pounds-204093"
+          "url": "https://www.sherdog.com/news/news/Conor-McGregor-shares-25minute-sparring-update-as-he-eyes-UFC-return-204099"
         },
         {
-          "headline": "José Aldo eyes a bare-knuckle debut",
-          "summary": "The former featherweight king wants to fight at Hype FC's bare-knuckle event but says he has to clear it with the UFC first.",
+          "headline": "PFL brand retired as MVP merges boxing and MMA",
+          "summary": "MVP co-founder Nakisa Bidarian says PFL Lyon was the last event under the PFL name, with boxing and MMA moving under one MVP brand.",
           "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088"
+          "url": "https://www.sherdog.com/news/news/MVP-to-unify-Boxing-MMA-under-one-brand-after-PFLs-final-event-204101"
         },
         {
-          "headline": "UFC dark until 16 January",
-          "summary": "No UFC cards over the holidays. The next one is Rodriguez vs Garcia in Dallas, then UFC 336 (Van vs Kape) in Toronto on 30 January.",
-          "source": "UFC.com",
-          "url": "https://www.ufc.com/events"
+          "headline": "Merab vs Yadong Song could go to China",
+          "summary": "Merab Dvalishvili says the UFC is weighing a fight with Song, possibly on a card in China.",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Merab-Dvalishvili-says-UFC-considering-Yadong-Song-fight-in-China-204098"
         }
       ]
     },
@@ -135,16 +123,28 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Alonso hints 2027 could be his last F1 season",
-          "summary": "After a rough 2026 with Aston Martin's Honda-powered car, the 45-year-old said he feels close to the end, maybe after next year, and wants to stay in the sport outside the cockpit.",
+          "headline": "Hamilton: Ferrari knew its 2026 engine was short on power",
+          "summary": "Lewis says the team expected a straight-line deficit before the season and puts it at roughly 30-40 bhp; Ferrari still finished second in the Constructors', 191 points behind Mercedes.",
           "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/22/fernando-alonso-drops-major-f1-retirement-hint/"
+          "url": "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/"
         },
         {
-          "headline": "Verstappen is the last of Red Bull's title-era core",
-          "summary": "With race engineer Gianpiero Lambiase gone on gardening leave before joining McLaren as Chief Racing Officer in July 2027, Max is the only key figure left from Red Bull's 2021-24 run.",
+          "headline": "Ferrari reopens talks with Christian Horner",
+          "summary": "Ferrari is reported to have revived discussions with Horner about becoming its next team principal.",
           "source": "RacingNews365",
-          "url": "https://racingnews365.com/max-verstappen-last-man-standing-as-latest-f1-championship-titan-departs-red-bull"
+          "url": "https://racingnews365.com/ferrari-revives-talks-with-christian-horner-on-becoming-new-team-principal"
+        },
+        {
+          "headline": "Jack Doohan heads to Super GT500",
+          "summary": "After missing out on F1, Doohan will race GT500 cars in Japan's Super GT in 2027.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan"
+        },
+        {
+          "headline": "F1 factories go dark from today",
+          "summary": "The FIA's winter shutdown halts car work from Christmas Eve for at least nine days. The 2027 season opens in Bahrain on 14 March.",
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094542/f1-fia-winter-shutdown-explained-nine-days-2026/"
         }
       ]
     }

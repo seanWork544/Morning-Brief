@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-24",
-  "generated": "2026-12-24T06:14:59+00:00",
-  "headline": "A quiet Christmas Eve: McGregor posts 25 minutes of sparring as he eyes a UFC return, Hamilton says Ferrari knew its 2026 engine was down on power, and Ferrari has revived talks with Christian Horner.",
+  "date": "2026-12-25",
+  "generated": "2026-12-25T06:24:00+00:00",
+  "headline": "Happy Christmas: Cédric Doumbé knocked Jake Paul out in round six in Dubai, Curiosity is now the longest-running Mars surface mission, and Ferrari's bosses are reportedly split over Christian Horner.",
   "upcoming": [
-    {"when": "Thu 24 Dec (tonight)", "what": "Jake Paul vs Cédric Doumbé boxing match in Dubai"},
-    {"when": "Mon 28 Dec (earliest)", "what": "Artemis III partial stack rollout to Pad 39B for a fuelling test"},
+    {"when": "Sat 26 Dec, 19:18", "what": "Falcon 9 Starlink 15-21 from Vandenberg (slipped from Christmas Eve)"},
     {"when": "Until Mon 4 Jan", "what": "Steam Winter Sale"},
     {"when": "Sat 16 Jan", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas (first UFC card of 2027)"},
-    {"when": "Thu 21 Jan", "what": "UFC BJJ 15: Figueiredo vs Moreno, round five under grappling rules"},
+    {"when": "Tue 19 Jan", "what": "Atlas V launches the uncrewed Starliner-1 cargo flight to the ISS"},
+    {"when": "Thu 21 Jan", "what": "UFC BJJ 15: Figueiredo vs Moreno under grappling rules"},
     {"when": "Sat 23 Jan", "what": "UFC Fight Night: Bonfim vs Brady, plus RAF 17 wrestling (McMillen vs Ferguson) in Charlotte"}
   ],
   "sections": [
@@ -15,22 +15,22 @@
       "title": "Tech",
       "items": [
         {
-          "headline": "Ivanti pulls its cloud service desk offline after AI-driven attack",
-          "summary": "Ivanti took its cloud IT service management platform down after an attack, reportedly AI-assisted, exposed customers' IT credentials.",
-          "source": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-        },
-        {
-          "headline": "Chinese tech giants line up for Intel's AI chips",
-          "summary": "Sources say ByteDance, Alibaba, Tencent and others have committed to more than 2 million of Intel's Crescent Island AI chips as Nvidia struggles in China, though firm orders aren't signed yet.",
+          "headline": "China weighs sweeping rare-earth curbs in chip fight",
+          "summary": "Sources say Beijing is considering broad new rare-earth export limits, possibly an outright ban, in response to the US chip export bill, and could extend controls to foreign chipmaking tools containing Chinese rare earths.",
           "source": "Reuters",
-          "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
         },
         {
-          "headline": "Anthropic's AI bug-hunting programme passes 21,000 fixes",
-          "summary": "Its open-source scanner effort now covers 594 projects and has sent over 85,000 vulnerability reports, with maintainers patching more than 21,000 issues so far.",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+          "headline": "Nvidia's sweetest deals went to SpaceX",
+          "summary": "The New York Times reports Nvidia gave SpaceX more in discounts and rebates than all its other customers combined, with SpaceX reportedly planning around $250bn of Nvidia chip purchases in 2027.",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"
+        },
+        {
+          "headline": "8,000+ booby-trapped AI coding skills push a Windows infostealer",
+          "summary": "JFrog found a campaign that gamed the skills.sh leaderboard with malicious AI-agent skills; Vercel and GitHub are pulling them down. Worth checking anything you've installed recently.",
+          "source": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
         }
       ]
     },
@@ -38,16 +38,22 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Rocket Lab launches NASA's orbital fuel-depot test",
-          "summary": "An Electron from New Zealand put Eta Space's LOXSAT into a 450 km orbit on Wednesday morning (Irish time). It will spend about nine months testing how to store and move liquid oxygen in space, a key step for orbital refuelling.",
-          "source": "Rocket Lab (GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
+          "headline": "Curiosity becomes the longest-running Mars surface mission",
+          "summary": "At 5,112 sols since landing in Gale Crater in 2012, the rover has edged past Opportunity's record; NASA marked it with a fresh dusty selfie stitched from dozens of arm-camera shots.",
+          "source": "Universe Magazine",
+          "url": "https://universemagazine.com/en/curiosity-set-a-record-for-the-longest-duration-of-operation-on-the-surface-of-mars"
         },
         {
-          "headline": "First Starlink launch in eight weeks slips to Christmas Eve",
-          "summary": "Falcon 9's Starlink 15-21 from Vandenberg was held at T-27 seconds on Wednesday when a plane strayed into the area. The new window opens around 19:47 Irish time tonight; it would be the first dedicated Starlink flight since 30 October.",
-          "source": "Santa Maria Times",
-          "url": "https://santamariatimes.com/news/local/military/vandenberg/spacex-falcon-9-launch-rescheduled-for-christmas-eve/article_281e0438-55cf-4c68-a74a-1fae022e5a36.html"
+          "headline": "Starlink return to flight slips again, now Saturday",
+          "summary": "Update to yesterday: Starlink 15-21 didn't fly on Christmas Eve and is now targeted for Saturday at 19:18 Irish time from Vandenberg. SpaceX also says it has contact with all 24 V3 Starlinks released by Starship's last flight.",
+          "source": "KeepTrack / Next Spaceflight",
+          "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-24"
+        },
+        {
+          "headline": "Telesat and SpaceX settle their spectrum spat",
+          "summary": "Telesat agreed a de-orbit plan for its Lightspeed constellation that SpaceX accepts, so SpaceX dropped its FCC objections; Lightspeed is booked on 14 Falcon 9 launches. Meanwhile an Atlas V is being stacked for Starliner's uncrewed cargo run on 19 January.",
+          "source": "Behind the Black",
+          "url": "https://behindtheblack.com/behind-the-black/points-of-information/december-24-2026-quick-space-links/"
         }
       ]
     },
@@ -55,10 +61,10 @@
       "title": "Stargazing",
       "items": [
         {
-          "headline": "Tonight in Cavan: poor",
-          "summary": "Met Éireann has a cloudy, mild, breezy Christmas Eve night with rain spreading in, so expect little or no clear sky. The year's closest supermoon peaked early this morning; if you catch a gap, the still-full moon rises in the north-east in the early evening.",
-          "source": "Met Éireann / TheJournal.ie",
-          "url": "https://www.thejournal.ie/supermoon-in-ireland-tonight-7268389-Dec2026/"
+          "headline": "Tonight in Cavan: mixed",
+          "summary": "Met Éireann's Christmas guidance has rain clearing south-east during the day, then clear spells and scattered showers in the north and west tonight, mild and breezy. The moon is just past full and will flood the sky from early evening, so stick to bright targets: Jupiter climbs out of the east through the evening. Best bet is a gap between showers from about 18:00 to 22:00.",
+          "source": "TheJournal.ie (Met Éireann)",
+          "url": "https://www.thejournal.ie/wet-windy-warmer-than-usual-christmas-week-forecast-met-eireann-7264835-Dec2026/"
         }
       ]
     },
@@ -66,10 +72,22 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Quiet holiday week, nothing new on the watchlist",
-          "summary": "No fresh news on The Witcher 4, Project Orion, The Witcher 3 or Borderlands in the last day. The Steam Winter Sale runs until 4 January if you need something for the break.",
-          "source": "Steam",
-          "url": "https://store.steampowered.com/"
+          "headline": "Silksong getting a second free expansion, Steelslayer",
+          "summary": "Team Cherry used its holiday blog to announce another free Hollow Knight: Silksong expansion for 2027, no date yet, alongside a new PC patch for Sea of Sorrow.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-23-2026/"
+        },
+        {
+          "headline": "Live-action Zelda film gets its first full trailer",
+          "summary": "Nintendo debuted the trailer in a Direct this week; the Sony-distributed film lands on 30 April 2027.",
+          "source": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-23-2026/"
+        },
+        {
+          "headline": "Watchlist: all quiet",
+          "summary": "Nothing new on The Witcher 3/4, Cyberpunk 2 or Borderlands over Christmas. Elsewhere, Saber says the KOTOR remake won't be on Game Pass at launch, and PlatinumGames has put Project G.G. on hold.",
+          "source": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-23-2026/"
         }
       ]
     },
@@ -77,22 +95,10 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Shara Magomedov to grapple Gegard Mousasi",
-          "summary": "A report says the UFC striker will face the veteran in a submission-only match at Hype FC before the year is out.",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Report-Sharabutdin-Magomedov-to-grapple-Gegard-Mousasi-at-Hype-FC-204097"
-        },
-        {
-          "headline": "Chimaev needs under a minute to beat Rashad Evans at RAF 16",
-          "summary": "Khamzat Chimaev beat the former UFC champion quickly in freestyle wrestling and then called out Georges St-Pierre, who is fielding rumours of his own RAF deal.",
-          "source": "BJJ Eastern Europe",
-          "url": "https://www.bjjee.com/bjj-news/khamzat-chimaev-beats-rashad-evans-in-under-a-minute-at-raf-16-calls-out-georges-st-pierre/"
-        },
-        {
-          "headline": "Tony Ferguson booked for RAF 17",
-          "summary": "Tommy McMillen makes his Real American Freestyle debut against Ferguson on 23 January in Charlotte.",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Tommy-McMillen-draws-Tony-Ferguson-in-RAF-Wrestling-debut-at-RAF-17-204100"
+          "headline": "Holiday lull on the mats",
+          "summary": "No fresh grappling news over Christmas. The next big one is UFC BJJ 15 on 21 January, where Deiveson Figueiredo and Brandon Moreno settle their rivalry under grappling rules.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/articles/deiveson-figueiredo-reveals-grapple-longtime-220000732.html"
         }
       ]
     },
@@ -100,22 +106,16 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "🇮🇪 McGregor posts 25 minutes of sparring",
-          "summary": "Conor McGregor shared a long sparring session online as he keeps pushing for a UFC return.",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Conor-McGregor-shares-25minute-sparring-update-as-he-eyes-UFC-return-204099"
+          "headline": "Doumbé knocks out Jake Paul in Dubai",
+          "summary": "The French kickboxer-turned-MMA fighter, with just one previous pro boxing bout, stopped Paul in round six with a left hand on Christmas Eve, Paul's second straight defeat. Chantelle Cameron outpointed Mikaela Mayer to keep her titles on the undercard.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis"
         },
         {
-          "headline": "PFL brand retired as MVP merges boxing and MMA",
-          "summary": "MVP co-founder Nakisa Bidarian says PFL Lyon was the last event under the PFL name, with boxing and MMA moving under one MVP brand.",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/MVP-to-unify-Boxing-MMA-under-one-brand-after-PFLs-final-event-204101"
-        },
-        {
-          "headline": "Merab vs Yadong Song could go to China",
-          "summary": "Merab Dvalishvili says the UFC is weighing a fight with Song, possibly on a card in China.",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/news/Merab-Dvalishvili-says-UFC-considering-Yadong-Song-fight-in-China-204098"
+          "headline": "Overeem stops Zimmerman on the same card",
+          "summary": "UFC veteran Alistair Overeem beat late replacement Errol Zimmerman by fifth-round TKO in a heavyweight boxing bout. Several more UFC alumni fight today at ACA 211 in Russia, including Thiago Moises and Davi Ramos.",
+          "source": "MMA Junkie (Yahoo Sports)",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-veterans-combat-sports-action-130107608.html"
         }
       ]
     },
@@ -123,28 +123,10 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Hamilton: Ferrari knew its 2026 engine was short on power",
-          "summary": "Lewis says the team expected a straight-line deficit before the season and puts it at roughly 30-40 bhp; Ferrari still finished second in the Constructors', 191 points behind Mercedes.",
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/"
-        },
-        {
-          "headline": "Ferrari reopens talks with Christian Horner",
-          "summary": "Ferrari is reported to have revived discussions with Horner about becoming its next team principal.",
-          "source": "RacingNews365",
-          "url": "https://racingnews365.com/ferrari-revives-talks-with-christian-horner-on-becoming-new-team-principal"
-        },
-        {
-          "headline": "Jack Doohan heads to Super GT500",
-          "summary": "After missing out on F1, Doohan will race GT500 cars in Japan's Super GT in 2027.",
-          "source": "PlanetF1",
-          "url": "https://www.planetf1.com/news/jack-doohan-super-gt500-move-japan"
-        },
-        {
-          "headline": "F1 factories go dark from today",
-          "summary": "The FIA's winter shutdown halts car work from Christmas Eve for at least nine days. The 2027 season opens in Bahrain on 14 March.",
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094542/f1-fia-winter-shutdown-explained-nine-days-2026/"
+          "headline": "Ferrari's top brass reportedly split over Horner",
+          "summary": "Update on the team-boss hunt: Italian reports say chairman John Elkann wants Christian Horner in quickly while CEO Benedetto Vigna is unconvinced; Horner reportedly wants full autonomy. Nothing is confirmed, and it's otherwise a silent F1 Christmas.",
+          "source": "TheJudge13",
+          "url": "https://thejudge13.com/2026/12/23/ferrari-f1s-top-executives-now-split-over-christian-horner/"
         }
       ]
     }

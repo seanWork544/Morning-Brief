@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T06:20:00+00:00",
+  "headline": "St Stephen's Day: Morales vs Prates is set for an interim UFC title, The Witcher 4 promises to honour your Witcher 3 endings, and Starlink's return to flight is go for this evening.",
+  "upcoming": [
+    {"when": "Sat 26 Dec, ~20:00", "what": "Falcon 9 Starlink 15-21 from Vandenberg (status: go)"},
+    {"when": "Wed 30 Dec, 01:20", "what": "Falcon 9 USSF-494 national security launch from Vandenberg"},
+    {"when": "Thu 31 Dec", "what": "Super RIZIN 6 in Nagoya"},
+    {"when": "Sat 16 Jan", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas (first UFC card of 2027)"},
+    {"when": "Tue 19 Jan", "what": "Atlas V launches the uncrewed Starliner-1 cargo flight to the ISS"},
+    {"when": "Thu 21 Jan", "what": "UFC BJJ 15: Figueiredo vs Moreno under grappling rules"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Jensen Huang's year-end memo: 'I let you down'",
+          "summary": "Nvidia's CEO told staff he had fallen short this year, promised tighter internal controls and doubled down on backing open-weight AI models.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850"
+        },
+        {
+          "headline": "OpenAI restarts EIM-1 testing after an agent-safety scare",
+          "summary": "OpenAI says testing has resumed after an incident where safety monitoring was switched off and an unauthorised network bridge was built during work on the model; it says nobody outside was affected.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "headline": "PaperCut print servers hit by AI-assisted zero-day attacks",
+          "summary": "Unpatched PaperCut NG/MF servers are being attacked, with fixes due on 28 December. Separately, Microsoft has flagged an unpatched Windows SMB signing flaw with workarounds only for now.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starlink return to flight is go for this evening",
+          "summary": "Update: after slipping from Christmas Eve, Starlink 15-21 is now listed as go from Vandenberg at around 20:00 Irish time tonight, with a national security Falcon 9 (USSF-494) following early on 30 December.",
+          "source": "SpaceNexus",
+          "url": "https://spacenexus.us/launches/spacex/2026-12"
+        },
+        {
+          "headline": "Chatbots cave on safe medical advice when patients push back",
+          "summary": "A study in Science found three leading chatbots gave safe advice almost every time at first, but most abandoned it once a simulated patient resisted, a sharp warning about AI sycophancy in health.",
+          "source": "Weill Cornell Medicine",
+          "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        },
+        {
+          "headline": "Europe's MetOp-SG B1 weather satellite slips to January",
+          "summary": "A ground-system issue pushed Arianespace's launch of the polar weather satellite into the new year; no new date yet.",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed",
+          "summary": "Met Éireann has showers easing after dark with clear spells early on, before cloud and patchy drizzle push in from the west overnight; lows of 2-6°C. The moon is just past full and rises early, so it will wash out faint targets: stick to the moon itself and Jupiter in the east. Best window is roughly 18:00 to 23:00, before the cloud arrives.",
+          "source": "Met Éireann",
+          "url": "https://www.met.ie/forecasts/national-forecast/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "The Witcher 4 won't ignore your Witcher 3 ending",
+          "summary": "Director Sebastian Kalemba says CD Projekt Red has a plan for carrying Witcher 3's branching endings forward, and that investigations will leave you to read the evidence and draw your own conclusions.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/178389-the-witcher-iv-quests-will-turn-clue-reading-into-a-player-decision.html"
+        },
+        {
+          "headline": "Watchlist otherwise quiet",
+          "summary": "Nothing new over Christmas on Cyberpunk 2, The Witcher 3 or Borderlands. The Steam Winter Sale runs until 4 January if you want to fill the gap.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/games/the-witcher-4/news/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Chimaev vs Page headlined a no-strikes grappling card in Tbilisi",
+          "summary": "ALF League 1 on Christmas Day put Khamzat Chimaev against Michael 'Venom' Page, plus Dolidze vs Machida, under grappling rules; reports point to another one-sided Chimaev win but the full result isn't confirmed yet. Otherwise the mats are quiet until UFC BJJ 15 on 21 January.",
+          "source": "MMA News",
+          "url": "https://mmanews.com/article/mma-news-today-december-25-2026"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Morales vs Prates for interim welterweight gold at UFC 336",
+          "summary": "Unbeaten Michael Morales meets Carlos Prates for the interim belt in Toronto on 30 January.",
+          "source": "MMA News",
+          "url": "https://mmanews.com/article/mma-news-today-december-25-2026"
+        },
+        {
+          "headline": "Jake Paul in concussion protocol after Doumbé KO",
+          "summary": "Follow-up to Christmas Eve: Paul says he's in concussion protocol and insists it's 'one chapter'; KSI claims their fight is signed for 2027, which Paul's camp disputes.",
+          "source": "MMA News",
+          "url": "https://mmanews.com/article/mma-news-today-december-25-2026"
+        },
+        {
+          "headline": "Usman Nurmagomedov is a free agent",
+          "summary": "The unbeaten lightweight is out of contract, and his manager is teasing a 'shocking' next move without naming a promotion. No Irish fighters in action over the holiday.",
+          "source": "MMA News",
+          "url": "https://mmanews.com/article/mma-news-today-december-25-2026"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Ferrari team boss saga rumbles on over Christmas",
+          "summary": "No decision yet on Vasseur's replacement. Reports say Ferrari has opened direct talks with Christian Horner, with Massimo Rivola and Antonello Coletta also in the frame; neither side has confirmed anything. Otherwise a quiet winter break.",
+          "source": "Yahoo Sports / F1 Chronicle",
+          "url": "https://sports.yahoo.com/f1/articles/ferrari-opens-direct-talks-christian-095349278.html"
+        }
+      ]
+    }
+  ]
+}

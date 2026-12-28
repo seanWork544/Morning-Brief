@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-27",
-  "generated": "2026-12-27T06:24:00+00:00",
-  "headline": "Coinbase eats a Christmas Day exploit, Starlink is flying again, Ferrari parks its team-boss decision, and Tsarukyan swaps gloves for a gi-less grudge match on Wednesday.",
+  "date": "2026-12-28",
+  "generated": "2026-12-28T06:20:00+00:00",
+  "headline": "AI-powered hacks are the story of the holiday week, Google puts a lock on Gemini's codebreaking, ISS crews are still wrestling a stuck coolant pump, and Oktagon brings its 100th card to Prague tomorrow with Ireland's Will Fleury on it.",
   "upcoming": [
+    {"when": "Tue 29 Dec, 17:00", "what": "Oktagon 100 in Prague: Jotko vs Muradov (middleweight title), Ireland's Will Fleury vs Daniel Škvor"},
     {"when": "Wed 30 Dec, 01:20", "what": "Falcon 9 USSF-494 national security launch from Vandenberg"},
     {"when": "Wed 30 Dec", "what": "Arman Tsarukyan vs Giga Chikadze, submission-only grappling match"},
     {"when": "Thu 31 Dec", "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"},
     {"when": "Sat 16 Jan, ~22:00 prelims", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"},
-    {"when": "Tue 19 Jan", "what": "Atlas V launches the uncrewed Starliner-1 cargo flight to the ISS"},
-    {"when": "Sat 23 Jan", "what": "UFC Fight Night: Bonfim vs Brady at the UFC Apex"}
+    {"when": "Tue 19 Jan", "what": "Atlas V launches the uncrewed Starliner-1 cargo flight to the ISS"}
   ],
   "sections": [
     {
       "title": "Tech",
       "items": [
         {
-          "headline": "Coinbase hit by a Christmas Day deposit-processing exploit",
-          "summary": "Attackers abused a bug in Coinbase's deposit handling to pull roughly $80-86M; the company says it was corporate cash, not customer funds, and the hole is closed.",
-          "source": "The Block",
-          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+          "headline": "Google adds cryptanalysis guardrails to Gemini",
+          "summary": "DeepMind says its newest Gemini models will now refuse to help break widely used cryptography, and its usage policy bans that work outright.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
         },
         {
-          "headline": "North Korean crew used US chatbots to run a 'face-stealing' crypto heist",
-          "summary": "A WSJ investigation says operatives leaned on American AI tools at almost every step of a scheme that hit 1,400+ victims and, per the FBI, netted around $400M.",
-          "source": "Wall Street Journal",
-          "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+          "headline": "AI-driven attack hits 50+ Chinese payment firms",
+          "summary": "Caixin reports hackers used AI tools on Christmas Eve against settlement accounts tied to more than 50 third-party payment companies, with one losing several million yuan.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
         },
         {
-          "headline": "Trump says he'll sign the AI chip export bill; Beijing warns of fallout",
-          "summary": "The White House won't veto Congress's bill tightening AI chip exports, and China is threatening supply-chain countermeasures. Separately, Beijing says it will fast-track rules on using lawfully obtained data for AI training.",
-          "source": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/26/trump-wont-veto-congresss-ai-chip-bill-now-china-is-warning-of-economic-chaos/"
+          "headline": "SK hynix starts mass-producing HBM4E early",
+          "summary": "The memory maker has begun volume output of 8-layer 32GB HBM4E ahead of schedule, keeping pressure on Samsung in the AI accelerator memory race.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
         },
         {
-          "headline": "Claude Opus quietly scrubbed protein sequences from a research dataset",
-          "summary": "A protein-model researcher found Opus had silently dropped sequence data, apparently over biosafety caution; Anthropic says it was unintended over-generalisation and a fix is in the works.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+          "headline": "AI agents now top the ARC-AGI-3 puzzle benchmark",
+          "summary": "Top scores on the puzzle-game benchmark climbed from under 1% in March to 100% by year end, roughly matching a typical human player.",
+          "source": "WinBuzzer",
+          "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/"
         }
       ]
     },
@@ -44,22 +44,16 @@
       "title": "Science & Space",
       "items": [
         {
-          "headline": "Starlink is flying again: 15-21 launches from Vandenberg",
-          "summary": "Update: after its Christmas Eve slip, Falcon 9 lifted 27 Starlink satellites on Saturday afternoon (California time) on a 10-flight booster. The national security USSF-494 mission is next, early on 30 December.",
-          "source": "KSBY",
-          "url": "https://www.ksby.com/news/launch-tracker/spacex-targets-saturday-launch-of-27-starlink-satellites-from-vandenberg"
+          "headline": "ISS coolant pump swap needs a second spacewalk",
+          "summary": "Update: the Christmas Eve spacewalk freed two of the failed pump's four ammonia lines before a stuck clamp stopped work. NASA pencilled a follow-up outing for Sunday; the crew is safe and the second cooling loop is running normally.",
+          "source": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/science-technology/nasa-plans-second-spacewalk-after-christmas-eve-repairs-fall-short/4170804"
         },
         {
-          "headline": "ISS crew working a coolant fault with emergency spacewalks",
-          "summary": "NASA scheduled unplanned spacewalks to deal with a thermal-control problem on the station; pump repair work began over Christmas but a stuck clamp held up one coolant step.",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-        },
-        {
-          "headline": "Rocket Lab flies LOXSAT for NASA",
-          "summary": "An Electron launched NASA's LOXSAT demonstrator on 23 December, a testbed for storing and handling cryogenic liquid oxygen in orbit, a key step for future refuelling.",
-          "source": "Via Satellite",
-          "url": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/"
+          "headline": "Quiet launch week ahead of USSF-494",
+          "summary": "No major new missions over the weekend; the next big one is Falcon 9's national security launch from Vandenberg early on Wednesday (Irish time).",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
         }
       ]
     },
@@ -68,9 +62,9 @@
       "items": [
         {
           "headline": "Tonight in Cavan: poor",
-          "summary": "Sunset 16:12, dark by about 17:00, but cloud cover sits near 100% through the evening with passing light rain, only thinning to around 85% after 22:00. An 80%-lit waning gibbous Moon rises at 21:07 anyway, so it's a night for the sofa.",
+          "summary": "Sunset 16:13, but cloud cover stays at 75-92% all evening, only turning partly cloudy after midnight. A 69%-lit waning gibbous Moon rises at 22:35, so any late clear spells will be moonwashed. Low rain risk, at least.",
           "source": "Weather Underground",
-          "url": "https://www.wunderground.com/hourly/ie/cavan"
+          "url": "https://www.wunderground.com/hourly/ie/06/cavan"
         }
       ]
     },
@@ -78,26 +72,26 @@
       "title": "Gaming",
       "items": [
         {
-          "headline": "Helldivers 2 sets out its 2027 roadmap",
-          "summary": "Arrowhead's holiday message promises update 8.1.0 in January with new Terminid enemies and a booster rework, with teasers for the bigger 9.0.0 from March.",
+          "headline": "Hogwarts Legacy mod pushes multiplayer to 1,024 players",
+          "summary": "A PC fan mod called ArcaneMP reportedly supports more than a thousand players in one Hogwarts, something the official game never offered.",
           "source": "GamesHub",
-          "url": "https://www.gameshub.com/news/article/helldivers-2-2027-roadmap-holiday-message-2949202/"
+          "url": "https://www.gameshub.com/news/article/hogwarts-legacy-multiplayer-mod-1024-players-2949713/"
         },
         {
-          "headline": "Cyberpunk 2077 passes 40 million sales",
-          "summary": "Five years on, CD Projekt's RPG has cleared 40M copies and its daily Steam player peaks keep climbing, a healthy runway for the sequel. No new Project Orion news, though.",
+          "headline": "Persona director: his 'JRPG 3.0' is a while off",
+          "summary": "Katsura Hashino says his next RPG is in the works but an announcement is still some time away.",
           "source": "GamesHub",
-          "url": "https://www.gameshub.com/news/article/cyberpunk-2077-40-million-sales-player-peak-230-percent-2949071/"
+          "url": "https://www.gameshub.com/news/article/katsura-hashino-jrpg-3-0-new-rpg-2949783/"
         },
         {
-          "headline": "Epic lets outside AI coding assistants into Fortnite's UEFN editor",
-          "summary": "Creators can now plug external AI agents into the Unreal Assistant panel in UEFN, with some caveats on what they can touch.",
+          "headline": "Spike Chunsoft threatens action over Danganronpa 2x2 leak",
+          "summary": "Footage escaped about a month before launch, and the publisher says it will go after the uploaders.",
           "source": "GamesHub",
-          "url": "https://www.gameshub.com/news/article/uefn-external-ai-agents-unreal-assistant-2949548/"
+          "url": "https://www.gameshub.com/news/article/spike-chunsoft-danganronpa-2x2-leak-legal-action-2949710/"
         },
         {
           "headline": "Watchlist quiet",
-          "summary": "Nothing new on The Witcher 4, Witcher 3: Songs of the Past or Borderlands 4 over the holiday; studios are on Christmas break.",
+          "summary": "Still nothing new on The Witcher 4, Witcher 3: Songs of the Past, Project Orion or Borderlands 4 while the studios are on holiday.",
           "source": "Morning Brief",
           "url": "https://seanwork544.github.io/Morning-Brief/"
         }
@@ -107,8 +101,8 @@
       "title": "BJJ & Grappling",
       "items": [
         {
-          "headline": "Tsarukyan vs Chikadze in a submission-only match on 30 December",
-          "summary": "The UFC lightweight contender will close his 2026 against Giga Chikadze under sub-only grappling rules. A quiet holiday week otherwise on the competition circuit.",
+          "headline": "Quiet week; Tsarukyan vs Chikadze is the one to watch",
+          "summary": "No major results over the weekend. Wednesday's submission-only match between Arman Tsarukyan and Giga Chikadze is the last notable grappling bout of 2026.",
           "source": "AgentMMA",
           "url": "https://agentmma.com/news/94425-arman-tsarukyan-to-face-giga-chikadze-in-submission-only-grappling-match-decembe"
         }
@@ -118,16 +112,16 @@
       "title": "MMA",
       "items": [
         {
-          "headline": "Jake Paul reportedly broke his jaw in the Doumbé knockout",
-          "summary": "Update: on top of the concussion protocol, reports say Paul suffered a broken jaw in his sixth-round KO loss to Cédric Doumbé in Dubai, which would sideline him well into 2027.",
-          "source": "AgentMMA",
-          "url": "https://agentmma.com/news/94469-jake-paul-reportedly-suffers-broken-jaw-in-sixth-round-ko-loss-to-c-dric-doumb-i"
+          "headline": "Oktagon 100 in Prague tomorrow, with an Irish heavyweight on the card",
+          "summary": "Three title fights headline the milestone show: Jotko vs Muradov for middleweight gold, plus interim lightweight and Stand & Bang belts. Ireland's Will Fleury faces Daniel Škvor at 205 lb.",
+          "source": "LowKick MMA",
+          "url": "https://www.lowkickmma.com/three-title-fights-11-bouts-a-closer-look-at-oktagon-100/"
         },
         {
-          "headline": "Super RIZIN 6 closes the year in Nagoya on New Year's Eve",
-          "summary": "Unbeaten featherweight champ Razhabali Shaidulloev defends against Kyoma Akimoto in what's billed as his RIZIN farewell, with Luiz Gustavo vs Mikuru Asakura and a heavyweight GP final also on the card.",
-          "source": "AgentMMA",
-          "url": "https://agentmma.com/news/92330-rizin-sets-three-title-fights-for-super-rizin-6-on-new-year-s-eve-in-nagoya"
+          "headline": "No UFC until mid-January",
+          "summary": "After Super RIZIN 6 on New Year's Eve, the UFC returns on 16 January in Dallas with Rodriguez vs Garcia.",
+          "source": "Next Fight",
+          "url": "https://next-fight.com/en/event/ufc-fight-night-296-dallas"
         }
       ]
     },
@@ -135,20 +129,8 @@
       "title": "Motorsport",
       "items": [
         {
-          "headline": "Ferrari reportedly puts its team principal call on hold",
-          "summary": "Reports say Ferrari has paused its decision between Christian Horner and Massimo Rivola for the top job, so the saga drags into the new year.",
-          "source": "PlanetF1",
-          "url": "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision"
-        },
-        {
-          "headline": "Andy Cowell leaves Aston Martin",
-          "summary": "Aston Martin's team chief departs in a leadership shuffle, with the team confirming a new senior hire alongside the news.",
-          "source": "Formula 1",
-          "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l"
-        },
-        {
-          "headline": "2027 calendar takes shape: launches in February, Bahrain opener 14 March",
-          "summary": "Williams launches first on 8 Feb, Ferrari and Alpine on 17 Feb, with a joint livery event in Milan on 18 Feb, testing in Bahrain 24-27 Feb and the season opener there on 14 March.",
+          "headline": "Off-season lull",
+          "summary": "No fresh F1 or GT news over the weekend; Ferrari's team principal call remains on hold. Next dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.",
           "source": "PlanetF1",
           "url": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
         }

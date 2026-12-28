@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T06:20:00+00:00",
+  "headline": "AI-powered hacks are the story of the holiday week, Google puts a lock on Gemini's codebreaking, ISS crews are still wrestling a stuck coolant pump, and Oktagon brings its 100th card to Prague tomorrow with Ireland's Will Fleury on it.",
+  "upcoming": [
+    {"when": "Tue 29 Dec, 17:00", "what": "Oktagon 100 in Prague: Jotko vs Muradov (middleweight title), Ireland's Will Fleury vs Daniel Škvor"},
+    {"when": "Wed 30 Dec, 01:20", "what": "Falcon 9 USSF-494 national security launch from Vandenberg"},
+    {"when": "Wed 30 Dec", "what": "Arman Tsarukyan vs Giga Chikadze, submission-only grappling match"},
+    {"when": "Thu 31 Dec", "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"},
+    {"when": "Sat 16 Jan, ~22:00 prelims", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"},
+    {"when": "Tue 19 Jan", "what": "Atlas V launches the uncrewed Starliner-1 cargo flight to the ISS"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Google adds cryptanalysis guardrails to Gemini",
+          "summary": "DeepMind says its newest Gemini models will now refuse to help break widely used cryptography, and its usage policy bans that work outright.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "headline": "AI-driven attack hits 50+ Chinese payment firms",
+          "summary": "Caixin reports hackers used AI tools on Christmas Eve against settlement accounts tied to more than 50 third-party payment companies, with one losing several million yuan.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+        },
+        {
+          "headline": "SK hynix starts mass-producing HBM4E early",
+          "summary": "The memory maker has begun volume output of 8-layer 32GB HBM4E ahead of schedule, keeping pressure on Samsung in the AI accelerator memory race.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+        },
+        {
+          "headline": "AI agents now top the ARC-AGI-3 puzzle benchmark",
+          "summary": "Top scores on the puzzle-game benchmark climbed from under 1% in March to 100% by year end, roughly matching a typical human player.",
+          "source": "WinBuzzer",
+          "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "ISS coolant pump swap needs a second spacewalk",
+          "summary": "Update: the Christmas Eve spacewalk freed two of the failed pump's four ammonia lines before a stuck clamp stopped work. NASA pencilled a follow-up outing for Sunday; the crew is safe and the second cooling loop is running normally.",
+          "source": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/science-technology/nasa-plans-second-spacewalk-after-christmas-eve-repairs-fall-short/4170804"
+        },
+        {
+          "headline": "Quiet launch week ahead of USSF-494",
+          "summary": "No major new missions over the weekend; the next big one is Falcon 9's national security launch from Vandenberg early on Wednesday (Irish time).",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor",
+          "summary": "Sunset 16:13, but cloud cover stays at 75-92% all evening, only turning partly cloudy after midnight. A 69%-lit waning gibbous Moon rises at 22:35, so any late clear spells will be moonwashed. Low rain risk, at least.",
+          "source": "Weather Underground",
+          "url": "https://www.wunderground.com/hourly/ie/06/cavan"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Hogwarts Legacy mod pushes multiplayer to 1,024 players",
+          "summary": "A PC fan mod called ArcaneMP reportedly supports more than a thousand players in one Hogwarts, something the official game never offered.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/hogwarts-legacy-multiplayer-mod-1024-players-2949713/"
+        },
+        {
+          "headline": "Persona director: his 'JRPG 3.0' is a while off",
+          "summary": "Katsura Hashino says his next RPG is in the works but an announcement is still some time away.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/katsura-hashino-jrpg-3-0-new-rpg-2949783/"
+        },
+        {
+          "headline": "Spike Chunsoft threatens action over Danganronpa 2x2 leak",
+          "summary": "Footage escaped about a month before launch, and the publisher says it will go after the uploaders.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/spike-chunsoft-danganronpa-2x2-leak-legal-action-2949710/"
+        },
+        {
+          "headline": "Watchlist quiet",
+          "summary": "Still nothing new on The Witcher 4, Witcher 3: Songs of the Past, Project Orion or Borderlands 4 while the studios are on holiday.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet week; Tsarukyan vs Chikadze is the one to watch",
+          "summary": "No major results over the weekend. Wednesday's submission-only match between Arman Tsarukyan and Giga Chikadze is the last notable grappling bout of 2026.",
+          "source": "AgentMMA",
+          "url": "https://agentmma.com/news/94425-arman-tsarukyan-to-face-giga-chikadze-in-submission-only-grappling-match-decembe"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Oktagon 100 in Prague tomorrow, with an Irish heavyweight on the card",
+          "summary": "Three title fights headline the milestone show: Jotko vs Muradov for middleweight gold, plus interim lightweight and Stand & Bang belts. Ireland's Will Fleury faces Daniel Škvor at 205 lb.",
+          "source": "LowKick MMA",
+          "url": "https://www.lowkickmma.com/three-title-fights-11-bouts-a-closer-look-at-oktagon-100/"
+        },
+        {
+          "headline": "No UFC until mid-January",
+          "summary": "After Super RIZIN 6 on New Year's Eve, the UFC returns on 16 January in Dallas with Rodriguez vs Garcia.",
+          "source": "Next Fight",
+          "url": "https://next-fight.com/en/event/ufc-fight-night-296-dallas"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Off-season lull",
+          "summary": "No fresh F1 or GT news over the weekend; Ferrari's team principal call remains on hold. Next dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
+        }
+      ]
+    }
+  ]
+}

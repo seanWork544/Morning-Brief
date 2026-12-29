@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T06:10:16+00:00",
+  "headline": "ISS astronauts head out for a third spacewalk to finish the coolant pump swap, Washington's China chip controls are days from becoming law without Trump's signature, and Ireland's Will Fleury fights at Oktagon 100 in Prague tonight.",
+  "upcoming": [
+    {
+      "when": "Tue 29 Dec, 12:30",
+      "what": "Third ISS spacewalk (NET) to reconnect ammonia lines on the new cooling pump"
+    },
+    {
+      "when": "Tue 29 Dec, 17:00",
+      "what": "Oktagon 100 in Prague: Jotko vs Muradov (middleweight title), Vémola vs Narkun, Ireland's Will Fleury vs Daniel Škvor (DAZN in Ireland)"
+    },
+    {
+      "when": "Wed 30 Dec, 01:20",
+      "what": "Falcon 9 USSF-494 national security launch from Vandenberg"
+    },
+    {
+      "when": "Wed 30 Dec",
+      "what": "Arman Tsarukyan vs Giga Chikadze, submission-only grappling match"
+    },
+    {
+      "when": "Thu 31 Dec",
+      "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"
+    },
+    {
+      "when": "Sat 16 Jan, ~22:00 prelims",
+      "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "US chip export controls to become law without Trump's signature",
+          "summary": "Trump says he won't sign the unanimously passed package but won't veto it either, so it takes effect on 1 January. It requires location checks on exported advanced chips, toughens penalties and bars Nvidia Blackwell sales to China; Beijing has threatened retaliation.",
+          "source": "AP via Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+        },
+        {
+          "headline": "Asian chip stocks slide on the news",
+          "summary": "Samsung and SK hynix both fell roughly 3-4% on Monday as markets digested the tighter US rules, with data-centre names like Nebius and Oracle also lower.",
+          "source": "The CODEW",
+          "url": "https://www.thecodew.com/2026/12/daily-tech-brieifing-december-29-2026.html"
+        },
+        {
+          "headline": "Doubts reported over OpenAI's $1 trillion IPO ambitions",
+          "summary": "Reports say some prospective investors question whether slowing growth and rising compute costs can justify the mooted valuation. Treat as early chatter rather than hard news.",
+          "source": "AI News Brief",
+          "url": "https://www.ai-news-brief.info/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "New ISS cooling pump installed; third spacewalk today",
+          "summary": "Update: on Sunday Anil Menon and Joshua Kutryk cleared the stuck part, pulled the failed pump and fitted the 353 kg replacement, but ran out of time before reconnecting the ammonia lines. NASA has a third outing pencilled for no earlier than 12:30 Irish time today; the crew is safe on the remaining loop.",
+          "source": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed, leaning poor",
+          "summary": "Sunset about 16:14. A fresh hourly forecast for tonight wasn't available this morning and recent nights have been mostly cloudy, so check the sky after dark. The waning gibbous Moon (about 60% lit, last quarter on 30 Dec) rises near midnight, so the 18:00-23:00 window is darkest if it clears.",
+          "source": "Weather Underground",
+          "url": "https://www.wunderground.com/hourly/ie/06/cavan"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Fate/Extra Record shows off its arena ahead of January launch",
+          "summary": "Type-Moon's remake gets a new arena video; it lands 28 January on PC, PS4, PS5, Switch and Switch 2.",
+          "source": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-28-2026"
+        },
+        {
+          "headline": "American Truck Simulator teases North Dakota",
+          "summary": "SCS Software shared fresh screenshots of the next map expansion; still no release date.",
+          "source": "SCS Software",
+          "url": "https://blog.scssoft.com/2026/12/north-dakota-guess-where-we-are.html"
+        },
+        {
+          "headline": "Watchlist quiet",
+          "summary": "Nothing new on The Witcher 4, Witcher 3: Songs of the Past, Project Orion or Borderlands 4 over the holidays; a genuinely slow news week.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Tsarukyan vs Chikadze tomorrow closes the grappling year",
+          "summary": "No new results since the weekend. Wednesday's submission-only match between Arman Tsarukyan and Giga Chikadze is the last notable bout of 2026.",
+          "source": "Agent MMA",
+          "url": "https://agentmma.com/news/94425-arman-tsarukyan-to-face-giga-chikadze-in-submission-only-grappling-match-decembe"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Oktagon 100 tonight: Fleury's rematch with Škvor",
+          "summary": "The milestone card starts at 17:00 Irish time in Prague, live on DAZN. Jotko vs Muradov headlines for middleweight gold, with Vémola vs Narkun and an interim lightweight title fight also on the bill.",
+          "source": "LowKick MMA",
+          "url": "https://www.lowkickmma.com/oktagon-100-start-time-and-how-to-watch/"
+        },
+        {
+          "headline": "Fleury already booked for March",
+          "summary": "Whatever happens tonight, the Irish heavyweight is lined up for a rematch with Lazar Todev at Oktagon 104 in Ostrava on 6 March.",
+          "source": "Cageside Press",
+          "url": "https://cagesidepress.com/2026/12/07/will-fleury-lazar-todev-oktagon-104/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Off-season lull continues",
+          "summary": "No fresh F1 or GT news over the holidays. Next dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.",
+          "source": "PlanetF1",
+          "url": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
+        }
+      ]
+    }
+  ]
+}

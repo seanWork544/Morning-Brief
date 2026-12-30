@@ -1,140 +1,42 @@
 {
-  "date": "2026-12-29",
-  "generated": "2026-12-29T06:10:16+00:00",
-  "headline": "ISS astronauts head out for a third spacewalk to finish the coolant pump swap, Washington's China chip controls are days from becoming law without Trump's signature, and Ireland's Will Fleury fights at Oktagon 100 in Prague tonight.",
+  "date": "2026-12-30",
+  "generated": "2026-12-30T06:10:34+00:00",
+  "headline": "The ISS has its cooling back after a third spacewalk, Ireland's Will Fleury choked out Daniel Škvor in round one at Oktagon 100, and Anthropic switched off a Claude Desktop device-profiling test after a privacy backlash.",
   "upcoming": [
-    {
-      "when": "Tue 29 Dec, 12:30",
-      "what": "Third ISS spacewalk (NET) to reconnect ammonia lines on the new cooling pump"
-    },
-    {
-      "when": "Tue 29 Dec, 17:00",
-      "what": "Oktagon 100 in Prague: Jotko vs Muradov (middleweight title), Vémola vs Narkun, Ireland's Will Fleury vs Daniel Škvor (DAZN in Ireland)"
-    },
-    {
-      "when": "Wed 30 Dec, 01:20",
-      "what": "Falcon 9 USSF-494 national security launch from Vandenberg"
-    },
-    {
-      "when": "Wed 30 Dec",
-      "what": "Arman Tsarukyan vs Giga Chikadze, submission-only grappling match"
-    },
-    {
-      "when": "Thu 31 Dec",
-      "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"
-    },
-    {
-      "when": "Sat 16 Jan, ~22:00 prelims",
-      "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"
-    }
+    {"when": "Wed 30 Dec, 15:00", "what": "Hype Armenia in Yerevan: Arman Tsarukyan vs Giga Chikadze (submission-only grappling), Mousasi vs Shara Magomedov"},
+    {"when": "Thu 31 Dec", "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"},
+    {"when": "Sat 3 – Sun 4 Jan, pre-dawn", "what": "Quadrantid meteor shower peak, with only a thin waning Moon in the way"},
+    {"when": "Sat 16 Jan", "what": "Oktagon 101 in Stuttgart"},
+    {"when": "Sat 16 Jan, ~22:00 prelims", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"}
   ],
   "sections": [
-    {
-      "title": "Tech",
-      "items": [
-        {
-          "headline": "US chip export controls to become law without Trump's signature",
-          "summary": "Trump says he won't sign the unanimously passed package but won't veto it either, so it takes effect on 1 January. It requires location checks on exported advanced chips, toughens penalties and bars Nvidia Blackwell sales to China; Beijing has threatened retaliation.",
-          "source": "AP via Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
-        },
-        {
-          "headline": "Asian chip stocks slide on the news",
-          "summary": "Samsung and SK hynix both fell roughly 3-4% on Monday as markets digested the tighter US rules, with data-centre names like Nebius and Oracle also lower.",
-          "source": "The CODEW",
-          "url": "https://www.thecodew.com/2026/12/daily-tech-brieifing-december-29-2026.html"
-        },
-        {
-          "headline": "Doubts reported over OpenAI's $1 trillion IPO ambitions",
-          "summary": "Reports say some prospective investors question whether slowing growth and rising compute costs can justify the mooted valuation. Treat as early chatter rather than hard news.",
-          "source": "AI News Brief",
-          "url": "https://www.ai-news-brief.info/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
-        }
-      ]
-    },
-    {
-      "title": "Science & Space",
-      "items": [
-        {
-          "headline": "New ISS cooling pump installed; third spacewalk today",
-          "summary": "Update: on Sunday Anil Menon and Joshua Kutryk cleared the stuck part, pulled the failed pump and fitted the 353 kg replacement, but ran out of time before reconnecting the ammonia lines. NASA has a third outing pencilled for no earlier than 12:30 Irish time today; the crew is safe on the remaining loop.",
-          "source": "Anadolu Agency",
-          "url": "https://aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
-        }
-      ]
-    },
-    {
-      "title": "Stargazing",
-      "items": [
-        {
-          "headline": "Tonight in Cavan: mixed, leaning poor",
-          "summary": "Sunset about 16:14. A fresh hourly forecast for tonight wasn't available this morning and recent nights have been mostly cloudy, so check the sky after dark. The waning gibbous Moon (about 60% lit, last quarter on 30 Dec) rises near midnight, so the 18:00-23:00 window is darkest if it clears.",
-          "source": "Weather Underground",
-          "url": "https://www.wunderground.com/hourly/ie/06/cavan"
-        }
-      ]
-    },
-    {
-      "title": "Gaming",
-      "items": [
-        {
-          "headline": "Fate/Extra Record shows off its arena ahead of January launch",
-          "summary": "Type-Moon's remake gets a new arena video; it lands 28 January on PC, PS4, PS5, Switch and Switch 2.",
-          "source": "Simulation Daily",
-          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-28-2026"
-        },
-        {
-          "headline": "American Truck Simulator teases North Dakota",
-          "summary": "SCS Software shared fresh screenshots of the next map expansion; still no release date.",
-          "source": "SCS Software",
-          "url": "https://blog.scssoft.com/2026/12/north-dakota-guess-where-we-are.html"
-        },
-        {
-          "headline": "Watchlist quiet",
-          "summary": "Nothing new on The Witcher 4, Witcher 3: Songs of the Past, Project Orion or Borderlands 4 over the holidays; a genuinely slow news week.",
-          "source": "Morning Brief",
-          "url": "https://seanwork544.github.io/Morning-Brief/"
-        }
-      ]
-    },
-    {
-      "title": "BJJ & Grappling",
-      "items": [
-        {
-          "headline": "Tsarukyan vs Chikadze tomorrow closes the grappling year",
-          "summary": "No new results since the weekend. Wednesday's submission-only match between Arman Tsarukyan and Giga Chikadze is the last notable bout of 2026.",
-          "source": "Agent MMA",
-          "url": "https://agentmma.com/news/94425-arman-tsarukyan-to-face-giga-chikadze-in-submission-only-grappling-match-decembe"
-        }
-      ]
-    },
-    {
-      "title": "MMA",
-      "items": [
-        {
-          "headline": "Oktagon 100 tonight: Fleury's rematch with Škvor",
-          "summary": "The milestone card starts at 17:00 Irish time in Prague, live on DAZN. Jotko vs Muradov headlines for middleweight gold, with Vémola vs Narkun and an interim lightweight title fight also on the bill.",
-          "source": "LowKick MMA",
-          "url": "https://www.lowkickmma.com/oktagon-100-start-time-and-how-to-watch/"
-        },
-        {
-          "headline": "Fleury already booked for March",
-          "summary": "Whatever happens tonight, the Irishman is lined up for a rematch with Lazar Todev at Oktagon 104 in Ostrava on 6 March.",
-          "source": "Cageside Press",
-          "url": "https://cagesidepress.com/2026/12/07/will-fleury-lazar-todev-oktagon-104/"
-        }
-      ]
-    },
-    {
-      "title": "Motorsport",
-      "items": [
-        {
-          "headline": "Off-season lull continues",
-          "summary": "No fresh F1 or GT news over the holidays. Next dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.",
-          "source": "PlanetF1",
-          "url": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
-        }
-      ]
-    }
+    {"title": "Tech", "items": [
+      {"headline": "Anthropic pulls Claude Desktop device-scanning test after backlash", "summary": "Users found a module in the Claude desktop app collecting device metadata; Anthropic says it was a fraud test aimed at account farms and resellers, didn't read chats, and has now been disabled for everyone, with an apology.", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"},
+      {"headline": "Ansible Galaxy compromised via zero-day", "summary": "The Ansible content registry has been offline since 26 December after attackers exploited an unpatched flaw. Worth checking any automation pipelines that pulled roles or collections recently.", "source": "Lava Security", "url": "https://lava.security/blog/ansible-galaxy-compromise"},
+      {"headline": "Ant Group-founded robotics startup Robbyant raises about $840M", "summary": "A huge Series A for the embodied-AI firm, another sign of money pouring into humanoid and general-purpose robotics heading into 2027.", "source": "Reuters", "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"},
+      {"headline": "Windows 3.1 source code surfaces on the Internet Archive", "summary": "The code reportedly turned up on an old IBM OS/2 disc image, a treat for retro-computing archaeologists.", "source": "Notebookcheck", "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html"}
+    ]},
+    {"title": "Science & Space", "items": [
+      {"headline": "ISS cooling Loop B restored after third spacewalk", "summary": "Update: Anil Menon and Joshua Kutryk spent about 6.5 hours outside on Tuesday reconnecting four ammonia lines to the new pump and stowing the failed one. NASA says the loop is working normally again; systems shut down since 21 December will be powered back up over the coming days.", "source": "Orbital Wire", "url": "https://orbital-wire.com/agency-program-news/iss-cooling-loop-b-repaired-third-spacewalk/"}
+    ]},
+    {"title": "Stargazing", "items": [
+      {"headline": "Tonight in Cavan: poor", "summary": "Sunset 16:15. The forecast shows showers and cloud through the evening (around 80% rain chance, 3°C), so prospects are slim. The Moon reaches last quarter today and rises around midnight; if a gap opens, 18:00-23:00 is the darkest window. Better hope rests on the Quadrantids this weekend.", "source": "Met Office", "url": "https://weather.metoffice.gov.uk/forecast/gcdg3rxbj"}
+    ]},
+    {"title": "Gaming", "items": [
+      {"headline": "Witcher 4 promises creepier, trackable monsters", "summary": "Watchlist: in a holiday interview, director Sebastian Kalemba said monster hunting will go deeper, with new creatures, reworked classics like drowners, and tracking by sound, scent and surroundings.", "source": "iXBT Games (via PC Gamer)", "url": "https://ixbt.games/en/news/2026/12/24/cd-projekt-red-promises-to-make-monsters-in-the-witcher-4-truly-creepy-and-realistic.html"},
+      {"headline": "Hideaki Itsuno hopes to reveal his new game in 2027", "summary": "The Devil May Cry and Dragon's Dogma director, now at his own studio, says he aims to announce his next project next year.", "source": "GamesHub", "url": "https://www.gameshub.com/news/article/hideaki-itsuno-new-game-2027-announcement-2949960/"},
+      {"headline": "Mod adds split-screen co-op to the original Dead Rising on PC", "summary": "A fan mod brings local co-op to the 2006 zombie classic, something Capcom never shipped.", "source": "GamesHub", "url": "https://www.gameshub.com/news/article/dead-rising-co-op-mod-pc-2950206/"}
+    ]},
+    {"title": "BJJ & Grappling", "items": [
+      {"headline": "Tsarukyan vs Chikadze headlines Hype Armenia today", "summary": "The submission-only main event in Yerevan starts around 15:00 Irish time, with Gegard Mousasi vs Shara Magomedov in a grappling co-main after Monday's press-conference brawl between Magomedov and Chikadze (since patched up with a handshake).", "source": "Boxing News", "url": "https://boxingnews.com/news/tsarukyan-chikadze-hype-armenia-card"}
+    ]},
+    {"title": "MMA", "items": [
+      {"headline": "Fleury submits Škvor in round one at Oktagon 100", "summary": "Ireland's Will Fleury won the rematch by rear-naked choke at 4:02 of the first in Prague. He's lined up to face Lazar Todev at Oktagon 104 on 6 March.", "source": "Fight.tv", "url": "https://www.fight.tv/post/oktagon-100-results-muradov-vs-jotko"},
+      {"headline": "Muradov unifies middleweight gold; Narkun stops Vémola", "summary": "Makhmud Muradov survived an early knockdown to outpoint Krzysztof Jotko and become a two-belt champ, while Tomasz Narkun finished Karlos Vémola in round one. Vladimír Lengál's spinning back elbow KO stole the show.", "source": "Middle Easy", "url": "https://middleeasy.com/mma-news/makhmud-muradov-krzysztof-jotko-oktagon100-title-highlights/"},
+      {"headline": "Fiziev vs Ribovics to headline UFC Vegas on 27 February", "summary": "A lightweight slugfest booked for the Apex. Elsewhere, McGregor posted training clips promising a 2027 return as he recovers from knee surgery.", "source": "SI via Yahoo Sports", "url": "https://sports.yahoo.com/mma/articles/ufc-announces-banger-main-event-143001323.html"}
+    ]},
+    {"title": "Motorsport", "items": [
+      {"headline": "Off-season: rumours only", "summary": "No confirmed F1 or GT news in the last day, just silly-season chatter about Ferrari and Aston Martin leadership. Next fixed dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.", "source": "GPblog", "url": "https://www.gpblog.com/nl/live/f1-live-verstappen-krijgt-update-van-ford-lambiase-naar-mclaren"}
+    ]}
   ]
 }

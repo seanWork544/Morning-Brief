@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T06:27:00+00:00",
+  "headline": "A frosty, showery New Year's Eve for Cavan, SpaceX is still riding high on its first Starship double catch, and a Steam AI row shows how fast players can turn on a game.",
+  "upcoming": [
+    {
+      "when": "Thu 31 Dec",
+      "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"
+    },
+    {
+      "when": "Sat 2 Jan, 17:38",
+      "what": "SpaceX Falcon 9 launches 27 Starlink satellites from Vandenberg"
+    },
+    {
+      "when": "Sat 3 – Sun 4 Jan, pre-dawn",
+      "what": "Quadrantid meteor shower peak"
+    },
+    {
+      "when": "Sun 10 Jan, 23:00",
+      "what": "Japan's H3 rocket launches a reconnaissance satellite from Tanegashima"
+    },
+    {
+      "when": "Sat 16 Jan",
+      "what": "Oktagon 101 in Stuttgart"
+    },
+    {
+      "when": "Sat 16 Jan, ~22:00 prelims",
+      "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Quiet holiday week: no major new launches",
+          "summary": "The last day of the year is light on fresh tech news; yesterday's big stories (the Claude Desktop scanner rollback and the Ansible Galaxy compromise) are still the ones to watch for follow-ups.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship's double catch caps SpaceX's year",
+          "summary": "Flight 16 saw the tower catch the first Version 3 Super Heavy booster on 21 December, then the ship itself after orbit and 24 Starlink deployments the next day: the first time both stages came home from one flight.",
+          "source": "Astronomy",
+          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/"
+        },
+        {
+          "headline": "Vega C puts Italy's IRIDE radar satellites in orbit",
+          "summary": "Avio's rocket flew from French Guiana on Monday with six synthetic-aperture radar satellites for Italy's Earth-observation constellation; a classified Space Force Falcon 9 mission followed from Vandenberg on Tuesday night.",
+          "source": "Astronomy",
+          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed",
+          "summary": "Met Éireann expects a freezing night with scattered showers and clear spells between them, frost and ice inland; dark from about 17:00. The waning Moon (near last quarter) rises around midnight, so the early evening is your window if a gap opens. Check the radar before heading out.",
+          "source": "The Irish Times / Met Éireann",
+          "url": "https://www.irishtimes.com/ireland/2026/12/28/cold-snap-with-possible-hail-and-sleet-to-follow-warmest-christmas-on-record/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Marbles on Stream dev won't drop AI tools as Steam rating sinks to 11%",
+          "summary": "Pixel by Pixel Studios is standing by its generative-AI tools despite a review-bombing campaign and boycott that has gutted the game's Steam score.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/marbles-on-stream-ai-backlash-dev-refuses-backdown-2950541/"
+        },
+        {
+          "headline": "Xbox reveals Lunar New Year special edition controller",
+          "summary": "The fourth and final controller in the Breaker Series costs US$79.99, with pre-orders open now.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/xbox-lunar-new-year-special-edition-controller-price-pre-orders-2950538/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Tsarukyan vs Chikadze: result not yet confirmed",
+          "summary": "The submission-only match headlined Hype Armenia in Yerevan last night, but no reliable result was published by this morning. It'll be in tomorrow's brief.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/mma/articles/tsarukyan_headlines_hype_armenia_against_chikadze/s1_17349_44766791"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Super RIZIN 6 closes the year in Nagoya today",
+          "summary": "Shaidulloev defends featherweight gold against Akimoto, with Gustavo vs Asakura also on the card. No Irish or UK fighters are on it; UFC's next card is 16 January in Dallas.",
+          "source": "MMA Sucka",
+          "url": "https://mmasucka.com/news/arman-tsarukyan-vs-giga-chikadze-set-for-hype-armenia-on-december-30/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Off-season: nothing new",
+          "summary": "No F1, GT or endurance news of substance in the last 24 hours; testing and the 2027 season build-up resume in the new year.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    }
+  ]
+}

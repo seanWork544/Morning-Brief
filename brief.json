@@ -1,42 +1,122 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T06:10:34+00:00",
-  "headline": "The ISS has its cooling back after a third spacewalk, Ireland's Will Fleury choked out Daniel Škvor in round one at Oktagon 100, and Anthropic switched off a Claude Desktop device-profiling test after a privacy backlash.",
+  "date": "2026-12-31",
+  "generated": "2026-12-31T06:27:00+00:00",
+  "headline": "A frosty, showery New Year's Eve for Cavan, SpaceX is still riding high on its first Starship double catch, and a Steam AI row shows how fast players can turn on a game.",
   "upcoming": [
-    {"when": "Wed 30 Dec, 15:00", "what": "Hype Armenia in Yerevan: Arman Tsarukyan vs Giga Chikadze (submission-only grappling), Mousasi vs Shara Magomedov"},
-    {"when": "Thu 31 Dec", "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"},
-    {"when": "Sat 3 – Sun 4 Jan, pre-dawn", "what": "Quadrantid meteor shower peak, with only a thin waning Moon in the way"},
-    {"when": "Sat 16 Jan", "what": "Oktagon 101 in Stuttgart"},
-    {"when": "Sat 16 Jan, ~22:00 prelims", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"}
+    {
+      "when": "Thu 31 Dec",
+      "what": "Super RIZIN 6 in Nagoya: Shaidulloev vs Akimoto (featherweight title), Gustavo vs Asakura"
+    },
+    {
+      "when": "Sat 2 Jan, 17:38",
+      "what": "SpaceX Falcon 9 launches 27 Starlink satellites from Vandenberg"
+    },
+    {
+      "when": "Sat 3 – Sun 4 Jan, pre-dawn",
+      "what": "Quadrantid meteor shower peak"
+    },
+    {
+      "when": "Sun 10 Jan, 23:00",
+      "what": "Japan's H3 rocket launches a reconnaissance satellite from Tanegashima"
+    },
+    {
+      "when": "Sat 16 Jan",
+      "what": "Oktagon 101 in Stuttgart"
+    },
+    {
+      "when": "Sat 16 Jan, ~22:00 prelims",
+      "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas"
+    }
   ],
   "sections": [
-    {"title": "Tech", "items": [
-      {"headline": "Anthropic pulls Claude Desktop device-scanning test after backlash", "summary": "Users found a module in the Claude desktop app collecting device metadata; Anthropic says it was a fraud test aimed at account farms and resellers, didn't read chats, and has now been disabled for everyone, with an apology.", "source": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"},
-      {"headline": "Ansible Galaxy compromised via zero-day", "summary": "The Ansible content registry has been offline since 26 December after attackers exploited an unpatched flaw. Worth checking any automation pipelines that pulled roles or collections recently.", "source": "Lava Security", "url": "https://lava.security/blog/ansible-galaxy-compromise"},
-      {"headline": "Ant Group-founded robotics startup Robbyant raises about $840M", "summary": "A huge Series A for the embodied-AI firm, another sign of money pouring into humanoid and general-purpose robotics heading into 2027.", "source": "Reuters", "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"},
-      {"headline": "Windows 3.1 source code surfaces on the Internet Archive", "summary": "The code reportedly turned up on an old IBM OS/2 disc image, a treat for retro-computing archaeologists.", "source": "Notebookcheck", "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html"}
-    ]},
-    {"title": "Science & Space", "items": [
-      {"headline": "ISS cooling Loop B restored after third spacewalk", "summary": "Update: Anil Menon and Joshua Kutryk spent about 6.5 hours outside on Tuesday reconnecting four ammonia lines to the new pump and stowing the failed one. NASA says the loop is working normally again; systems shut down since 21 December will be powered back up over the coming days.", "source": "Orbital Wire", "url": "https://orbital-wire.com/agency-program-news/iss-cooling-loop-b-repaired-third-spacewalk/"}
-    ]},
-    {"title": "Stargazing", "items": [
-      {"headline": "Tonight in Cavan: poor", "summary": "Sunset 16:15. The forecast shows showers and cloud through the evening (around 80% rain chance, 3°C), so prospects are slim. The Moon reaches last quarter today and rises around midnight; if a gap opens, 18:00-23:00 is the darkest window. Better hope rests on the Quadrantids this weekend.", "source": "Met Office", "url": "https://weather.metoffice.gov.uk/forecast/gcdg3rxbj"}
-    ]},
-    {"title": "Gaming", "items": [
-      {"headline": "Witcher 4 promises creepier, trackable monsters", "summary": "Watchlist: in a holiday interview, director Sebastian Kalemba said monster hunting will go deeper, with new creatures, reworked classics like drowners, and tracking by sound, scent and surroundings.", "source": "iXBT Games (via PC Gamer)", "url": "https://ixbt.games/en/news/2026/12/24/cd-projekt-red-promises-to-make-monsters-in-the-witcher-4-truly-creepy-and-realistic.html"},
-      {"headline": "Hideaki Itsuno hopes to reveal his new game in 2027", "summary": "The Devil May Cry and Dragon's Dogma director, now at his own studio, says he aims to announce his next project next year.", "source": "GamesHub", "url": "https://www.gameshub.com/news/article/hideaki-itsuno-new-game-2027-announcement-2949960/"},
-      {"headline": "Mod adds split-screen co-op to the original Dead Rising on PC", "summary": "A fan mod brings local co-op to the 2006 zombie classic, something Capcom never shipped.", "source": "GamesHub", "url": "https://www.gameshub.com/news/article/dead-rising-co-op-mod-pc-2950206/"}
-    ]},
-    {"title": "BJJ & Grappling", "items": [
-      {"headline": "Tsarukyan vs Chikadze headlines Hype Armenia today", "summary": "The submission-only main event in Yerevan starts around 15:00 Irish time, with Gegard Mousasi vs Shara Magomedov in a grappling co-main after Monday's press-conference brawl between Magomedov and Chikadze (since patched up with a handshake).", "source": "Boxing News", "url": "https://boxingnews.com/news/tsarukyan-chikadze-hype-armenia-card"}
-    ]},
-    {"title": "MMA", "items": [
-      {"headline": "Fleury submits Škvor in round one at Oktagon 100", "summary": "Ireland's Will Fleury won the rematch by rear-naked choke at 4:02 of the first in Prague. He's lined up to face Lazar Todev at Oktagon 104 on 6 March.", "source": "Fight.tv", "url": "https://www.fight.tv/post/oktagon-100-results-muradov-vs-jotko"},
-      {"headline": "Muradov unifies middleweight gold; Narkun stops Vémola", "summary": "Makhmud Muradov survived an early knockdown to outpoint Krzysztof Jotko and become a two-belt champ, while Tomasz Narkun finished Karlos Vémola in round one. Vladimír Lengál's spinning back elbow KO stole the show.", "source": "Middle Easy", "url": "https://middleeasy.com/mma-news/makhmud-muradov-krzysztof-jotko-oktagon100-title-highlights/"},
-      {"headline": "Fiziev vs Ribovics to headline UFC Vegas on 27 February", "summary": "A lightweight slugfest booked for the Apex. Elsewhere, McGregor posted training clips promising a 2027 return as he recovers from knee surgery.", "source": "SI via Yahoo Sports", "url": "https://sports.yahoo.com/mma/articles/ufc-announces-banger-main-event-143001323.html"}
-    ]},
-    {"title": "Motorsport", "items": [
-      {"headline": "Off-season: rumours only", "summary": "No confirmed F1 or GT news in the last day, just silly-season chatter about Ferrari and Aston Martin leadership. Next fixed dates: Williams launch 8 Feb, Bahrain testing 24-27 Feb, season opener 14 March.", "source": "GPblog", "url": "https://www.gpblog.com/nl/live/f1-live-verstappen-krijgt-update-van-ford-lambiase-naar-mclaren"}
-    ]}
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "Quiet holiday week: no major new launches",
+          "summary": "The last day of the year is light on fresh tech news; yesterday's big stories (the Claude Desktop scanner rollback and the Ansible Galaxy compromise) are still the ones to watch for follow-ups.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship's double catch caps SpaceX's year",
+          "summary": "Flight 16 saw the tower catch the first Version 3 Super Heavy booster on 21 December, then the ship itself after orbit and 24 Starlink deployments the next day: the first time both stages came home from one flight.",
+          "source": "Astronomy",
+          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/"
+        },
+        {
+          "headline": "Vega C puts Italy's IRIDE radar satellites in orbit",
+          "summary": "Avio's rocket flew from French Guiana on Monday with six synthetic-aperture radar satellites for Italy's Earth-observation constellation; a classified Space Force Falcon 9 mission followed from Vandenberg on Tuesday night.",
+          "source": "Astronomy",
+          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed",
+          "summary": "Met Éireann expects a freezing night with scattered showers and clear spells between them, frost and ice inland; dark from about 17:00. The waning Moon (near last quarter) rises around midnight, so the early evening is your window if a gap opens. Check the radar before heading out.",
+          "source": "The Irish Times / Met Éireann",
+          "url": "https://www.irishtimes.com/ireland/2026/12/28/cold-snap-with-possible-hail-and-sleet-to-follow-warmest-christmas-on-record/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "Marbles on Stream dev won't drop AI tools as Steam rating sinks to 11%",
+          "summary": "Pixel by Pixel Studios is standing by its generative-AI tools despite a review-bombing campaign and boycott that has gutted the game's Steam score.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/marbles-on-stream-ai-backlash-dev-refuses-backdown-2950541/"
+        },
+        {
+          "headline": "Xbox reveals Lunar New Year special edition controller",
+          "summary": "The fourth and final controller in the Breaker Series costs US$79.99, with pre-orders open now.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/xbox-lunar-new-year-special-edition-controller-price-pre-orders-2950538/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Tsarukyan vs Chikadze: result not yet confirmed",
+          "summary": "The submission-only match headlined Hype Armenia in Yerevan last night, but no reliable result was published by this morning. It'll be in tomorrow's brief.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/mma/articles/tsarukyan_headlines_hype_armenia_against_chikadze/s1_17349_44766791"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Super RIZIN 6 closes the year in Nagoya today",
+          "summary": "Shaidulloev defends featherweight gold against Akimoto, with Gustavo vs Asakura also on the card. No Irish or UK fighters are on it; UFC's next card is 16 January in Dallas.",
+          "source": "MMA Sucka",
+          "url": "https://mmasucka.com/news/arman-tsarukyan-vs-giga-chikadze-set-for-hype-armenia-on-december-30/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Off-season: nothing new",
+          "summary": "No F1, GT or endurance news of substance in the last 24 hours; testing and the 2027 season build-up resume in the new year.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    }
   ]
 }

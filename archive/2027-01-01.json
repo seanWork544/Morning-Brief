@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01T06:20:00+00:00",
+  "headline": "Shaidullaev and Sabatello keep their belts as Shinya Aoki bows out at Super RIZIN 6, Shara Bullet chokes out Mousasi in Yerevan, and a frosty New Year's night could give Cavan clear skies.",
+  "upcoming": [
+    {"when": "Sat 2 Jan, 17:38", "what": "SpaceX Falcon 9 launches 27 Starlink satellites from Vandenberg"},
+    {"when": "Sat 3 – Sun 4 Jan, pre-dawn", "what": "Quadrantid meteor shower peak"},
+    {"when": "Mon 4 – Tue 5 Jan", "what": "CES warm-up: Samsung First Look (4 Jan), Nvidia's Jensen Huang media session (5 Jan)"},
+    {"when": "Wed 6 – Sat 9 Jan", "what": "CES 2027 in Las Vegas"},
+    {"when": "Sun 10 Jan, 23:00", "what": "Japan's H3 rocket launches a reconnaissance satellite from Tanegashima"},
+    {"when": "Sat 16 Jan, ~22:00 prelims", "what": "UFC Fight Night: Rodriguez vs Garcia in Dallas (Oktagon 101 in Stuttgart the same night)"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "CES 2027 preview: pricier PCs, humanoid robots and Jensen's return",
+          "summary": "Next week's show is shaping up around AI-driven memory shortages pushing laptop and RAM prices up, Samsung's first factory humanoid robot, and an Nvidia media session with Jensen Huang on 5 January ahead of the 6 January opening.",
+          "source": "Cybernews",
+          "url": "https://cybernews.com/events/ces/ces-2027-preview-jensens-comeback-price-hikes-and-the-rise-of-physical-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Quiet New Year's Day in orbit",
+          "summary": "No notable launches or discoveries landed over the holiday; the next flight is a Starlink batch from Vandenberg on Saturday evening, and CES and the Quadrantids fill the coming week.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: mixed to good",
+          "summary": "Met Éireann's outlook has showers fading through New Year's Day, then a cold night down to about -2C with widespread frost, so clearer spells are likely. Dark from roughly 17:00; the waning crescent Moon (about 38% lit) doesn't rise until the small hours, giving you a dark window from early evening to around 02:00. Dress for ice.",
+          "source": "Irish Examiner / Met Éireann",
+          "url": "https://www.irishexaminer.com/news/arid-41954842.html"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "PS Plus opens 2027 with four games, led by Ghost of Yōtei Legends",
+          "summary": "Sony has named January's monthly PlayStation Plus line-up, with the multiplayer Legends mode of Ghost of Yōtei as the headline pick.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/ps-plus-january-2027-monthly-games-announced-2950822/"
+        },
+        {
+          "headline": "Fans release an unofficial native PC port of Killzone 3",
+          "summary": "A community project has brought the PS3 shooter to PC as a native port rather than an emulator build; it's unofficial, so expect rough edges.",
+          "source": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/killzone-3-unofficial-pc-port-k3xpc-2950825/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Shara Bullet ninja-chokes Gegard Mousasi in under a minute at Hype Armenia",
+          "summary": "Shara Magomedov stepped into the main event of the submission-only grappling card in Yerevan and caught Mousasi in a ninja choke off a takedown attempt almost straight away; Mousasi was put out before he could tap.",
+          "source": "LowKick MMA",
+          "url": "https://www.lowkickmma.com/watch-shara-bullet-puts-gegard-mousasi-to-sleep-without-giving-him-a-chance-to-tap-at-hype-armenia/"
+        },
+        {
+          "headline": "Tsarukyan vs Chikadze scrapped hours before the show",
+          "summary": "Giga Chikadze pulled out shortly before the event, reportedly hurt in his press-conference scuffle with Magomedov, and Tsarukyan apologised to the home crowd. This resolves yesterday's open question.",
+          "source": "Boxing News",
+          "url": "https://boxingnews.com/news/arman-tsarukyan-hype-armenia-cancelled"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "Shaidullaev submits Akimoto to stay unbeaten at Super RIZIN 6",
+          "summary": "The featherweight champion finished Kyoma Akimoto with a rear-naked choke in round three in Nagoya, and Danny Sabatello kept the bantamweight belt with a 29-28 unanimous decision over Yrysbek Tilenov.",
+          "source": "UFCalendar",
+          "url": "https://www.ufcalendar.com/blog/super-rizin-6-results-shaidullaev-akimoto-sabatello-aoki"
+        },
+        {
+          "headline": "Shinya Aoki retires with a win; Kuziutina takes the super atomweight title",
+          "summary": "Aoki closed his MMA career with a decision over Taisei Sakuraba, Kazushi's son, while Natalia Kuziutina outpointed Saori Oshima for the vacant belt. Karamov vs Mitsui was ruled a no contest after Karamov missed weight.",
+          "source": "F4W/WON",
+          "url": "https://www.f4wonline.com/news/mma/super-rizin-6-results-shinya-aoki-wins-retirement-fight/"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "Off-season: nothing new",
+          "summary": "F1 and GT racing are in the winter break with no fresh news over the holiday; the 2027 calendar kicks off with pre-season testing later in the winter.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    }
+  ]
+}

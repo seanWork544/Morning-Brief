@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02T06:24:00+00:00",
+  "headline": "CES TVs leak out early with brighter-than-ever panels, F1 publishes the rulebook changes for 2027, the Quadrantids peak on Sunday night, and Cavan's sky stays cloudy tonight.",
+  "upcoming": [
+    {"when": "Sun 3 – Mon 4 Jan, after midnight", "what": "Quadrantid meteor shower peak (maximum around 03:25 on the 4th)"},
+    {"when": "Mon 4 Jan", "what": "Samsung's 'The First Look' CES keynote"},
+    {"when": "Tue 5 Jan", "what": "CES press day: LG, Hisense and Nvidia's Jensen Huang"},
+    {"when": "Wed 6 – Sat 9 Jan", "what": "CES 2027 in Las Vegas"},
+    {"when": "Thu 15 Jan", "what": "Stranger Than Heaven (RGG Studio) launches on PC, PS5 and Xbox"},
+    {"when": "Sat 16 Jan, late evening", "what": "UFC Dallas: Yair Rodriguez vs Steve Garcia"}
+  ],
+  "sections": [
+    {
+      "title": "Tech",
+      "items": [
+        {
+          "headline": "CES TV wars start early: LG, Hisense and Samsung show their hands",
+          "summary": "LG has previewed a 116-inch four-colour Micro RGB set with up to 180Hz, Hisense is adding a cyan primary to its RGB Mini LED, and Samsung Display claims a QD-OLED panel reaching 5,200 nits, all ahead of next week's keynotes.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        }
+      ]
+    },
+    {
+      "title": "Science & Space",
+      "items": [
+        {
+          "headline": "Starship's first Florida launch is pencilled in for this month",
+          "summary": "Musk has said Starship will fly from Cape Canaveral's pad 39A in January, carrying Starlink V3 satellites; the booster still needs a barge trip from Texas, engine install and a static fire, so expect the date to slide.",
+          "source": "ClickOrlando (WKMG)",
+          "url": "https://www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-launch-from-florida-in-january-2027-elon-musk-says/"
+        },
+        {
+          "headline": "Quadrantids peak Sunday night with the Moon out of the way",
+          "summary": "The year's first big meteor shower peaks overnight on 3–4 January, best after midnight; Royal Museums Greenwich notes the Moon will be well below the horizon during the UK's peak window, with rates up to around 120 an hour under perfect skies.",
+          "source": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/space-astronomy/quadrantid-meteor-shower-when-where-see-it-uk"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "items": [
+        {
+          "headline": "Tonight in Cavan: poor to mixed",
+          "summary": "Met Éireann expects a cold, mostly cloudy Saturday night with showers in the west and northwest and frost down to -3C, so clear gaps will be brief. Dark from about 18:15; the waning crescent Moon doesn't rise until the small hours. Sunday starts bright, and the Quadrantid peak overnight into Monday is the better bet before rain arrives from the west.",
+          "source": "TheJournal.ie / Met Éireann",
+          "url": "https://www.thejournal.ie/weather-forecast-new-years-day-wintry-showers-low-temperatures-cold-7272285-Jan2027/"
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "items": [
+        {
+          "headline": "January's release slate: Forza Horizon 6, Until Dawn 2, Metroid Ravenous",
+          "summary": "GameSpot's month guide has Stranger Than Heaven (15 Jan), Titan Quest 2 (19 Jan), Forza Horizon 6 on PS5 (26 Jan) and a crowded 28 January with Until Dawn 2, Metroid Ravenous, Tropico 7 and Witchbrook.",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/"
+        },
+        {
+          "headline": "Nagoshi breaks his silence after his studio's closure",
+          "summary": "The Yakuza creator apologised for not shipping Gang of Dragon after Nagoshi Studio was shut, and says he plans to work freelance.",
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/"
+        },
+        {
+          "headline": "Single-player Tarkov mod SPT shutting its sites after a legal notice",
+          "summary": "Following a cease-and-desist from Battlestate Games, the SPT project will close its sites on 14 January; existing installs keep working but updates stop. Nothing new on the Witcher, Cyberpunk or Borderlands watchlist today.",
+          "source": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/single-player-tarkov-fechara-sites-apos-notificacao-da-battlestate/"
+        }
+      ]
+    },
+    {
+      "title": "BJJ & Grappling",
+      "items": [
+        {
+          "headline": "Quiet holiday on the mats",
+          "summary": "No notable grappling results or announcements since the Hype Armenia card; the circuit is still on its year-end break.",
+          "source": "Morning Brief",
+          "url": "https://seanwork544.github.io/Morning-Brief/"
+        }
+      ]
+    },
+    {
+      "title": "MMA",
+      "items": [
+        {
+          "headline": "UFC's January run: Dallas, Vegas, a Toronto title fight, then Sydney",
+          "summary": "Rodriguez vs Garcia opens the year in Dallas on 16 January, Bonfim vs Brady follows in Las Vegas on the 23rd, Joshua Van defends against Manel Kape in Toronto on the 30th, and Quillan Salkilld meets Benoît Saint Denis in Sydney on 6 February.",
+          "source": "Agent MMA",
+          "url": "https://agentmma.com/news/94377-ufc-sets-main-events-for-its-first-four-fights-of-2027-including-a-toronto-title"
+        }
+      ]
+    },
+    {
+      "title": "Motorsport",
+      "items": [
+        {
+          "headline": "What changes in F1 for 2027: more ICE, shorter races, ten Sprints",
+          "summary": "The power split tilts to 58:42 toward the combustion engine, minimum race distance drops to 290km, Sprint weekends rise to a record ten starting in Bahrain, Pirelli brings back a C6 soft, and Portimão and Istanbul return.",
+          "source": "RacingNews365",
+          "url": "https://racingnews365.com/everything-that-is-changing-in-f1-for-the-2027-season"
+        }
+      ]
+    }
+  ]
+}
